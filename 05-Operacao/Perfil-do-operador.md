@@ -39,7 +39,9 @@ Lista da contagem de 19/11/2026. O número é o usado nos registros. O nome do p
 ## Instagram e TikTok
 | Conta | Onde | Ritmo | Situação em 19/11 |
 |---|---|---|---|
-| **@tananconsorcio** (perfil do Samuel) | BitBrowser da Incluo Brasil, perfil 1 "insta samuel tanan" (27/11) | cronograma de 27/11: 4 ofertas/dia + 1 educativo nas 2 primeiras semanas (a confirmar) | teste A x HP1, veículos de R$ 200 mil a 1 milhão |
+| @tananconsorcio (perfil do Samuel) | BitBrowser da Incluo Brasil, perfil 1 "insta samuel tanan" (27/11) | cronograma de 27/11: 4 ofertas/dia + 1 educativo nas 2 primeiras semanas (a confirmar) | **caiu em 28/11** (aviso do Samuel às 11h22): nada é postado. Antes: teste A x HP1, veículos de R$ 200 mil a 1 milhão |
+| @samuelbritotanan (agro) | BitBrowser da Incluo Brasil, perfil 2 "bitbroser 2" | 1 Reel por hora (28/11) | **caiu em 28/11**, entre 11h45 e 12h35 ("Profile não está disponível"): nada é postado |
+| **@samuel.planeja** (conta 3, nova em 28/11) | BitBrowser da Incluo Brasil, perfil 3 "perfil que vai andar" | a cada 3 horas: 1 vídeo de carro ou máquina + 1 educativo (28/11 18h54) | ativa: recebe as ofertas e os educativos das duas contas que caíram |
 | @tanan_intermediacoes | BitBrowser, conta 2 | 1 Reel por hora | ativa (pasta "criativos") |
 | @pedroabreu.consultor | BitBrowser, conta 8 | 3 por dia: manhã, tarde, noite | ativa |
 | @planejeseucredito | Buffer | — | parada desde 14/11 ("Não poste nada no Instagram nem tiktok") |
