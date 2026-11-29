@@ -1,0 +1,91 @@
+﻿modelo;categoria;ano_modelo;versoes;preco_min;versao_mais_barata;codigo_fipe_min;preco_max;versao_mais_cara;codigo_fipe_max;mes_referencia
+Dolphin Mini;automovel;0 km;2;119257;Dolphin Mini GL;095022-0;120983;Dolphin Mini GS (Elétrico);095010-6;novembro de 2026
+Dolphin Mini;automovel;2023;0;;sem versão na FIPE;;;;;
+Dolphin;automovel;0 km;3;149990;Dolphin EV GS (Elétrico);095007-6;184800;Dolphin Plus (Elétrico);095009-2;novembro de 2026
+Dolphin;automovel;2023;0;;sem versão na FIPE;;;;;
+Song Plus;automovel;0 km;2;249402;Song Plus 1.5 16V Aut. (Hibrido);095005-0;297929;Song Plus Premium 1.5 16V Aut. (Hibrido);095017-3;novembro de 2026
+Song Plus;automovel;2023;1;156205;Song Plus 1.5 16V Aut. (Hibrido);095005-0;156205;Song Plus 1.5 16V Aut. (Hibrido);095005-0;novembro de 2026
+Song Pro;automovel;0 km;2;189614;Song Pro GL 1.5 16V Aut. (Hibrido);095013-0;200273;Song Pro GS 1.5 16V Aut. (Hibrido);095014-9;novembro de 2026
+Song Pro;automovel;2023;0;;sem versão na FIPE;;;;;
+King;automovel;0 km;2;164804;King GL 1.5 16V Aut. (Hibrido);095012-2;176178;King GS 1.5 16V Aut. (Hibrido);095011-4;novembro de 2026
+King;automovel;2023;0;;sem versão na FIPE;;;;;
+Atto 2;automovel;0 km;2;159993;Atto 2 GL 1.5 16V Aut.;095024-6;169995;Atto 2 GS 1.5 16V Aut.;095023-8;novembro de 2026
+Atto 2;automovel;2023;0;;sem versão na FIPE;;;;;
+Haval H6;automovel;0 km;5;199540;Haval H6 ONE 1.5 (Hibrido);096010-1;326000;Haval H6 GT 1.5 AWD (Hibrido);096003-9;novembro de 2026
+Haval H6;automovel;2023;3;155200;Haval H6 2 1.5 (Hibrido);096001-2;200111;Haval H6 GT 1.5 AWD (Hibrido);096003-9;novembro de 2026
+Poer;comercial_leve;0 km;3;209000;Poer P30 Pro 2.4 16V Turbo 4X4 Aut.;096021-7;247687;Poer P30 Exclusive 2.4 16V Turbo 4X4 Aut.;096014-4;novembro de 2026
+Poer;comercial_leve;2023;0;;sem versão na FIPE;;;;;
+Yaris Cross;automovel;0 km;5;150214;YARIS Cross XR 1.5 16V 5p Aut.;002228-4;190230;YARIS Cross XRX 1.5 16V 5p Aut. (Híbrido);002226-8;novembro de 2026
+Yaris Cross;automovel;2023;0;;sem versão na FIPE;;;;;
+Corolla Cross;automovel;0 km;6;190877;Corolla Cross XR 2.0 16V Flex Aut.;002201-2;218336;Corolla Cross XRX 1.8 16V Aut. (Híbrido);002204-7;novembro de 2026
+Corolla Cross;automovel;2023;5;125896;Corolla Cross XR 2.0 16V Flex Aut.;002201-2;143919;Corolla Cross XRX 1.8 16V Aut. (Híbrido);002204-7;novembro de 2026
+Corolla;automovel;0 km;5;177211;Corolla XEi 2.0 Flex 16V Aut.;002111-3;207861;Corolla Altis Prem. 1.8 Aut. (Híbrido);002183-0;novembro de 2026
+Corolla;automovel;2023;6;116526;Corolla GLi 2.0 16V Flex Aut.;002181-4;142156;Corolla ALTIS/A.Premiu. 2.0 Flex 16V Aut;002112-1;novembro de 2026
+Hilux SW4;automovel;0 km;2;402866;Hilux SW4 SRX Plat. 4x4 2.8 TB Die. Aut.;002214-4;459426;Hilux SW4 Diamond 2.8 TB 4x4 Die. Aut.;002205-5;novembro de 2026
+Hilux SW4;automovel;2023;3;284381;Hilux SW4 SRX 4x4 2.8 TDI 16V Dies. Aut.;002146-6;326783;Hilux SW4 GRS 2.8 TB 4x4 Diesel Aut.;002206-3;novembro de 2026
+Hilux (picape);comercial_leve;0 km;10;257441;Hilux Chassi 4x4 2.8 TDI Diesel Mec.;002145-8;342755;Hilux CD SRX Plus 4x4 2.8 TDI Die. Aut.;002215-2;novembro de 2026
+Hilux (picape);comercial_leve;2023;9;171365;Hilux CS 4x4 2.8 TDI Diesel Mec.;002144-0;263628;Hilux CD GR-S 4x4 2.8 TDI Dies. Aut.;002177-6;novembro de 2026
+T-Cross;automovel;0 km;6;119366;T-Cross Sense 200 TSI 1.0 Flex 5p Aut.;005520-4;186703;T-Cross Ext. 250 TSI 1.4 Flex 16V 5p Aut;005552-2;novembro de 2026
+T-Cross;automovel;2023;4;91739;T-Cross Sense 200 TSI 1.0 Flex 5p Aut.;005520-4;117839;T-Cross Hig. 250 TSI 1.4 Flex 16V 5p Aut;005508-5;novembro de 2026
+Tera;automovel;0 km;4;104047;Tera 1.0 MPI Flex 12V 5p Mec.;005557-3;137655;Tera High 1.0 170 TSI Flex 12V 5p Aut;005556-5;novembro de 2026
+Tera;automovel;2023;0;;sem versão na FIPE;;;;;
+Nivus;automovel;0 km;4;118375;Nivus Sense 1.0 200 TSI Flex Aut.;005548-4;183210;Nivus GTS 1.4 250 TSI Flex Aut.;005553-0;novembro de 2026
+Nivus;automovel;2023;2;97579;Nivus Comfortline 1.0 200 TSI Flex Aut.;005525-5;108878;Nivus Highline 1.0 200 TSI Flex Aut.;005526-3;novembro de 2026
+Polo;automovel;0 km;5;92089;Polo Track 1.0 Flex 12V 5p;005540-9;125169;Polo Highline TSI 1.0 Flex 12V Aut.;005536-0;novembro de 2026
+Polo;automovel;2023;7;64867;Polo Track 1.0 Flex 12V 5p;005540-9;116949;Polo GTS 1.4 TSI 16V Flex;005521-2;novembro de 2026
+Saveiro;comercial_leve;0 km;4;107001;Saveiro Robust 1.6 Total Flex 16V;005538-7;131319;Saveiro Robust 1.6 Total Flex 16V CD;005537-9;novembro de 2026
+Saveiro;comercial_leve;2023;6;65681;Saveiro Robust 1.6 Total Flex 8V;005459-3;91858;Saveiro CROSS 1.6 T.Flex 16V CD;005408-9;novembro de 2026
+Onix;automovel;0 km;13;91502;ONIX HATCH LT 1.0 12V Flex 5p Mec.;004517-9;119521;ONIX HATCH PREM. 1.0 12V TB Flex 5p Aut.;004516-0;novembro de 2026
+Onix;automovel;2023;9;64495;ONIX HATCH 1.0 12V Flex 5p Mec.;004519-5;79082;ONIX HATCH RS 1.0 TB 12V Flex 5p Aut.;004530-6;novembro de 2026
+Tracker;automovel;0 km;6;126331;TRACKER 1.0 Turbo 12V Flex Aut.;004526-8;181521;TRACKER Premier 1.2 Turbo 12V Flex Aut.;004525-0;novembro de 2026
+Tracker;automovel;2023;5;90457;TRACKER 1.0 Turbo 12V Flex Aut.;004526-8;102497;TRACKER Premier 1.2 Turbo 12V Flex Aut.;004525-0;novembro de 2026
+Sonic;automovel;0 km;2;133401;Sonic Premier 1.0 12V Turbo Aut.;004565-9;138366;Sonic RS 1.0 12V Turbo Aut.;004566-7;novembro de 2026
+Sonic;automovel;2023;0;;sem versão na FIPE;;;;;
+S10;comercial_leve;0 km;8;263289;S10 Pick-Up WT 2.8 TDI 4x4 CS Diesel Mec;004551-9;324100;S10 Pick-Up 100 Anos 2.8 TDI 4x4 CD Aut.;004562-4;novembro de 2026
+S10;comercial_leve;2023;6;136164;S10 Pick-Up LS 2.8 TDI 4x4 CS Diesel;004391-5;183143;S10 P-Up H.Country 2.8 4x4 CD Dies.Aut.;004464-4;novembro de 2026
+Tiggo 7;automovel;0 km;4;144291;Tiggo 7 SPORT 1.5 Turbo Flex 16V Aut.;093017-2;210757;Tiggo 7 PRO 1.5 Turbo (Híbrido);093009-1;novembro de 2026
+Tiggo 7;automovel;2023;3;122993;Tiggo 7 Pro 1.6 Turbo 16V Aut.;093004-0;127093;Tiggo 7 PRO 1.5 Turbo (Híbrido);093009-1;novembro de 2026
+Tiggo 5X;automovel;0 km;3;127406;Tiggo 5X SPORT 1.5 Turbo Flex Aut.;093014-8;158280;Tiggo 5X PRO Max Drive1.5 TB (Híbrido);093015-6;novembro de 2026
+Tiggo 5X;automovel;2023;2;104618;Tiggo 5X PRO 1.5 Turbo Flex Aut.;093005-9;107296;Tiggo 5X PRO 1.5 Turbo (Híbrido);093008-3;novembro de 2026
+Creta;automovel;0 km;9;118711;Creta Action 1.0 TB 12V Aut.;015258-7;204045;Creta N Line 1.6 TB 12V Flex Aut.;015256-0;novembro de 2026
+Creta;automovel;2023;6;93435;Creta Action 1.6 16V Flex Aut.;015190-4;124845;Creta Ultimate 2.0 16V Flex Aut.;015201-3;novembro de 2026
+HB20;automovel;0 km;7;74335;HB20 Sense Plus 1.0 Flex 12V Mec.;015234-0;123770;HB20 Platinum 1.0 TB Flex 12V Aut.;015209-9;novembro de 2026
+HB20;automovel;2023;11;61880;HB20 Sense 1.0 Flex 12V Mec.;015165-3;86199;HB20 Platinum Plus 1.0 TB Flex 12V Aut.;015208-0;novembro de 2026
+Fastback;automovel;0 km;6;118991;Fastback 1.0 200 Turbo Flex Aut;001568-7;180220;Fastback ABARTH Turbo Flex 1.3 Aut.;001572-5;novembro de 2026
+Fastback;automovel;2023;3;99272;Fastback Audace 1.0 200 T. Flex Aut;001558-0;107147;Fastback Limited Ed.1.3 270 T.Flex Aut.;001556-3;novembro de 2026
+Pulse;automovel;0 km;7;102133;PULSE DRIVE 1.3 8V Flex Mec.;001545-8;161753;PULSE ABARTH 1.3 Turbo 16V Flex Aut.;001559-8;novembro de 2026
+Pulse;automovel;2023;6;82226;PULSE DRIVE 1.3 8V Flex Mec.;001545-8;108154;PULSE ABARTH 1.3 Turbo 16V Flex Aut.;001559-8;novembro de 2026
+Argo;automovel;0 km;5;90562;ARGO 1.0 6V Flex;001509-1;110582;ARGO TREKKING 1.3 8V Flex Aut.;001562-8;novembro de 2026
+Argo;automovel;2023;6;61964;ARGO 1.0 6V Flex;001509-1;78949;ARGO TREKKING 1.3 8V Flex Aut.;001562-8;novembro de 2026
+Mobi;automovel;0 km;2;77457;MOBI LIKE 1.0 Fire Flex 5p.;001461-3;83995;MOBI TREKKING 1.0 Flex 5p.;001536-9;novembro de 2026
+Mobi;automovel;2023;2;52453;MOBI LIKE 1.0 Fire Flex 5p.;001461-3;58684;MOBI TREKKING 1.0 Flex 5p.;001536-9;novembro de 2026
+Strada;comercial_leve;0 km;7;110428;Strada Endurance 1.3 Flex 8V CS Plus;001569-5;144001;Strada Ranch 1.0 Flex Turbo CD Aut.;001570-9;novembro de 2026
+Strada;comercial_leve;2023;6;72177;Strada Endurance 1.4 Flex 8V CS Plus;001526-1;112787;Strada Ranch 1.3 Flex 8V CD Aut.;001548-2;novembro de 2026
+Toro;comercial_leve;0 km;8;155756;Toro Endurance 1.3 T270 4x2 Flex Aut.;001537-7;229581;Toro Ranch 2.2 16V 4x4 TB Diesel Aut.;001587-3;novembro de 2026
+Toro;comercial_leve;2023;7;106085;Toro Endurance 1.3 T270 4x2 Flex Aut.;001537-7;134070;Toro Ultra 2.0 16V 4x4 TB Diesel Aut.;001525-3;novembro de 2026
+Omoda 5;automovel;0 km;2;162984;5 Luxury 1.5 TB FWD;302002-9;185561;5 Prestige 1.5 TB FWD;302003-7;novembro de 2026
+Omoda 5;automovel;2023;0;;sem versão na FIPE;;;;;
+Jaecoo 7;automovel;0 km;3;189990;7 Elite 1.5 TB 16v Aut 5p (Híbrido);303003-2;253036;7 Prestige1.5 TB 16v Aut  (Híbrido);303002-4;novembro de 2026
+Jaecoo 7;automovel;2023;0;;sem versão na FIPE;;;;;
+Kwid;automovel;0 km;6;68993;KWID Zen 1.0 Flex 12V 5p Mec.;025266-2;84560;KWID OUTSIDER 1.0 Flex 12V 5p Mec.;025279-4;novembro de 2026
+Kwid;automovel;2023;3;47037;KWID Zen 1.0 Flex 12V 5p Mec.;025266-2;52967;KWID OUTSIDER 1.0 Flex 12V 5p Mec.;025279-4;novembro de 2026
+Compass;automovel;0 km;6;147792;COMPASS SPORT T270 1.3 TB 4x2 Flex Aut.;017072-0;276404;COMPASS Blackhawk Hurricane 2.0 4x4 TB Aut.;017106-9;novembro de 2026
+Compass;automovel;2023;8;107584;COMPASS SPORT T270 1.3 TB 4x2 Flex Aut.;017072-0;155415;COMPASS S 1.3 TB 4XE Aut. (Híbrido);017089-5;novembro de 2026
+HR-V;automovel;0 km;4;166821;HR-V EX 1.5 Flex Sensing 16V 5p Aut.;014109-7;214136;HR-V Touring 1.5 Flex TB 16V 5p Aut.;014102-0;novembro de 2026
+HR-V;automovel;2023;4;127988;HR-V EX 1.5 Flex Sensing 16V 5p Aut.;014109-7;144275;HR-V Touring 1.5 Flex TB 16V 5p Aut.;014102-0;novembro de 2026
+Civic;automovel;0 km;2;265980;Civic Sed.Touring 2.0 16V Aut. (Híbrido);014112-7;433833;Civic Type-R 2.0 Turbo 16V;014113-5;novembro de 2026
+Civic;automovel;2023;2;168461;Civic Sed.Touring 2.0 16V Aut. (Híbrido);014112-7;338772;Civic Type-R 2.0 Turbo 16V;014113-5;novembro de 2026
+Geely EX2;automovel;0 km;2;125910;EX2 PRO;088005-1;139493;EX2 MAX;088006-0;novembro de 2026
+Geely EX2;automovel;2023;0;;sem versão na FIPE;;;;;
+BMW 320i;automovel;0 km;3;353964;320iA 2.0 Turbo/ActiveFlex 16V/GP  4p;009164-2;389095;320iA 2.0 TB M Sport A.Flex/M.Sport 4p;009213-4;novembro de 2026
+BMW 320i;automovel;2023;3;222729;320iA 2.0 Turbo/ActiveFlex 16V/GP  4p;009164-2;253552;320iA 2.0 TB M Sport A.Flex/M.Sport 4p;009213-4;novembro de 2026
+BMW X3;automovel;0 km;2;528345;X3 XDRIVE 30 M Sport 2.0 TB Aut.;009327-0;657995;X3 M50 XDRIVE 3.0 V6 Aut. (Híbrido);009325-4;novembro de 2026
+BMW X3;automovel;2023;2;251194;X3 XDRIVE 30e X-Line Turbo Aut. (Híb.);009272-0;364300;X3 M40i 3.0 Turbo V6  Aut.;009227-4;novembro de 2026
+Porsche 911;automovel;0 km;11;1234500;911 Carrera Coupe 3.0 (991/992);035076-1;2762500;911 Turbo S Cabriolet 3.6 24V (992);035180-6;novembro de 2026
+Porsche 911;automovel;2023;17;771617;911 Carrera Coupe 3.0 (991/992);035076-1;2906378;911 GT3 RS;035082-6;novembro de 2026
+Ranger;comercial_leve;0 km;13;225050;Ranger Black 2.0 4x2 CD TB Diesel Aut.;003508-4;496155;Ranger Raptor 3.0 V6 Bi-Turbo 4WD AUT.;003506-8;novembro de 2026
+Ranger;comercial_leve;2023;9;143390;Ranger Black 2.2 4x2 CD Diesel Aut.;003479-7;177351;Ranger Limited 3.2 4x4 CD Diesel Aut.;003364-2;novembro de 2026
+Triton;comercial_leve;0 km;9;255546;Triton GLS Tarmac 2.4 CD TB Aut.;022222-4;346476;Triton Terra 2.4 CD 4x4 TB Diesel Aut.;022225-9;novembro de 2026
+Triton;comercial_leve;2023;0;;sem versão na FIPE;;;;;
+Rampage;comercial_leve;0 km;7;218101;RAMPAGE BIG HORN 2.2 TB CD 4X4 Die Aut.;083026-7;250320;RAMPAGE R/T HURRICANE 2.0 TURBO CD 4X4 Aut.;083029-1;novembro de 2026
+Rampage;comercial_leve;2023;5;165969;RAMPAGE REBEL 2.0 TB CD 4X4 Diesel Aut.;083015-1;175632;RAMPAGE R/T HURRIC. 4 2.0 TB CD 4X4 Aut.;083019-4;novembro de 2026

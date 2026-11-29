@@ -1,0 +1,2396 @@
+﻿tipo_recorte;recorte;regiao;categoria;posicao;modelo_fenabrave;frota_fabricados_2025_2026
+uf;AC;Norte;automovel;1;FIAT/ARGO;621
+uf;AC;Norte;automovel;2;BYD/DOLPHIN MINI;570
+uf;AC;Norte;automovel;3;VW/POLO;472
+uf;AC;Norte;automovel;4;VW/TERA;353
+uf;AC;Norte;automovel;5;HONDA/HR-V;331
+uf;AC;Norte;automovel;6;GM/ONIX;303
+uf;AC;Norte;automovel;7;FIAT/PULSE;280
+uf;AC;Norte;automovel;8;HYUNDAI/CRETA;264
+uf;AC;Norte;automovel;9;FIAT/FASTBACK;262
+uf;AC;Norte;automovel;10;HONDA/CITY (sedã e hatch);258
+uf;AC;Norte;automovel;11;VW/T CROSS;217
+uf;AC;Norte;automovel;12;GM/TRACKER;213
+uf;AC;Norte;automovel;13;RENAULT/KWID;207
+uf;AC;Norte;automovel;14;HYUNDAI/HB20;201
+uf;AC;Norte;automovel;15;FIAT/MOBI;189
+uf;AC;Norte;automovel;16;HONDA/WR-V;172
+uf;AC;Norte;automovel;17;TOYOTA/COROLLA CROSS;165
+uf;AC;Norte;automovel;18;JEEP/COMPASS;156
+uf;AC;Norte;automovel;19;BYD/DOLPHIN;151
+uf;AC;Norte;automovel;20;TOYOTA/COROLLA;131
+uf;AC;Norte;automovel;21;TOYOTA/YARIS CROSS;127
+uf;AC;Norte;automovel;22;FIAT/CRONOS;127
+uf;AC;Norte;automovel;23;JEEP/RENEGADE;126
+uf;AC;Norte;automovel;24;VW/VIRTUS;103
+uf;AC;Norte;automovel;25;VW/NIVUS;102
+uf;AC;Norte;automovel;26;NISSAN/KICKS;96
+uf;AC;Norte;automovel;27;GM/SPIN;95
+uf;AC;Norte;automovel;28;BYD/SONG PRO;94
+uf;AC;Norte;automovel;29;FORD/TERRITORY;88
+uf;AC;Norte;automovel;30;TOYOTA/HILUX SW4;70
+uf;AC;Norte;automovel;31;GM/ONIX PLUS;70
+uf;AC;Norte;automovel;32;HYUNDAI/HB20S;64
+uf;AC;Norte;automovel;33;BYD/SONG PLUS;57
+uf;AC;Norte;automovel;34;RENAULT/KARDIAN;52
+uf;AC;Norte;automovel;35;GM/SONIC;44
+uf;AC;Norte;automovel;36;RENAULT/DUSTER;43
+uf;AC;Norte;automovel;37;BYD/KING;43
+uf;AC;Norte;automovel;38;GWM/HAVAL H6;42
+uf;AC;Norte;automovel;39;JEEP/COMMANDER;40
+uf;AC;Norte;automovel;40;VW/TAOS;35
+uf;AC;Norte;automovel;41;NISSAN/KAIT;28
+uf;AC;Norte;automovel;42;HYUNDAI/I20;23
+uf;AC;Norte;automovel;43;LEAPMOTOR/C10;22
+uf;AC;Norte;automovel;44;JEEP/AVENGER;16
+uf;AC;Norte;automovel;45;BYD/ATTO 2;7
+uf;AC;Norte;automovel;46;GWM/ORA 05;4
+uf;AC;Norte;automovel;47;CITROEN/BASALT;4
+uf;AC;Norte;automovel;48;CAOA CHERY/TIGGO 8;4
+uf;AC;Norte;automovel;49;RENAULT/E-KWID;3
+uf;AC;Norte;automovel;50;GEELY/EX2;2
+uf;AC;Norte;automovel;51;CITROEN/C3;2
+uf;AC;Norte;automovel;52;CAOA CHERY/TIGGO 7;2
+uf;AC;Norte;comercial_leve;1;FIAT/STRADA;841
+uf;AC;Norte;comercial_leve;2;TOYOTA/HILUX;664
+uf;AC;Norte;comercial_leve;3;MITSUBISHI/TRITON;357
+uf;AC;Norte;comercial_leve;4;GM/MONTANA;345
+uf;AC;Norte;comercial_leve;5;FORD/RANGER;336
+uf;AC;Norte;comercial_leve;6;VW/SAVEIRO;292
+uf;AC;Norte;comercial_leve;7;GM/S10;283
+uf;AC;Norte;comercial_leve;8;FIAT/TORO;133
+uf;AC;Norte;comercial_leve;9;RAM/RAMPAGE;112
+uf;AC;Norte;comercial_leve;10;RENAULT/OROCH;56
+uf;AC;Norte;comercial_leve;11;FIAT/FIORINO;41
+uf;AC;Norte;comercial_leve;12;VW/AMAROK;39
+uf;AC;Norte;comercial_leve;13;RENAULT/MASTER;37
+uf;AC;Norte;comercial_leve;14;FIAT/TITANO;36
+uf;AC;Norte;comercial_leve;15;RAM/DAKOTA;19
+uf;AC;Norte;comercial_leve;16;FORD/MAVERICK;16
+uf;AC;Norte;comercial_leve;17;GWM/POER;14
+uf;AL;Nordeste;automovel;1;VW/POLO;2413
+uf;AL;Nordeste;automovel;2;BYD/DOLPHIN MINI;2193
+uf;AL;Nordeste;automovel;3;VW/T CROSS;1482
+uf;AL;Nordeste;automovel;4;FIAT/ARGO;1339
+uf;AL;Nordeste;automovel;5;TOYOTA/COROLLA CROSS;1107
+uf;AL;Nordeste;automovel;6;BYD/SONG PRO;1033
+uf;AL;Nordeste;automovel;7;HYUNDAI/CRETA;1016
+uf;AL;Nordeste;automovel;8;VW/TERA;921
+uf;AL;Nordeste;automovel;9;FIAT/MOBI;876
+uf;AL;Nordeste;automovel;10;JEEP/COMPASS;875
+uf;AL;Nordeste;automovel;11;GWM/HAVAL H6;873
+uf;AL;Nordeste;automovel;12;FIAT/FASTBACK;850
+uf;AL;Nordeste;automovel;13;FIAT/PULSE;830
+uf;AL;Nordeste;automovel;14;VW/NIVUS;804
+uf;AL;Nordeste;automovel;15;BYD/DOLPHIN;788
+uf;AL;Nordeste;automovel;16;GM/TRACKER;784
+uf;AL;Nordeste;automovel;17;GM/ONIX;765
+uf;AL;Nordeste;automovel;18;NISSAN/KICKS;728
+uf;AL;Nordeste;automovel;19;JEEP/RENEGADE;727
+uf;AL;Nordeste;automovel;20;HYUNDAI/HB20;714
+uf;AL;Nordeste;automovel;21;HONDA/HR-V;679
+uf;AL;Nordeste;automovel;22;CAOA CHERY/TIGGO 7;611
+uf;AL;Nordeste;automovel;23;BYD/SONG PLUS;603
+uf;AL;Nordeste;automovel;24;VW/VIRTUS;537
+uf;AL;Nordeste;automovel;25;TOYOTA/COROLLA;535
+uf;AL;Nordeste;automovel;26;GM/SPIN;456
+uf;AL;Nordeste;automovel;27;TOYOTA/HILUX SW4;443
+uf;AL;Nordeste;automovel;28;TOYOTA/YARIS CROSS;380
+uf;AL;Nordeste;automovel;29;GEELY/EX2;366
+uf;AL;Nordeste;automovel;30;RENAULT/KWID;362
+uf;AL;Nordeste;automovel;31;OMODA JAECOO/JAECOO 7;352
+uf;AL;Nordeste;automovel;32;OMODA JAECOO/OMODA 5 ou JAECOO 5;299
+uf;AL;Nordeste;automovel;33;CITROEN/C3;294
+uf;AL;Nordeste;automovel;34;FIAT/CRONOS;281
+uf;AL;Nordeste;automovel;35;CAOA CHERY/TIGGO 8;279
+uf;AL;Nordeste;automovel;36;CAOA CHERY/TIGGO 5X;269
+uf;AL;Nordeste;automovel;37;BYD/KING;248
+uf;AL;Nordeste;automovel;38;NISSAN/KAIT;242
+uf;AL;Nordeste;automovel;39;HONDA/CITY (sedã e hatch);219
+uf;AL;Nordeste;automovel;40;CITROEN/BASALT;216
+uf;AL;Nordeste;automovel;41;JEEP/COMMANDER;211
+uf;AL;Nordeste;automovel;42;RENAULT/DUSTER;210
+uf;AL;Nordeste;automovel;43;HONDA/WR-V;204
+uf;AL;Nordeste;automovel;44;LEAPMOTOR/C10;170
+uf;AL;Nordeste;automovel;45;HYUNDAI/HB20S;164
+uf;AL;Nordeste;automovel;46;GEELY/EX5 EM-I;161
+uf;AL;Nordeste;automovel;47;GM/ONIX PLUS;146
+uf;AL;Nordeste;automovel;48;GWM/ORA 05;135
+uf;AL;Nordeste;automovel;49;RENAULT/KARDIAN;104
+uf;AL;Nordeste;automovel;50;GM/SONIC;99
+uf;AL;Nordeste;automovel;51;FORD/TERRITORY;88
+uf;AL;Nordeste;automovel;52;HYUNDAI/I20;63
+uf;AL;Nordeste;automovel;53;JEEP/AVENGER;53
+uf;AL;Nordeste;automovel;54;VW/TAOS;52
+uf;AL;Nordeste;automovel;55;BYD/ATTO 2;12
+uf;AL;Nordeste;automovel;56;RENAULT/E-KWID;8
+uf;AL;Nordeste;comercial_leve;1;FIAT/STRADA;2538
+uf;AL;Nordeste;comercial_leve;2;FIAT/TORO;1026
+uf;AL;Nordeste;comercial_leve;3;VW/SAVEIRO;876
+uf;AL;Nordeste;comercial_leve;4;TOYOTA/HILUX;831
+uf;AL;Nordeste;comercial_leve;5;FORD/RANGER;534
+uf;AL;Nordeste;comercial_leve;6;MITSUBISHI/TRITON;506
+uf;AL;Nordeste;comercial_leve;7;RAM/RAMPAGE;388
+uf;AL;Nordeste;comercial_leve;8;GWM/POER;287
+uf;AL;Nordeste;comercial_leve;9;FIAT/FIORINO;196
+uf;AL;Nordeste;comercial_leve;10;RENAULT/OROCH;157
+uf;AL;Nordeste;comercial_leve;11;RENAULT/MASTER;152
+uf;AL;Nordeste;comercial_leve;12;GM/S10;149
+uf;AL;Nordeste;comercial_leve;13;FIAT/TITANO;120
+uf;AL;Nordeste;comercial_leve;14;GM/MONTANA;102
+uf;AL;Nordeste;comercial_leve;15;RAM/DAKOTA;36
+uf;AL;Nordeste;comercial_leve;16;FORD/MAVERICK;28
+uf;AL;Nordeste;comercial_leve;17;VW/AMAROK;9
+uf;AM;Norte;automovel;1;VW/POLO;6085
+uf;AM;Norte;automovel;2;FIAT/ARGO;3978
+uf;AM;Norte;automovel;3;GM/ONIX;2344
+uf;AM;Norte;automovel;4;BYD/DOLPHIN MINI;2289
+uf;AM;Norte;automovel;5;VW/TERA;2242
+uf;AM;Norte;automovel;6;GM/TRACKER;1687
+uf;AM;Norte;automovel;7;FIAT/MOBI;1498
+uf;AM;Norte;automovel;8;GM/ONIX PLUS;1449
+uf;AM;Norte;automovel;9;HONDA/HR-V;1340
+uf;AM;Norte;automovel;10;RENAULT/KWID;1218
+uf;AM;Norte;automovel;11;VW/VIRTUS;1165
+uf;AM;Norte;automovel;12;HYUNDAI/CRETA;1157
+uf;AM;Norte;automovel;13;HYUNDAI/HB20;956
+uf;AM;Norte;automovel;14;HONDA/CITY (sedã e hatch);856
+uf;AM;Norte;automovel;15;VW/NIVUS;793
+uf;AM;Norte;automovel;16;FIAT/FASTBACK;792
+uf;AM;Norte;automovel;17;FIAT/CRONOS;784
+uf;AM;Norte;automovel;18;BYD/DOLPHIN;771
+uf;AM;Norte;automovel;19;NISSAN/KICKS;633
+uf;AM;Norte;automovel;20;VW/T CROSS;625
+uf;AM;Norte;automovel;21;GM/SPIN;595
+uf;AM;Norte;automovel;22;FIAT/PULSE;576
+uf;AM;Norte;automovel;23;HONDA/WR-V;517
+uf;AM;Norte;automovel;24;JEEP/RENEGADE;505
+uf;AM;Norte;automovel;25;JEEP/COMPASS;473
+uf;AM;Norte;automovel;26;CITROEN/C3;469
+uf;AM;Norte;automovel;27;GWM/HAVAL H6;461
+uf;AM;Norte;automovel;28;TOYOTA/COROLLA;459
+uf;AM;Norte;automovel;29;GEELY/EX2;450
+uf;AM;Norte;automovel;30;TOYOTA/COROLLA CROSS;426
+uf;AM;Norte;automovel;31;CITROEN/BASALT;372
+uf;AM;Norte;automovel;32;HYUNDAI/HB20S;364
+uf;AM;Norte;automovel;33;RENAULT/KARDIAN;354
+uf;AM;Norte;automovel;34;GWM/ORA 05;340
+uf;AM;Norte;automovel;35;BYD/SONG PRO;316
+uf;AM;Norte;automovel;36;TOYOTA/HILUX SW4;298
+uf;AM;Norte;automovel;37;GM/SONIC;292
+uf;AM;Norte;automovel;38;NISSAN/KAIT;269
+uf;AM;Norte;automovel;39;TOYOTA/YARIS CROSS;265
+uf;AM;Norte;automovel;40;BYD/SONG PLUS;256
+uf;AM;Norte;automovel;41;RENAULT/DUSTER;236
+uf;AM;Norte;automovel;42;CAOA CHERY/TIGGO 7;223
+uf;AM;Norte;automovel;43;CAOA CHERY/TIGGO 8;183
+uf;AM;Norte;automovel;44;BYD/KING;171
+uf;AM;Norte;automovel;45;JEEP/COMMANDER;165
+uf;AM;Norte;automovel;46;CAOA CHERY/TIGGO 5X;136
+uf;AM;Norte;automovel;47;LEAPMOTOR/C10;123
+uf;AM;Norte;automovel;48;FORD/TERRITORY;120
+uf;AM;Norte;automovel;49;GEELY/EX5 EM-I;87
+uf;AM;Norte;automovel;50;VW/TAOS;84
+uf;AM;Norte;automovel;51;HYUNDAI/I20;65
+uf;AM;Norte;automovel;52;OMODA JAECOO/OMODA 5 ou JAECOO 5;54
+uf;AM;Norte;automovel;53;RENAULT/E-KWID;46
+uf;AM;Norte;automovel;54;OMODA JAECOO/JAECOO 7;35
+uf;AM;Norte;automovel;55;JEEP/AVENGER;19
+uf;AM;Norte;automovel;56;BYD/ATTO 2;15
+uf;AM;Norte;comercial_leve;1;GM/S10;5698
+uf;AM;Norte;comercial_leve;2;FIAT/STRADA;3239
+uf;AM;Norte;comercial_leve;3;GM/MONTANA;2931
+uf;AM;Norte;comercial_leve;4;TOYOTA/HILUX;1600
+uf;AM;Norte;comercial_leve;5;VW/SAVEIRO;1332
+uf;AM;Norte;comercial_leve;6;FORD/RANGER;898
+uf;AM;Norte;comercial_leve;7;FIAT/TORO;688
+uf;AM;Norte;comercial_leve;8;RAM/RAMPAGE;685
+uf;AM;Norte;comercial_leve;9;MITSUBISHI/TRITON;623
+uf;AM;Norte;comercial_leve;10;FIAT/FIORINO;531
+uf;AM;Norte;comercial_leve;11;RENAULT/OROCH;522
+uf;AM;Norte;comercial_leve;12;RENAULT/MASTER;187
+uf;AM;Norte;comercial_leve;13;GWM/POER;78
+uf;AM;Norte;comercial_leve;14;FIAT/TITANO;76
+uf;AM;Norte;comercial_leve;15;RAM/DAKOTA;61
+uf;AM;Norte;comercial_leve;16;FORD/MAVERICK;26
+uf;AM;Norte;comercial_leve;17;VW/AMAROK;23
+uf;AP;Norte;automovel;1;FIAT/ARGO;700
+uf;AP;Norte;automovel;2;HYUNDAI/HB20;570
+uf;AP;Norte;automovel;3;BYD/DOLPHIN MINI;559
+uf;AP;Norte;automovel;4;VW/POLO;509
+uf;AP;Norte;automovel;5;FIAT/MOBI;407
+uf;AP;Norte;automovel;6;GM/ONIX;406
+uf;AP;Norte;automovel;7;HONDA/CITY (sedã e hatch);274
+uf;AP;Norte;automovel;8;VW/TERA;267
+uf;AP;Norte;automovel;9;HONDA/HR-V;258
+uf;AP;Norte;automovel;10;CITROEN/C3;248
+uf;AP;Norte;automovel;11;GM/TRACKER;227
+uf;AP;Norte;automovel;12;HYUNDAI/CRETA;224
+uf;AP;Norte;automovel;13;RENAULT/KWID;203
+uf;AP;Norte;automovel;14;FIAT/FASTBACK;178
+uf;AP;Norte;automovel;15;FIAT/PULSE;155
+uf;AP;Norte;automovel;16;HYUNDAI/HB20S;149
+uf;AP;Norte;automovel;17;BYD/DOLPHIN;146
+uf;AP;Norte;automovel;18;BYD/SONG PRO;143
+uf;AP;Norte;automovel;19;CITROEN/BASALT;142
+uf;AP;Norte;automovel;20;TOYOTA/COROLLA CROSS;129
+uf;AP;Norte;automovel;21;TOYOTA/COROLLA;127
+uf;AP;Norte;automovel;22;HONDA/WR-V;127
+uf;AP;Norte;automovel;23;GM/ONIX PLUS;120
+uf;AP;Norte;automovel;24;CAOA CHERY/TIGGO 7;116
+uf;AP;Norte;automovel;25;JEEP/RENEGADE;112
+uf;AP;Norte;automovel;26;TOYOTA/YARIS CROSS;111
+uf;AP;Norte;automovel;27;JEEP/COMPASS;109
+uf;AP;Norte;automovel;28;NISSAN/KICKS;101
+uf;AP;Norte;automovel;29;VW/VIRTUS;96
+uf;AP;Norte;automovel;30;GWM/HAVAL H6;95
+uf;AP;Norte;automovel;31;TOYOTA/HILUX SW4;94
+uf;AP;Norte;automovel;32;VW/NIVUS;89
+uf;AP;Norte;automovel;33;VW/T CROSS;86
+uf;AP;Norte;automovel;34;BYD/KING;77
+uf;AP;Norte;automovel;35;CAOA CHERY/TIGGO 5X;67
+uf;AP;Norte;automovel;36;FIAT/CRONOS;65
+uf;AP;Norte;automovel;37;RENAULT/KARDIAN;64
+uf;AP;Norte;automovel;38;FORD/TERRITORY;61
+uf;AP;Norte;automovel;39;CAOA CHERY/TIGGO 8;59
+uf;AP;Norte;automovel;40;BYD/SONG PLUS;59
+uf;AP;Norte;automovel;41;HYUNDAI/I20;55
+uf;AP;Norte;automovel;42;NISSAN/KAIT;51
+uf;AP;Norte;automovel;43;RENAULT/DUSTER;42
+uf;AP;Norte;automovel;44;JEEP/COMMANDER;40
+uf;AP;Norte;automovel;45;GM/SONIC;39
+uf;AP;Norte;automovel;46;GM/SPIN;34
+uf;AP;Norte;automovel;47;GWM/ORA 05;32
+uf;AP;Norte;automovel;48;RENAULT/E-KWID;12
+uf;AP;Norte;automovel;49;JEEP/AVENGER;12
+uf;AP;Norte;automovel;50;VW/TAOS;6
+uf;AP;Norte;automovel;51;BYD/ATTO 2;5
+uf;AP;Norte;automovel;52;LEAPMOTOR/C10;4
+uf;AP;Norte;automovel;53;GEELY/EX2;2
+uf;AP;Norte;comercial_leve;1;FIAT/STRADA;895
+uf;AP;Norte;comercial_leve;2;TOYOTA/HILUX;487
+uf;AP;Norte;comercial_leve;3;FIAT/TORO;355
+uf;AP;Norte;comercial_leve;4;FORD/RANGER;290
+uf;AP;Norte;comercial_leve;5;MITSUBISHI/TRITON;281
+uf;AP;Norte;comercial_leve;6;GM/MONTANA;252
+uf;AP;Norte;comercial_leve;7;VW/SAVEIRO;203
+uf;AP;Norte;comercial_leve;8;GM/S10;191
+uf;AP;Norte;comercial_leve;9;RAM/RAMPAGE;145
+uf;AP;Norte;comercial_leve;10;RENAULT/OROCH;136
+uf;AP;Norte;comercial_leve;11;FIAT/FIORINO;121
+uf;AP;Norte;comercial_leve;12;RENAULT/MASTER;46
+uf;AP;Norte;comercial_leve;13;FORD/MAVERICK;29
+uf;AP;Norte;comercial_leve;14;RAM/DAKOTA;24
+uf;AP;Norte;comercial_leve;15;FIAT/TITANO;17
+uf;AP;Norte;comercial_leve;16;GWM/POER;16
+uf;AP;Norte;comercial_leve;17;VW/AMAROK;4
+uf;BA;Nordeste;automovel;1;HYUNDAI/CRETA;6338
+uf;BA;Nordeste;automovel;2;VW/POLO;5286
+uf;BA;Nordeste;automovel;3;BYD/DOLPHIN MINI;5092
+uf;BA;Nordeste;automovel;4;TOYOTA/COROLLA CROSS;4525
+uf;BA;Nordeste;automovel;5;VW/T CROSS;3809
+uf;BA;Nordeste;automovel;6;FIAT/ARGO;3659
+uf;BA;Nordeste;automovel;7;FIAT/FASTBACK;3543
+uf;BA;Nordeste;automovel;8;FIAT/PULSE;3508
+uf;BA;Nordeste;automovel;9;JEEP/COMPASS;3417
+uf;BA;Nordeste;automovel;10;HYUNDAI/HB20;3287
+uf;BA;Nordeste;automovel;11;VW/TERA;3281
+uf;BA;Nordeste;automovel;12;GM/TRACKER;3135
+uf;BA;Nordeste;automovel;13;CAOA CHERY/TIGGO 7;3101
+uf;BA;Nordeste;automovel;14;HONDA/HR-V;3027
+uf;BA;Nordeste;automovel;15;NISSAN/KICKS;2807
+uf;BA;Nordeste;automovel;16;BYD/DOLPHIN;2627
+uf;BA;Nordeste;automovel;17;FIAT/MOBI;2623
+uf;BA;Nordeste;automovel;18;GM/ONIX;2583
+uf;BA;Nordeste;automovel;19;JEEP/RENEGADE;2500
+uf;BA;Nordeste;automovel;20;VW/NIVUS;2436
+uf;BA;Nordeste;automovel;21;GWM/HAVAL H6;2289
+uf;BA;Nordeste;automovel;22;RENAULT/KWID;2273
+uf;BA;Nordeste;automovel;23;GM/SPIN;2039
+uf;BA;Nordeste;automovel;24;TOYOTA/COROLLA;1945
+uf;BA;Nordeste;automovel;25;TOYOTA/HILUX SW4;1826
+uf;BA;Nordeste;automovel;26;TOYOTA/YARIS CROSS;1822
+uf;BA;Nordeste;automovel;27;VW/VIRTUS;1759
+uf;BA;Nordeste;automovel;28;BYD/SONG PRO;1689
+uf;BA;Nordeste;automovel;29;CAOA CHERY/TIGGO 5X;1684
+uf;BA;Nordeste;automovel;30;RENAULT/DUSTER;1409
+uf;BA;Nordeste;automovel;31;GEELY/EX2;1355
+uf;BA;Nordeste;automovel;32;CAOA CHERY/TIGGO 8;1337
+uf;BA;Nordeste;automovel;33;FIAT/CRONOS;1304
+uf;BA;Nordeste;automovel;34;HONDA/CITY (sedã e hatch);1263
+uf;BA;Nordeste;automovel;35;HONDA/WR-V;1149
+uf;BA;Nordeste;automovel;36;NISSAN/KAIT;1107
+uf;BA;Nordeste;automovel;37;CITROEN/BASALT;1097
+uf;BA;Nordeste;automovel;38;RENAULT/KARDIAN;1037
+uf;BA;Nordeste;automovel;39;BYD/SONG PLUS;955
+uf;BA;Nordeste;automovel;40;CITROEN/C3;949
+uf;BA;Nordeste;automovel;41;HYUNDAI/HB20S;936
+uf;BA;Nordeste;automovel;42;GM/ONIX PLUS;894
+uf;BA;Nordeste;automovel;43;JEEP/COMMANDER;851
+uf;BA;Nordeste;automovel;44;OMODA JAECOO/JAECOO 7;822
+uf;BA;Nordeste;automovel;45;OMODA JAECOO/OMODA 5 ou JAECOO 5;727
+uf;BA;Nordeste;automovel;46;FORD/TERRITORY;549
+uf;BA;Nordeste;automovel;47;BYD/KING;448
+uf;BA;Nordeste;automovel;48;GM/SONIC;411
+uf;BA;Nordeste;automovel;49;GEELY/EX5 EM-I;325
+uf;BA;Nordeste;automovel;50;GWM/ORA 05;311
+uf;BA;Nordeste;automovel;51;VW/TAOS;257
+uf;BA;Nordeste;automovel;52;HYUNDAI/I20;222
+uf;BA;Nordeste;automovel;53;LEAPMOTOR/C10;203
+uf;BA;Nordeste;automovel;54;JEEP/AVENGER;159
+uf;BA;Nordeste;automovel;55;RENAULT/E-KWID;79
+uf;BA;Nordeste;automovel;56;BYD/ATTO 2;32
+uf;BA;Nordeste;comercial_leve;1;FIAT/STRADA;13734
+uf;BA;Nordeste;comercial_leve;2;FIAT/TORO;6054
+uf;BA;Nordeste;comercial_leve;3;TOYOTA/HILUX;4230
+uf;BA;Nordeste;comercial_leve;4;FORD/RANGER;3328
+uf;BA;Nordeste;comercial_leve;5;GM/S10;2688
+uf;BA;Nordeste;comercial_leve;6;VW/SAVEIRO;2570
+uf;BA;Nordeste;comercial_leve;7;RAM/RAMPAGE;1734
+uf;BA;Nordeste;comercial_leve;8;RENAULT/MASTER;1450
+uf;BA;Nordeste;comercial_leve;9;RENAULT/OROCH;1329
+uf;BA;Nordeste;comercial_leve;10;MITSUBISHI/TRITON;941
+uf;BA;Nordeste;comercial_leve;11;FIAT/FIORINO;875
+uf;BA;Nordeste;comercial_leve;12;GM/MONTANA;733
+uf;BA;Nordeste;comercial_leve;13;GWM/POER;497
+uf;BA;Nordeste;comercial_leve;14;FIAT/TITANO;301
+uf;BA;Nordeste;comercial_leve;15;FORD/MAVERICK;169
+uf;BA;Nordeste;comercial_leve;16;RAM/DAKOTA;144
+uf;BA;Nordeste;comercial_leve;17;VW/AMAROK;82
+uf;CE;Nordeste;automovel;1;HYUNDAI/CRETA;3813
+uf;CE;Nordeste;automovel;2;VW/POLO;3734
+uf;CE;Nordeste;automovel;3;BYD/DOLPHIN MINI;3420
+uf;CE;Nordeste;automovel;4;FIAT/MOBI;3318
+uf;CE;Nordeste;automovel;5;FIAT/ARGO;3217
+uf;CE;Nordeste;automovel;6;VW/T CROSS;2840
+uf;CE;Nordeste;automovel;7;JEEP/COMPASS;2532
+uf;CE;Nordeste;automovel;8;TOYOTA/COROLLA CROSS;2342
+uf;CE;Nordeste;automovel;9;VW/TERA;2304
+uf;CE;Nordeste;automovel;10;GM/ONIX;2130
+uf;CE;Nordeste;automovel;11;FIAT/PULSE;2067
+uf;CE;Nordeste;automovel;12;JEEP/RENEGADE;1994
+uf;CE;Nordeste;automovel;13;GM/TRACKER;1899
+uf;CE;Nordeste;automovel;14;HYUNDAI/HB20;1769
+uf;CE;Nordeste;automovel;15;HONDA/HR-V;1674
+uf;CE;Nordeste;automovel;16;GWM/HAVAL H6;1579
+uf;CE;Nordeste;automovel;17;FIAT/FASTBACK;1549
+uf;CE;Nordeste;automovel;18;BYD/SONG PRO;1369
+uf;CE;Nordeste;automovel;19;NISSAN/KICKS;1314
+uf;CE;Nordeste;automovel;20;VW/NIVUS;1245
+uf;CE;Nordeste;automovel;21;TOYOTA/COROLLA;1245
+uf;CE;Nordeste;automovel;22;CAOA CHERY/TIGGO 7;1218
+uf;CE;Nordeste;automovel;23;JEEP/COMMANDER;1183
+uf;CE;Nordeste;automovel;24;RENAULT/KWID;1162
+uf;CE;Nordeste;automovel;25;GEELY/EX2;1158
+uf;CE;Nordeste;automovel;26;BYD/DOLPHIN;1134
+uf;CE;Nordeste;automovel;27;GM/ONIX PLUS;1112
+uf;CE;Nordeste;automovel;28;GM/SPIN;1100
+uf;CE;Nordeste;automovel;29;TOYOTA/HILUX SW4;1097
+uf;CE;Nordeste;automovel;30;FIAT/CRONOS;916
+uf;CE;Nordeste;automovel;31;BYD/SONG PLUS;871
+uf;CE;Nordeste;automovel;32;TOYOTA/YARIS CROSS;831
+uf;CE;Nordeste;automovel;33;RENAULT/DUSTER;804
+uf;CE;Nordeste;automovel;34;HONDA/CITY (sedã e hatch);764
+uf;CE;Nordeste;automovel;35;HONDA/WR-V;705
+uf;CE;Nordeste;automovel;36;VW/VIRTUS;694
+uf;CE;Nordeste;automovel;37;CAOA CHERY/TIGGO 5X;630
+uf;CE;Nordeste;automovel;38;HYUNDAI/HB20S;593
+uf;CE;Nordeste;automovel;39;CITROEN/C3;535
+uf;CE;Nordeste;automovel;40;OMODA JAECOO/JAECOO 7;506
+uf;CE;Nordeste;automovel;41;CITROEN/BASALT;506
+uf;CE;Nordeste;automovel;42;RENAULT/KARDIAN;462
+uf;CE;Nordeste;automovel;43;CAOA CHERY/TIGGO 8;454
+uf;CE;Nordeste;automovel;44;NISSAN/KAIT;430
+uf;CE;Nordeste;automovel;45;BYD/KING;373
+uf;CE;Nordeste;automovel;46;OMODA JAECOO/OMODA 5 ou JAECOO 5;325
+uf;CE;Nordeste;automovel;47;GEELY/EX5 EM-I;299
+uf;CE;Nordeste;automovel;48;GM/SONIC;268
+uf;CE;Nordeste;automovel;49;GWM/ORA 05;253
+uf;CE;Nordeste;automovel;50;HYUNDAI/I20;196
+uf;CE;Nordeste;automovel;51;FORD/TERRITORY;154
+uf;CE;Nordeste;automovel;52;LEAPMOTOR/C10;116
+uf;CE;Nordeste;automovel;53;VW/TAOS;100
+uf;CE;Nordeste;automovel;54;JEEP/AVENGER;100
+uf;CE;Nordeste;automovel;55;RENAULT/E-KWID;53
+uf;CE;Nordeste;automovel;56;BYD/ATTO 2;19
+uf;CE;Nordeste;comercial_leve;1;FIAT/STRADA;6435
+uf;CE;Nordeste;comercial_leve;2;TOYOTA/HILUX;2009
+uf;CE;Nordeste;comercial_leve;3;VW/SAVEIRO;1480
+uf;CE;Nordeste;comercial_leve;4;FIAT/TORO;1149
+uf;CE;Nordeste;comercial_leve;5;GM/S10;947
+uf;CE;Nordeste;comercial_leve;6;RAM/RAMPAGE;877
+uf;CE;Nordeste;comercial_leve;7;FORD/RANGER;850
+uf;CE;Nordeste;comercial_leve;8;FIAT/FIORINO;552
+uf;CE;Nordeste;comercial_leve;9;GM/MONTANA;437
+uf;CE;Nordeste;comercial_leve;10;MITSUBISHI/TRITON;434
+uf;CE;Nordeste;comercial_leve;11;GWM/POER;374
+uf;CE;Nordeste;comercial_leve;12;RENAULT/OROCH;276
+uf;CE;Nordeste;comercial_leve;13;RENAULT/MASTER;200
+uf;CE;Nordeste;comercial_leve;14;FIAT/TITANO;81
+uf;CE;Nordeste;comercial_leve;15;RAM/DAKOTA;69
+uf;CE;Nordeste;comercial_leve;16;FORD/MAVERICK;54
+uf;CE;Nordeste;comercial_leve;17;VW/AMAROK;8
+uf;DF;Centro-Oeste;automovel;1;BYD/DOLPHIN MINI;6972
+uf;DF;Centro-Oeste;automovel;2;GWM/HAVAL H6;5322
+uf;DF;Centro-Oeste;automovel;3;FIAT/ARGO;5004
+uf;DF;Centro-Oeste;automovel;4;BYD/DOLPHIN;4996
+uf;DF;Centro-Oeste;automovel;5;BYD/SONG PRO;4325
+uf;DF;Centro-Oeste;automovel;6;VW/POLO;4323
+uf;DF;Centro-Oeste;automovel;7;FIAT/FASTBACK;3545
+uf;DF;Centro-Oeste;automovel;8;VW/T CROSS;3512
+uf;DF;Centro-Oeste;automovel;9;HYUNDAI/CRETA;3441
+uf;DF;Centro-Oeste;automovel;10;TOYOTA/COROLLA CROSS;3287
+uf;DF;Centro-Oeste;automovel;11;BYD/KING;3232
+uf;DF;Centro-Oeste;automovel;12;HONDA/HR-V;3167
+uf;DF;Centro-Oeste;automovel;13;VW/NIVUS;3030
+uf;DF;Centro-Oeste;automovel;14;BYD/SONG PLUS;2881
+uf;DF;Centro-Oeste;automovel;15;JEEP/COMPASS;2806
+uf;DF;Centro-Oeste;automovel;16;HYUNDAI/HB20;2597
+uf;DF;Centro-Oeste;automovel;17;FIAT/PULSE;2535
+uf;DF;Centro-Oeste;automovel;18;GEELY/EX2;2471
+uf;DF;Centro-Oeste;automovel;19;JEEP/RENEGADE;2389
+uf;DF;Centro-Oeste;automovel;20;VW/TERA;2358
+uf;DF;Centro-Oeste;automovel;21;OMODA JAECOO/JAECOO 7;2185
+uf;DF;Centro-Oeste;automovel;22;GM/ONIX;2167
+uf;DF;Centro-Oeste;automovel;23;GM/TRACKER;1968
+uf;DF;Centro-Oeste;automovel;24;FIAT/MOBI;1906
+uf;DF;Centro-Oeste;automovel;25;TOYOTA/COROLLA;1821
+uf;DF;Centro-Oeste;automovel;26;RENAULT/KWID;1812
+uf;DF;Centro-Oeste;automovel;27;OMODA JAECOO/OMODA 5 ou JAECOO 5;1789
+uf;DF;Centro-Oeste;automovel;28;NISSAN/KICKS;1759
+uf;DF;Centro-Oeste;automovel;29;HONDA/CITY (sedã e hatch);1725
+uf;DF;Centro-Oeste;automovel;30;VW/VIRTUS;1371
+uf;DF;Centro-Oeste;automovel;31;CAOA CHERY/TIGGO 7;1330
+uf;DF;Centro-Oeste;automovel;32;TOYOTA/YARIS CROSS;1112
+uf;DF;Centro-Oeste;automovel;33;GM/ONIX PLUS;1088
+uf;DF;Centro-Oeste;automovel;34;HONDA/WR-V;1069
+uf;DF;Centro-Oeste;automovel;35;CITROEN/BASALT;1004
+uf;DF;Centro-Oeste;automovel;36;GEELY/EX5 EM-I;966
+uf;DF;Centro-Oeste;automovel;37;TOYOTA/HILUX SW4;951
+uf;DF;Centro-Oeste;automovel;38;CITROEN/C3;828
+uf;DF;Centro-Oeste;automovel;39;CAOA CHERY/TIGGO 5X;824
+uf;DF;Centro-Oeste;automovel;40;CAOA CHERY/TIGGO 8;805
+uf;DF;Centro-Oeste;automovel;41;HYUNDAI/HB20S;780
+uf;DF;Centro-Oeste;automovel;42;FIAT/CRONOS;773
+uf;DF;Centro-Oeste;automovel;43;RENAULT/KARDIAN;714
+uf;DF;Centro-Oeste;automovel;44;RENAULT/DUSTER;645
+uf;DF;Centro-Oeste;automovel;45;GWM/ORA 05;638
+uf;DF;Centro-Oeste;automovel;46;JEEP/COMMANDER;636
+uf;DF;Centro-Oeste;automovel;47;LEAPMOTOR/C10;523
+uf;DF;Centro-Oeste;automovel;48;GM/SPIN;458
+uf;DF;Centro-Oeste;automovel;49;NISSAN/KAIT;454
+uf;DF;Centro-Oeste;automovel;50;GM/SONIC;320
+uf;DF;Centro-Oeste;automovel;51;VW/TAOS;279
+uf;DF;Centro-Oeste;automovel;52;FORD/TERRITORY;267
+uf;DF;Centro-Oeste;automovel;53;HYUNDAI/I20;210
+uf;DF;Centro-Oeste;automovel;54;JEEP/AVENGER;204
+uf;DF;Centro-Oeste;automovel;55;RENAULT/E-KWID;117
+uf;DF;Centro-Oeste;automovel;56;BYD/ATTO 2;78
+uf;DF;Centro-Oeste;comercial_leve;1;FIAT/STRADA;4578
+uf;DF;Centro-Oeste;comercial_leve;2;FIAT/TORO;2594
+uf;DF;Centro-Oeste;comercial_leve;3;FORD/RANGER;2035
+uf;DF;Centro-Oeste;comercial_leve;4;TOYOTA/HILUX;1867
+uf;DF;Centro-Oeste;comercial_leve;5;VW/SAVEIRO;1284
+uf;DF;Centro-Oeste;comercial_leve;6;RAM/RAMPAGE;1000
+uf;DF;Centro-Oeste;comercial_leve;7;GM/S10;864
+uf;DF;Centro-Oeste;comercial_leve;8;MITSUBISHI/TRITON;817
+uf;DF;Centro-Oeste;comercial_leve;9;FIAT/FIORINO;588
+uf;DF;Centro-Oeste;comercial_leve;10;RENAULT/OROCH;339
+uf;DF;Centro-Oeste;comercial_leve;11;FIAT/TITANO;302
+uf;DF;Centro-Oeste;comercial_leve;12;GM/MONTANA;267
+uf;DF;Centro-Oeste;comercial_leve;13;RENAULT/MASTER;235
+uf;DF;Centro-Oeste;comercial_leve;14;GWM/POER;233
+uf;DF;Centro-Oeste;comercial_leve;15;FORD/MAVERICK;233
+uf;DF;Centro-Oeste;comercial_leve;16;RAM/DAKOTA;118
+uf;DF;Centro-Oeste;comercial_leve;17;VW/AMAROK;21
+uf;ES;Sudeste;automovel;1;HYUNDAI/CRETA;3558
+uf;ES;Sudeste;automovel;2;TOYOTA/COROLLA CROSS;2921
+uf;ES;Sudeste;automovel;3;VW/POLO;2357
+uf;ES;Sudeste;automovel;4;JEEP/COMPASS;2346
+uf;ES;Sudeste;automovel;5;VW/T CROSS;2293
+uf;ES;Sudeste;automovel;6;FIAT/ARGO;2165
+uf;ES;Sudeste;automovel;7;FIAT/FASTBACK;2097
+uf;ES;Sudeste;automovel;8;TOYOTA/COROLLA;2051
+uf;ES;Sudeste;automovel;9;GWM/HAVAL H6;1908
+uf;ES;Sudeste;automovel;10;GM/TRACKER;1846
+uf;ES;Sudeste;automovel;11;HONDA/HR-V;1774
+uf;ES;Sudeste;automovel;12;NISSAN/KICKS;1716
+uf;ES;Sudeste;automovel;13;HYUNDAI/HB20;1716
+uf;ES;Sudeste;automovel;14;VW/TERA;1646
+uf;ES;Sudeste;automovel;15;FIAT/MOBI;1599
+uf;ES;Sudeste;automovel;16;FIAT/PULSE;1587
+uf;ES;Sudeste;automovel;17;GM/ONIX;1584
+uf;ES;Sudeste;automovel;18;VW/NIVUS;1492
+uf;ES;Sudeste;automovel;19;JEEP/RENEGADE;1469
+uf;ES;Sudeste;automovel;20;CAOA CHERY/TIGGO 7;1426
+uf;ES;Sudeste;automovel;21;BYD/DOLPHIN MINI;1413
+uf;ES;Sudeste;automovel;22;TOYOTA/YARIS CROSS;1128
+uf;ES;Sudeste;automovel;23;FIAT/CRONOS;1082
+uf;ES;Sudeste;automovel;24;RENAULT/KWID;1067
+uf;ES;Sudeste;automovel;25;OMODA JAECOO/JAECOO 7;1059
+uf;ES;Sudeste;automovel;26;OMODA JAECOO/OMODA 5 ou JAECOO 5;1057
+uf;ES;Sudeste;automovel;27;HYUNDAI/HB20S;1003
+uf;ES;Sudeste;automovel;28;GM/ONIX PLUS;985
+uf;ES;Sudeste;automovel;29;BYD/SONG PRO;984
+uf;ES;Sudeste;automovel;30;VW/VIRTUS;975
+uf;ES;Sudeste;automovel;31;BYD/DOLPHIN;966
+uf;ES;Sudeste;automovel;32;CAOA CHERY/TIGGO 8;912
+uf;ES;Sudeste;automovel;33;HONDA/CITY (sedã e hatch);881
+uf;ES;Sudeste;automovel;34;TOYOTA/HILUX SW4;878
+uf;ES;Sudeste;automovel;35;BYD/SONG PLUS;873
+uf;ES;Sudeste;automovel;36;CAOA CHERY/TIGGO 5X;796
+uf;ES;Sudeste;automovel;37;FORD/TERRITORY;687
+uf;ES;Sudeste;automovel;38;CITROEN/BASALT;653
+uf;ES;Sudeste;automovel;39;HONDA/WR-V;608
+uf;ES;Sudeste;automovel;40;NISSAN/KAIT;576
+uf;ES;Sudeste;automovel;41;GM/SPIN;551
+uf;ES;Sudeste;automovel;42;GEELY/EX2;510
+uf;ES;Sudeste;automovel;43;JEEP/COMMANDER;501
+uf;ES;Sudeste;automovel;44;CITROEN/C3;496
+uf;ES;Sudeste;automovel;45;RENAULT/DUSTER;384
+uf;ES;Sudeste;automovel;46;BYD/KING;379
+uf;ES;Sudeste;automovel;47;RENAULT/KARDIAN;373
+uf;ES;Sudeste;automovel;48;VW/TAOS;271
+uf;ES;Sudeste;automovel;49;GM/SONIC;266
+uf;ES;Sudeste;automovel;50;GEELY/EX5 EM-I;247
+uf;ES;Sudeste;automovel;51;HYUNDAI/I20;150
+uf;ES;Sudeste;automovel;52;LEAPMOTOR/C10;140
+uf;ES;Sudeste;automovel;53;GWM/ORA 05;112
+uf;ES;Sudeste;automovel;54;JEEP/AVENGER;71
+uf;ES;Sudeste;automovel;55;RENAULT/E-KWID;61
+uf;ES;Sudeste;automovel;56;BYD/ATTO 2;20
+uf;ES;Sudeste;comercial_leve;1;FIAT/STRADA;9890
+uf;ES;Sudeste;comercial_leve;2;TOYOTA/HILUX;3938
+uf;ES;Sudeste;comercial_leve;3;FIAT/TORO;3207
+uf;ES;Sudeste;comercial_leve;4;FORD/RANGER;3205
+uf;ES;Sudeste;comercial_leve;5;VW/SAVEIRO;2239
+uf;ES;Sudeste;comercial_leve;6;GM/S10;1817
+uf;ES;Sudeste;comercial_leve;7;RAM/RAMPAGE;1483
+uf;ES;Sudeste;comercial_leve;8;FIAT/FIORINO;498
+uf;ES;Sudeste;comercial_leve;9;GM/MONTANA;461
+uf;ES;Sudeste;comercial_leve;10;MITSUBISHI/TRITON;437
+uf;ES;Sudeste;comercial_leve;11;RENAULT/OROCH;369
+uf;ES;Sudeste;comercial_leve;12;GWM/POER;329
+uf;ES;Sudeste;comercial_leve;13;FORD/MAVERICK;314
+uf;ES;Sudeste;comercial_leve;14;RENAULT/MASTER;228
+uf;ES;Sudeste;comercial_leve;15;FIAT/TITANO;161
+uf;ES;Sudeste;comercial_leve;16;RAM/DAKOTA;110
+uf;ES;Sudeste;comercial_leve;17;VW/AMAROK;59
+uf;GO;Centro-Oeste;automovel;1;VW/POLO;5896
+uf;GO;Centro-Oeste;automovel;2;HYUNDAI/CRETA;5757
+uf;GO;Centro-Oeste;automovel;3;HONDA/HR-V;4234
+uf;GO;Centro-Oeste;automovel;4;VW/T CROSS;3628
+uf;GO;Centro-Oeste;automovel;5;FIAT/FASTBACK;3166
+uf;GO;Centro-Oeste;automovel;6;FIAT/ARGO;3125
+uf;GO;Centro-Oeste;automovel;7;HYUNDAI/HB20;2810
+uf;GO;Centro-Oeste;automovel;8;BYD/DOLPHIN MINI;2770
+uf;GO;Centro-Oeste;automovel;9;CAOA CHERY/TIGGO 7;2756
+uf;GO;Centro-Oeste;automovel;10;TOYOTA/COROLLA CROSS;2736
+uf;GO;Centro-Oeste;automovel;11;JEEP/COMPASS;2702
+uf;GO;Centro-Oeste;automovel;12;VW/NIVUS;2626
+uf;GO;Centro-Oeste;automovel;13;VW/TERA;2507
+uf;GO;Centro-Oeste;automovel;14;GM/ONIX;2404
+uf;GO;Centro-Oeste;automovel;15;GM/TRACKER;2113
+uf;GO;Centro-Oeste;automovel;16;FIAT/MOBI;2037
+uf;GO;Centro-Oeste;automovel;17;BYD/DOLPHIN;1812
+uf;GO;Centro-Oeste;automovel;18;GWM/HAVAL H6;1774
+uf;GO;Centro-Oeste;automovel;19;FIAT/PULSE;1726
+uf;GO;Centro-Oeste;automovel;20;HONDA/CITY (sedã e hatch);1685
+uf;GO;Centro-Oeste;automovel;21;VW/VIRTUS;1508
+uf;GO;Centro-Oeste;automovel;22;BYD/SONG PRO;1503
+uf;GO;Centro-Oeste;automovel;23;TOYOTA/HILUX SW4;1502
+uf;GO;Centro-Oeste;automovel;24;TOYOTA/COROLLA;1486
+uf;GO;Centro-Oeste;automovel;25;BYD/SONG PLUS;1472
+uf;GO;Centro-Oeste;automovel;26;NISSAN/KICKS;1445
+uf;GO;Centro-Oeste;automovel;27;RENAULT/DUSTER;1410
+uf;GO;Centro-Oeste;automovel;28;HYUNDAI/HB20S;1330
+uf;GO;Centro-Oeste;automovel;29;JEEP/RENEGADE;1324
+uf;GO;Centro-Oeste;automovel;30;CAOA CHERY/TIGGO 5X;1264
+uf;GO;Centro-Oeste;automovel;31;HONDA/WR-V;1261
+uf;GO;Centro-Oeste;automovel;32;CAOA CHERY/TIGGO 8;1184
+uf;GO;Centro-Oeste;automovel;33;RENAULT/KWID;1101
+uf;GO;Centro-Oeste;automovel;34;GM/ONIX PLUS;1067
+uf;GO;Centro-Oeste;automovel;35;FORD/TERRITORY;973
+uf;GO;Centro-Oeste;automovel;36;TOYOTA/YARIS CROSS;954
+uf;GO;Centro-Oeste;automovel;37;OMODA JAECOO/JAECOO 7;886
+uf;GO;Centro-Oeste;automovel;38;FIAT/CRONOS;879
+uf;GO;Centro-Oeste;automovel;39;GEELY/EX2;815
+uf;GO;Centro-Oeste;automovel;40;JEEP/COMMANDER;808
+uf;GO;Centro-Oeste;automovel;41;OMODA JAECOO/OMODA 5 ou JAECOO 5;783
+uf;GO;Centro-Oeste;automovel;42;BYD/KING;755
+uf;GO;Centro-Oeste;automovel;43;CITROEN/BASALT;698
+uf;GO;Centro-Oeste;automovel;44;CITROEN/C3;612
+uf;GO;Centro-Oeste;automovel;45;GM/SPIN;540
+uf;GO;Centro-Oeste;automovel;46;NISSAN/KAIT;458
+uf;GO;Centro-Oeste;automovel;47;RENAULT/KARDIAN;407
+uf;GO;Centro-Oeste;automovel;48;VW/TAOS;303
+uf;GO;Centro-Oeste;automovel;49;GM/SONIC;280
+uf;GO;Centro-Oeste;automovel;50;GEELY/EX5 EM-I;264
+uf;GO;Centro-Oeste;automovel;51;HYUNDAI/I20;170
+uf;GO;Centro-Oeste;automovel;52;LEAPMOTOR/C10;151
+uf;GO;Centro-Oeste;automovel;53;JEEP/AVENGER;115
+uf;GO;Centro-Oeste;automovel;54;GWM/ORA 05;93
+uf;GO;Centro-Oeste;automovel;55;BYD/ATTO 2;36
+uf;GO;Centro-Oeste;automovel;56;RENAULT/E-KWID;23
+uf;GO;Centro-Oeste;comercial_leve;1;FIAT/STRADA;12118
+uf;GO;Centro-Oeste;comercial_leve;2;FORD/RANGER;5720
+uf;GO;Centro-Oeste;comercial_leve;3;TOYOTA/HILUX;5172
+uf;GO;Centro-Oeste;comercial_leve;4;FIAT/TORO;4570
+uf;GO;Centro-Oeste;comercial_leve;5;GM/S10;3391
+uf;GO;Centro-Oeste;comercial_leve;6;VW/SAVEIRO;2747
+uf;GO;Centro-Oeste;comercial_leve;7;RAM/RAMPAGE;1586
+uf;GO;Centro-Oeste;comercial_leve;8;MITSUBISHI/TRITON;1569
+uf;GO;Centro-Oeste;comercial_leve;9;RENAULT/OROCH;1027
+uf;GO;Centro-Oeste;comercial_leve;10;RENAULT/MASTER;759
+uf;GO;Centro-Oeste;comercial_leve;11;FIAT/FIORINO;731
+uf;GO;Centro-Oeste;comercial_leve;12;GWM/POER;663
+uf;GO;Centro-Oeste;comercial_leve;13;GM/MONTANA;621
+uf;GO;Centro-Oeste;comercial_leve;14;RAM/DAKOTA;344
+uf;GO;Centro-Oeste;comercial_leve;15;FIAT/TITANO;319
+uf;GO;Centro-Oeste;comercial_leve;16;VW/AMAROK;282
+uf;GO;Centro-Oeste;comercial_leve;17;FORD/MAVERICK;247
+uf;MA;Nordeste;automovel;1;VW/POLO;2171
+uf;MA;Nordeste;automovel;2;FIAT/ARGO;2100
+uf;MA;Nordeste;automovel;3;HYUNDAI/CRETA;2093
+uf;MA;Nordeste;automovel;4;FIAT/MOBI;2007
+uf;MA;Nordeste;automovel;5;BYD/DOLPHIN MINI;1785
+uf;MA;Nordeste;automovel;6;FIAT/PULSE;1439
+uf;MA;Nordeste;automovel;7;HONDA/HR-V;1350
+uf;MA;Nordeste;automovel;8;HYUNDAI/HB20;1151
+uf;MA;Nordeste;automovel;9;VW/TERA;1120
+uf;MA;Nordeste;automovel;10;GM/ONIX;1060
+uf;MA;Nordeste;automovel;11;FIAT/FASTBACK;1008
+uf;MA;Nordeste;automovel;12;TOYOTA/COROLLA CROSS;1007
+uf;MA;Nordeste;automovel;13;JEEP/COMPASS;956
+uf;MA;Nordeste;automovel;14;GM/TRACKER;951
+uf;MA;Nordeste;automovel;15;VW/T CROSS;893
+uf;MA;Nordeste;automovel;16;TOYOTA/HILUX SW4;774
+uf;MA;Nordeste;automovel;17;RENAULT/KWID;729
+uf;MA;Nordeste;automovel;18;RENAULT/DUSTER;702
+uf;MA;Nordeste;automovel;19;JEEP/RENEGADE;674
+uf;MA;Nordeste;automovel;20;VW/NIVUS;671
+uf;MA;Nordeste;automovel;21;TOYOTA/COROLLA;639
+uf;MA;Nordeste;automovel;22;BYD/DOLPHIN;628
+uf;MA;Nordeste;automovel;23;GM/SPIN;618
+uf;MA;Nordeste;automovel;24;NISSAN/KICKS;591
+uf;MA;Nordeste;automovel;25;GEELY/EX2;577
+uf;MA;Nordeste;automovel;26;TOYOTA/YARIS CROSS;522
+uf;MA;Nordeste;automovel;27;HONDA/WR-V;502
+uf;MA;Nordeste;automovel;28;FIAT/CRONOS;500
+uf;MA;Nordeste;automovel;29;CAOA CHERY/TIGGO 7;497
+uf;MA;Nordeste;automovel;30;RENAULT/KARDIAN;496
+uf;MA;Nordeste;automovel;31;HONDA/CITY (sedã e hatch);493
+uf;MA;Nordeste;automovel;32;HYUNDAI/HB20S;436
+uf;MA;Nordeste;automovel;33;BYD/SONG PRO;410
+uf;MA;Nordeste;automovel;34;CITROEN/C3;391
+uf;MA;Nordeste;automovel;35;GWM/HAVAL H6;370
+uf;MA;Nordeste;automovel;36;CITROEN/BASALT;311
+uf;MA;Nordeste;automovel;37;VW/VIRTUS;291
+uf;MA;Nordeste;automovel;38;NISSAN/KAIT;283
+uf;MA;Nordeste;automovel;39;JEEP/COMMANDER;269
+uf;MA;Nordeste;automovel;40;CAOA CHERY/TIGGO 5X;250
+uf;MA;Nordeste;automovel;41;BYD/SONG PLUS;248
+uf;MA;Nordeste;automovel;42;GM/ONIX PLUS;216
+uf;MA;Nordeste;automovel;43;CAOA CHERY/TIGGO 8;183
+uf;MA;Nordeste;automovel;44;GEELY/EX5 EM-I;160
+uf;MA;Nordeste;automovel;45;FORD/TERRITORY;147
+uf;MA;Nordeste;automovel;46;BYD/KING;142
+uf;MA;Nordeste;automovel;47;GM/SONIC;123
+uf;MA;Nordeste;automovel;48;OMODA JAECOO/OMODA 5 ou JAECOO 5;113
+uf;MA;Nordeste;automovel;49;OMODA JAECOO/JAECOO 7;109
+uf;MA;Nordeste;automovel;50;HYUNDAI/I20;103
+uf;MA;Nordeste;automovel;51;GWM/ORA 05;101
+uf;MA;Nordeste;automovel;52;LEAPMOTOR/C10;60
+uf;MA;Nordeste;automovel;53;VW/TAOS;53
+uf;MA;Nordeste;automovel;54;RENAULT/E-KWID;48
+uf;MA;Nordeste;automovel;55;JEEP/AVENGER;35
+uf;MA;Nordeste;automovel;56;BYD/ATTO 2;8
+uf;MA;Nordeste;comercial_leve;1;FIAT/STRADA;6187
+uf;MA;Nordeste;comercial_leve;2;TOYOTA/HILUX;3020
+uf;MA;Nordeste;comercial_leve;3;FORD/RANGER;1101
+uf;MA;Nordeste;comercial_leve;4;GM/S10;865
+uf;MA;Nordeste;comercial_leve;5;VW/SAVEIRO;786
+uf;MA;Nordeste;comercial_leve;6;RENAULT/OROCH;743
+uf;MA;Nordeste;comercial_leve;7;FIAT/TORO;720
+uf;MA;Nordeste;comercial_leve;8;RENAULT/MASTER;598
+uf;MA;Nordeste;comercial_leve;9;RAM/RAMPAGE;448
+uf;MA;Nordeste;comercial_leve;10;GM/MONTANA;327
+uf;MA;Nordeste;comercial_leve;11;MITSUBISHI/TRITON;308
+uf;MA;Nordeste;comercial_leve;12;FIAT/FIORINO;306
+uf;MA;Nordeste;comercial_leve;13;GWM/POER;157
+uf;MA;Nordeste;comercial_leve;14;FIAT/TITANO;121
+uf;MA;Nordeste;comercial_leve;15;RAM/DAKOTA;65
+uf;MA;Nordeste;comercial_leve;16;FORD/MAVERICK;34
+uf;MA;Nordeste;comercial_leve;17;VW/AMAROK;15
+uf;MG;Sudeste;automovel;1;FIAT/ARGO;97662
+uf;MG;Sudeste;automovel;2;FIAT/MOBI;65679
+uf;MG;Sudeste;automovel;3;VW/POLO;55685
+uf;MG;Sudeste;automovel;4;HYUNDAI/HB20;54861
+uf;MG;Sudeste;automovel;5;GM/ONIX;48312
+uf;MG;Sudeste;automovel;6;GM/ONIX PLUS;42440
+uf;MG;Sudeste;automovel;7;VW/T CROSS;31301
+uf;MG;Sudeste;automovel;8;FIAT/PULSE;30186
+uf;MG;Sudeste;automovel;9;HYUNDAI/HB20S;28356
+uf;MG;Sudeste;automovel;10;VW/TERA;27299
+uf;MG;Sudeste;automovel;11;RENAULT/KWID;25629
+uf;MG;Sudeste;automovel;12;HYUNDAI/CRETA;22702
+uf;MG;Sudeste;automovel;13;JEEP/COMPASS;20681
+uf;MG;Sudeste;automovel;14;FIAT/FASTBACK;20024
+uf;MG;Sudeste;automovel;15;FIAT/CRONOS;19351
+uf;MG;Sudeste;automovel;16;VW/VIRTUS;16815
+uf;MG;Sudeste;automovel;17;NISSAN/KICKS;16519
+uf;MG;Sudeste;automovel;18;GM/TRACKER;14813
+uf;MG;Sudeste;automovel;19;JEEP/RENEGADE;14589
+uf;MG;Sudeste;automovel;20;VW/NIVUS;12798
+uf;MG;Sudeste;automovel;21;HONDA/HR-V;11126
+uf;MG;Sudeste;automovel;22;GM/SPIN;7228
+uf;MG;Sudeste;automovel;23;BYD/DOLPHIN MINI;6754
+uf;MG;Sudeste;automovel;24;TOYOTA/COROLLA CROSS;6428
+uf;MG;Sudeste;automovel;25;HONDA/CITY (sedã e hatch);6277
+uf;MG;Sudeste;automovel;26;JEEP/COMMANDER;6088
+uf;MG;Sudeste;automovel;27;GWM/HAVAL H6;5644
+uf;MG;Sudeste;automovel;28;CITROEN/BASALT;5388
+uf;MG;Sudeste;automovel;29;NISSAN/KAIT;5107
+uf;MG;Sudeste;automovel;30;BYD/DOLPHIN;4749
+uf;MG;Sudeste;automovel;31;TOYOTA/COROLLA;4446
+uf;MG;Sudeste;automovel;32;CITROEN/C3;4030
+uf;MG;Sudeste;automovel;33;BYD/SONG PLUS;3943
+uf;MG;Sudeste;automovel;34;GM/SONIC;3899
+uf;MG;Sudeste;automovel;35;BYD/SONG PRO;3772
+uf;MG;Sudeste;automovel;36;HYUNDAI/I20;3696
+uf;MG;Sudeste;automovel;37;CAOA CHERY/TIGGO 7;3603
+uf;MG;Sudeste;automovel;38;RENAULT/DUSTER;3222
+uf;MG;Sudeste;automovel;39;VW/TAOS;2869
+uf;MG;Sudeste;automovel;40;HONDA/WR-V;2621
+uf;MG;Sudeste;automovel;41;TOYOTA/YARIS CROSS;2615
+uf;MG;Sudeste;automovel;42;RENAULT/KARDIAN;2595
+uf;MG;Sudeste;automovel;43;CAOA CHERY/TIGGO 5X;2241
+uf;MG;Sudeste;automovel;44;CAOA CHERY/TIGGO 8;2006
+uf;MG;Sudeste;automovel;45;GEELY/EX2;1821
+uf;MG;Sudeste;automovel;46;TOYOTA/HILUX SW4;1730
+uf;MG;Sudeste;automovel;47;BYD/KING;1335
+uf;MG;Sudeste;automovel;48;OMODA JAECOO/OMODA 5 ou JAECOO 5;1325
+uf;MG;Sudeste;automovel;49;OMODA JAECOO/JAECOO 7;1232
+uf;MG;Sudeste;automovel;50;FORD/TERRITORY;971
+uf;MG;Sudeste;automovel;51;LEAPMOTOR/C10;960
+uf;MG;Sudeste;automovel;52;GEELY/EX5 EM-I;540
+uf;MG;Sudeste;automovel;53;RENAULT/E-KWID;464
+uf;MG;Sudeste;automovel;54;GWM/ORA 05;337
+uf;MG;Sudeste;automovel;55;JEEP/AVENGER;228
+uf;MG;Sudeste;automovel;56;BYD/ATTO 2;100
+uf;MG;Sudeste;comercial_leve;1;FIAT/STRADA;80046
+uf;MG;Sudeste;comercial_leve;2;VW/SAVEIRO;23566
+uf;MG;Sudeste;comercial_leve;3;FIAT/TORO;21785
+uf;MG;Sudeste;comercial_leve;4;FIAT/FIORINO;17045
+uf;MG;Sudeste;comercial_leve;5;TOYOTA/HILUX;12891
+uf;MG;Sudeste;comercial_leve;6;GM/S10;11024
+uf;MG;Sudeste;comercial_leve;7;RAM/RAMPAGE;8436
+uf;MG;Sudeste;comercial_leve;8;GM/MONTANA;6139
+uf;MG;Sudeste;comercial_leve;9;FORD/RANGER;5465
+uf;MG;Sudeste;comercial_leve;10;RENAULT/MASTER;3778
+uf;MG;Sudeste;comercial_leve;11;RENAULT/OROCH;2891
+uf;MG;Sudeste;comercial_leve;12;MITSUBISHI/TRITON;2134
+uf;MG;Sudeste;comercial_leve;13;FIAT/TITANO;829
+uf;MG;Sudeste;comercial_leve;14;FORD/MAVERICK;602
+uf;MG;Sudeste;comercial_leve;15;RAM/DAKOTA;485
+uf;MG;Sudeste;comercial_leve;16;VW/AMAROK;461
+uf;MG;Sudeste;comercial_leve;17;GWM/POER;442
+uf;MS;Centro-Oeste;automovel;1;VW/POLO;2223
+uf;MS;Centro-Oeste;automovel;2;HONDA/HR-V;1553
+uf;MS;Centro-Oeste;automovel;3;VW/T CROSS;1493
+uf;MS;Centro-Oeste;automovel;4;TOYOTA/COROLLA CROSS;1480
+uf;MS;Centro-Oeste;automovel;5;HYUNDAI/CRETA;1430
+uf;MS;Centro-Oeste;automovel;6;VW/TERA;1287
+uf;MS;Centro-Oeste;automovel;7;GM/TRACKER;1282
+uf;MS;Centro-Oeste;automovel;8;JEEP/COMPASS;1224
+uf;MS;Centro-Oeste;automovel;9;GM/ONIX;1180
+uf;MS;Centro-Oeste;automovel;10;GWM/HAVAL H6;1069
+uf;MS;Centro-Oeste;automovel;11;FIAT/FASTBACK;1047
+uf;MS;Centro-Oeste;automovel;12;VW/NIVUS;970
+uf;MS;Centro-Oeste;automovel;13;HYUNDAI/HB20;959
+uf;MS;Centro-Oeste;automovel;14;FIAT/MOBI;954
+uf;MS;Centro-Oeste;automovel;15;FIAT/ARGO;856
+uf;MS;Centro-Oeste;automovel;16;CAOA CHERY/TIGGO 7;764
+uf;MS;Centro-Oeste;automovel;17;TOYOTA/COROLLA;757
+uf;MS;Centro-Oeste;automovel;18;BYD/DOLPHIN MINI;742
+uf;MS;Centro-Oeste;automovel;19;VW/VIRTUS;725
+uf;MS;Centro-Oeste;automovel;20;FIAT/PULSE;719
+uf;MS;Centro-Oeste;automovel;21;TOYOTA/HILUX SW4;686
+uf;MS;Centro-Oeste;automovel;22;TOYOTA/YARIS CROSS;667
+uf;MS;Centro-Oeste;automovel;23;RENAULT/KWID;623
+uf;MS;Centro-Oeste;automovel;24;HONDA/CITY (sedã e hatch);577
+uf;MS;Centro-Oeste;automovel;25;JEEP/RENEGADE;521
+uf;MS;Centro-Oeste;automovel;26;GM/ONIX PLUS;510
+uf;MS;Centro-Oeste;automovel;27;HONDA/WR-V;468
+uf;MS;Centro-Oeste;automovel;28;NISSAN/KICKS;452
+uf;MS;Centro-Oeste;automovel;29;CAOA CHERY/TIGGO 8;445
+uf;MS;Centro-Oeste;automovel;30;CITROEN/BASALT;442
+uf;MS;Centro-Oeste;automovel;31;HYUNDAI/HB20S;385
+uf;MS;Centro-Oeste;automovel;32;FORD/TERRITORY;352
+uf;MS;Centro-Oeste;automovel;33;CAOA CHERY/TIGGO 5X;348
+uf;MS;Centro-Oeste;automovel;34;BYD/SONG PRO;337
+uf;MS;Centro-Oeste;automovel;35;CITROEN/C3;325
+uf;MS;Centro-Oeste;automovel;36;BYD/DOLPHIN;297
+uf;MS;Centro-Oeste;automovel;37;JEEP/COMMANDER;281
+uf;MS;Centro-Oeste;automovel;38;FIAT/CRONOS;257
+uf;MS;Centro-Oeste;automovel;39;BYD/SONG PLUS;233
+uf;MS;Centro-Oeste;automovel;40;RENAULT/KARDIAN;228
+uf;MS;Centro-Oeste;automovel;41;GM/SPIN;211
+uf;MS;Centro-Oeste;automovel;42;GEELY/EX2;210
+uf;MS;Centro-Oeste;automovel;43;VW/TAOS;208
+uf;MS;Centro-Oeste;automovel;44;OMODA JAECOO/JAECOO 7;204
+uf;MS;Centro-Oeste;automovel;45;GM/SONIC;201
+uf;MS;Centro-Oeste;automovel;46;RENAULT/DUSTER;190
+uf;MS;Centro-Oeste;automovel;47;LEAPMOTOR/C10;141
+uf;MS;Centro-Oeste;automovel;48;OMODA JAECOO/OMODA 5 ou JAECOO 5;129
+uf;MS;Centro-Oeste;automovel;49;BYD/KING;128
+uf;MS;Centro-Oeste;automovel;50;GEELY/EX5 EM-I;123
+uf;MS;Centro-Oeste;automovel;51;NISSAN/KAIT;108
+uf;MS;Centro-Oeste;automovel;52;HYUNDAI/I20;103
+uf;MS;Centro-Oeste;automovel;53;GWM/ORA 05;58
+uf;MS;Centro-Oeste;automovel;54;JEEP/AVENGER;43
+uf;MS;Centro-Oeste;automovel;55;RENAULT/E-KWID;41
+uf;MS;Centro-Oeste;automovel;56;BYD/ATTO 2;8
+uf;MS;Centro-Oeste;comercial_leve;1;FIAT/STRADA;3589
+uf;MS;Centro-Oeste;comercial_leve;2;TOYOTA/HILUX;2358
+uf;MS;Centro-Oeste;comercial_leve;3;FORD/RANGER;1959
+uf;MS;Centro-Oeste;comercial_leve;4;GM/S10;1721
+uf;MS;Centro-Oeste;comercial_leve;5;FIAT/TORO;1345
+uf;MS;Centro-Oeste;comercial_leve;6;VW/SAVEIRO;1275
+uf;MS;Centro-Oeste;comercial_leve;7;RAM/RAMPAGE;710
+uf;MS;Centro-Oeste;comercial_leve;8;MITSUBISHI/TRITON;599
+uf;MS;Centro-Oeste;comercial_leve;9;GM/MONTANA;478
+uf;MS;Centro-Oeste;comercial_leve;10;GWM/POER;205
+uf;MS;Centro-Oeste;comercial_leve;11;FIAT/FIORINO;193
+uf;MS;Centro-Oeste;comercial_leve;12;RENAULT/MASTER;166
+uf;MS;Centro-Oeste;comercial_leve;13;RENAULT/OROCH;149
+uf;MS;Centro-Oeste;comercial_leve;14;FORD/MAVERICK;145
+uf;MS;Centro-Oeste;comercial_leve;15;VW/AMAROK;111
+uf;MS;Centro-Oeste;comercial_leve;16;RAM/DAKOTA;106
+uf;MS;Centro-Oeste;comercial_leve;17;FIAT/TITANO;100
+uf;MT;Centro-Oeste;automovel;1;HYUNDAI/CRETA;4151
+uf;MT;Centro-Oeste;automovel;2;VW/POLO;3712
+uf;MT;Centro-Oeste;automovel;3;TOYOTA/COROLLA CROSS;2391
+uf;MT;Centro-Oeste;automovel;4;FIAT/ARGO;2211
+uf;MT;Centro-Oeste;automovel;5;VW/T CROSS;2147
+uf;MT;Centro-Oeste;automovel;6;HYUNDAI/HB20;1905
+uf;MT;Centro-Oeste;automovel;7;JEEP/COMPASS;1851
+uf;MT;Centro-Oeste;automovel;8;VW/TERA;1720
+uf;MT;Centro-Oeste;automovel;9;BYD/DOLPHIN MINI;1678
+uf;MT;Centro-Oeste;automovel;10;HONDA/HR-V;1672
+uf;MT;Centro-Oeste;automovel;11;FIAT/MOBI;1656
+uf;MT;Centro-Oeste;automovel;12;FIAT/FASTBACK;1581
+uf;MT;Centro-Oeste;automovel;13;GM/TRACKER;1575
+uf;MT;Centro-Oeste;automovel;14;GM/ONIX;1567
+uf;MT;Centro-Oeste;automovel;15;TOYOTA/COROLLA;1404
+uf;MT;Centro-Oeste;automovel;16;GWM/HAVAL H6;1380
+uf;MT;Centro-Oeste;automovel;17;VW/NIVUS;1373
+uf;MT;Centro-Oeste;automovel;18;RENAULT/DUSTER;1157
+uf;MT;Centro-Oeste;automovel;19;FIAT/PULSE;1107
+uf;MT;Centro-Oeste;automovel;20;TOYOTA/HILUX SW4;1053
+uf;MT;Centro-Oeste;automovel;21;NISSAN/KICKS;1033
+uf;MT;Centro-Oeste;automovel;22;TOYOTA/YARIS CROSS;984
+uf;MT;Centro-Oeste;automovel;23;RENAULT/KWID;971
+uf;MT;Centro-Oeste;automovel;24;JEEP/RENEGADE;921
+uf;MT;Centro-Oeste;automovel;25;CAOA CHERY/TIGGO 7;899
+uf;MT;Centro-Oeste;automovel;26;BYD/SONG PRO;820
+uf;MT;Centro-Oeste;automovel;27;HYUNDAI/HB20S;772
+uf;MT;Centro-Oeste;automovel;28;HONDA/CITY (sedã e hatch);747
+uf;MT;Centro-Oeste;automovel;29;BYD/DOLPHIN;677
+uf;MT;Centro-Oeste;automovel;30;VW/VIRTUS;599
+uf;MT;Centro-Oeste;automovel;31;BYD/SONG PLUS;598
+uf;MT;Centro-Oeste;automovel;32;HONDA/WR-V;485
+uf;MT;Centro-Oeste;automovel;33;GM/ONIX PLUS;481
+uf;MT;Centro-Oeste;automovel;34;FORD/TERRITORY;455
+uf;MT;Centro-Oeste;automovel;35;FIAT/CRONOS;446
+uf;MT;Centro-Oeste;automovel;36;JEEP/COMMANDER;441
+uf;MT;Centro-Oeste;automovel;37;GEELY/EX2;440
+uf;MT;Centro-Oeste;automovel;38;CAOA CHERY/TIGGO 8;428
+uf;MT;Centro-Oeste;automovel;39;CAOA CHERY/TIGGO 5X;403
+uf;MT;Centro-Oeste;automovel;40;BYD/KING;399
+uf;MT;Centro-Oeste;automovel;41;NISSAN/KAIT;384
+uf;MT;Centro-Oeste;automovel;42;RENAULT/KARDIAN;383
+uf;MT;Centro-Oeste;automovel;43;CITROEN/BASALT;366
+uf;MT;Centro-Oeste;automovel;44;OMODA JAECOO/JAECOO 7;317
+uf;MT;Centro-Oeste;automovel;45;GM/SPIN;316
+uf;MT;Centro-Oeste;automovel;46;CITROEN/C3;270
+uf;MT;Centro-Oeste;automovel;47;GM/SONIC;230
+uf;MT;Centro-Oeste;automovel;48;OMODA JAECOO/OMODA 5 ou JAECOO 5;227
+uf;MT;Centro-Oeste;automovel;49;VW/TAOS;184
+uf;MT;Centro-Oeste;automovel;50;LEAPMOTOR/C10;148
+uf;MT;Centro-Oeste;automovel;51;HYUNDAI/I20;126
+uf;MT;Centro-Oeste;automovel;52;GEELY/EX5 EM-I;118
+uf;MT;Centro-Oeste;automovel;53;GWM/ORA 05;94
+uf;MT;Centro-Oeste;automovel;54;JEEP/AVENGER;71
+uf;MT;Centro-Oeste;automovel;55;BYD/ATTO 2;17
+uf;MT;Centro-Oeste;automovel;56;RENAULT/E-KWID;16
+uf;MT;Centro-Oeste;comercial_leve;1;FIAT/STRADA;10137
+uf;MT;Centro-Oeste;comercial_leve;2;TOYOTA/HILUX;5219
+uf;MT;Centro-Oeste;comercial_leve;3;FORD/RANGER;3371
+uf;MT;Centro-Oeste;comercial_leve;4;FIAT/TORO;2323
+uf;MT;Centro-Oeste;comercial_leve;5;GM/S10;2201
+uf;MT;Centro-Oeste;comercial_leve;6;VW/SAVEIRO;1733
+uf;MT;Centro-Oeste;comercial_leve;7;RAM/RAMPAGE;1286
+uf;MT;Centro-Oeste;comercial_leve;8;RENAULT/OROCH;880
+uf;MT;Centro-Oeste;comercial_leve;9;GM/MONTANA;840
+uf;MT;Centro-Oeste;comercial_leve;10;MITSUBISHI/TRITON;803
+uf;MT;Centro-Oeste;comercial_leve;11;FIAT/TITANO;529
+uf;MT;Centro-Oeste;comercial_leve;12;GWM/POER;381
+uf;MT;Centro-Oeste;comercial_leve;13;FIAT/FIORINO;363
+uf;MT;Centro-Oeste;comercial_leve;14;VW/AMAROK;358
+uf;MT;Centro-Oeste;comercial_leve;15;RAM/DAKOTA;329
+uf;MT;Centro-Oeste;comercial_leve;16;RENAULT/MASTER;272
+uf;MT;Centro-Oeste;comercial_leve;17;FORD/MAVERICK;118
+uf;PA;Norte;automovel;1;VW/POLO;3236
+uf;PA;Norte;automovel;2;HYUNDAI/CRETA;3129
+uf;PA;Norte;automovel;3;FIAT/ARGO;2028
+uf;PA;Norte;automovel;4;GM/TRACKER;1977
+uf;PA;Norte;automovel;5;GM/ONIX;1938
+uf;PA;Norte;automovel;6;HYUNDAI/HB20;1934
+uf;PA;Norte;automovel;7;BYD/DOLPHIN MINI;1909
+uf;PA;Norte;automovel;8;HONDA/HR-V;1858
+uf;PA;Norte;automovel;9;FIAT/MOBI;1827
+uf;PA;Norte;automovel;10;VW/TERA;1728
+uf;PA;Norte;automovel;11;TOYOTA/COROLLA CROSS;1346
+uf;PA;Norte;automovel;12;JEEP/COMPASS;1324
+uf;PA;Norte;automovel;13;VW/T CROSS;1250
+uf;PA;Norte;automovel;14;CAOA CHERY/TIGGO 7;1104
+uf;PA;Norte;automovel;15;JEEP/RENEGADE;1048
+uf;PA;Norte;automovel;16;FIAT/FASTBACK;1033
+uf;PA;Norte;automovel;17;FIAT/PULSE;1015
+uf;PA;Norte;automovel;18;RENAULT/KWID;1003
+uf;PA;Norte;automovel;19;TOYOTA/HILUX SW4;996
+uf;PA;Norte;automovel;20;HONDA/WR-V;888
+uf;PA;Norte;automovel;21;VW/NIVUS;878
+uf;PA;Norte;automovel;22;TOYOTA/COROLLA;814
+uf;PA;Norte;automovel;23;NISSAN/KICKS;806
+uf;PA;Norte;automovel;24;TOYOTA/YARIS CROSS;791
+uf;PA;Norte;automovel;25;VW/VIRTUS;783
+uf;PA;Norte;automovel;26;HONDA/CITY (sedã e hatch);727
+uf;PA;Norte;automovel;27;BYD/DOLPHIN;699
+uf;PA;Norte;automovel;28;HYUNDAI/HB20S;667
+uf;PA;Norte;automovel;29;RENAULT/DUSTER;632
+uf;PA;Norte;automovel;30;BYD/SONG PRO;631
+uf;PA;Norte;automovel;31;RENAULT/KARDIAN;594
+uf;PA;Norte;automovel;32;CAOA CHERY/TIGGO 8;575
+uf;PA;Norte;automovel;33;GM/ONIX PLUS;566
+uf;PA;Norte;automovel;34;FIAT/CRONOS;557
+uf;PA;Norte;automovel;35;CAOA CHERY/TIGGO 5X;554
+uf;PA;Norte;automovel;36;JEEP/COMMANDER;476
+uf;PA;Norte;automovel;37;CITROEN/C3;471
+uf;PA;Norte;automovel;38;GM/SPIN;467
+uf;PA;Norte;automovel;39;BYD/SONG PLUS;447
+uf;PA;Norte;automovel;40;GEELY/EX2;417
+uf;PA;Norte;automovel;41;GWM/HAVAL H6;377
+uf;PA;Norte;automovel;42;CITROEN/BASALT;374
+uf;PA;Norte;automovel;43;NISSAN/KAIT;315
+uf;PA;Norte;automovel;44;GM/SONIC;290
+uf;PA;Norte;automovel;45;FORD/TERRITORY;242
+uf;PA;Norte;automovel;46;BYD/KING;216
+uf;PA;Norte;automovel;47;HYUNDAI/I20;214
+uf;PA;Norte;automovel;48;OMODA JAECOO/OMODA 5 ou JAECOO 5;137
+uf;PA;Norte;automovel;49;GEELY/EX5 EM-I;131
+uf;PA;Norte;automovel;50;VW/TAOS;98
+uf;PA;Norte;automovel;51;OMODA JAECOO/JAECOO 7;95
+uf;PA;Norte;automovel;52;LEAPMOTOR/C10;80
+uf;PA;Norte;automovel;53;GWM/ORA 05;64
+uf;PA;Norte;automovel;54;RENAULT/E-KWID;62
+uf;PA;Norte;automovel;55;JEEP/AVENGER;52
+uf;PA;Norte;automovel;56;BYD/ATTO 2;39
+uf;PA;Norte;comercial_leve;1;FIAT/STRADA;6902
+uf;PA;Norte;comercial_leve;2;TOYOTA/HILUX;4565
+uf;PA;Norte;comercial_leve;3;FORD/RANGER;2045
+uf;PA;Norte;comercial_leve;4;GM/S10;1863
+uf;PA;Norte;comercial_leve;5;MITSUBISHI/TRITON;1533
+uf;PA;Norte;comercial_leve;6;VW/SAVEIRO;1190
+uf;PA;Norte;comercial_leve;7;FIAT/TORO;1161
+uf;PA;Norte;comercial_leve;8;GM/MONTANA;1070
+uf;PA;Norte;comercial_leve;9;RENAULT/OROCH;860
+uf;PA;Norte;comercial_leve;10;RAM/RAMPAGE;709
+uf;PA;Norte;comercial_leve;11;FIAT/FIORINO;395
+uf;PA;Norte;comercial_leve;12;FIAT/TITANO;326
+uf;PA;Norte;comercial_leve;13;RENAULT/MASTER;253
+uf;PA;Norte;comercial_leve;14;RAM/DAKOTA;133
+uf;PA;Norte;comercial_leve;15;GWM/POER;106
+uf;PA;Norte;comercial_leve;16;FORD/MAVERICK;66
+uf;PA;Norte;comercial_leve;17;VW/AMAROK;61
+uf;PB;Nordeste;automovel;1;VW/POLO;2953
+uf;PB;Nordeste;automovel;2;TOYOTA/COROLLA CROSS;2112
+uf;PB;Nordeste;automovel;3;VW/T CROSS;2082
+uf;PB;Nordeste;automovel;4;BYD/DOLPHIN MINI;2007
+uf;PB;Nordeste;automovel;5;CAOA CHERY/TIGGO 7;1929
+uf;PB;Nordeste;automovel;6;GM/ONIX;1753
+uf;PB;Nordeste;automovel;7;FIAT/ARGO;1425
+uf;PB;Nordeste;automovel;8;VW/TERA;1414
+uf;PB;Nordeste;automovel;9;HYUNDAI/CRETA;1407
+uf;PB;Nordeste;automovel;10;FIAT/PULSE;1356
+uf;PB;Nordeste;automovel;11;JEEP/COMPASS;1319
+uf;PB;Nordeste;automovel;12;GEELY/EX2;1300
+uf;PB;Nordeste;automovel;13;CAOA CHERY/TIGGO 5X;1217
+uf;PB;Nordeste;automovel;14;GM/TRACKER;1164
+uf;PB;Nordeste;automovel;15;HONDA/HR-V;1111
+uf;PB;Nordeste;automovel;16;NISSAN/KICKS;1110
+uf;PB;Nordeste;automovel;17;FIAT/FASTBACK;1101
+uf;PB;Nordeste;automovel;18;FIAT/MOBI;1097
+uf;PB;Nordeste;automovel;19;HYUNDAI/HB20;1090
+uf;PB;Nordeste;automovel;20;JEEP/RENEGADE;1056
+uf;PB;Nordeste;automovel;21;GWM/HAVAL H6;930
+uf;PB;Nordeste;automovel;22;BYD/DOLPHIN;804
+uf;PB;Nordeste;automovel;23;TOYOTA/COROLLA;803
+uf;PB;Nordeste;automovel;24;VW/NIVUS;767
+uf;PB;Nordeste;automovel;25;CAOA CHERY/TIGGO 8;729
+uf;PB;Nordeste;automovel;26;GM/SPIN;724
+uf;PB;Nordeste;automovel;27;TOYOTA/HILUX SW4;721
+uf;PB;Nordeste;automovel;28;RENAULT/KWID;707
+uf;PB;Nordeste;automovel;29;VW/VIRTUS;631
+uf;PB;Nordeste;automovel;30;BYD/SONG PRO;532
+uf;PB;Nordeste;automovel;31;TOYOTA/YARIS CROSS;504
+uf;PB;Nordeste;automovel;32;NISSAN/KAIT;463
+uf;PB;Nordeste;automovel;33;HONDA/CITY (sedã e hatch);403
+uf;PB;Nordeste;automovel;34;HONDA/WR-V;346
+uf;PB;Nordeste;automovel;35;RENAULT/KARDIAN;329
+uf;PB;Nordeste;automovel;36;GM/ONIX PLUS;325
+uf;PB;Nordeste;automovel;37;OMODA JAECOO/JAECOO 7;310
+uf;PB;Nordeste;automovel;38;FIAT/CRONOS;302
+uf;PB;Nordeste;automovel;39;GEELY/EX5 EM-I;282
+uf;PB;Nordeste;automovel;40;CITROEN/C3;279
+uf;PB;Nordeste;automovel;41;JEEP/COMMANDER;274
+uf;PB;Nordeste;automovel;42;HYUNDAI/HB20S;262
+uf;PB;Nordeste;automovel;43;CITROEN/BASALT;255
+uf;PB;Nordeste;automovel;44;BYD/SONG PLUS;228
+uf;PB;Nordeste;automovel;45;RENAULT/DUSTER;223
+uf;PB;Nordeste;automovel;46;OMODA JAECOO/OMODA 5 ou JAECOO 5;209
+uf;PB;Nordeste;automovel;47;GWM/ORA 05;205
+uf;PB;Nordeste;automovel;48;GM/SONIC;187
+uf;PB;Nordeste;automovel;49;LEAPMOTOR/C10;153
+uf;PB;Nordeste;automovel;50;BYD/KING;110
+uf;PB;Nordeste;automovel;51;HYUNDAI/I20;78
+uf;PB;Nordeste;automovel;52;VW/TAOS;72
+uf;PB;Nordeste;automovel;53;JEEP/AVENGER;47
+uf;PB;Nordeste;automovel;54;RENAULT/E-KWID;36
+uf;PB;Nordeste;automovel;55;FORD/TERRITORY;30
+uf;PB;Nordeste;automovel;56;BYD/ATTO 2;14
+uf;PB;Nordeste;comercial_leve;1;FIAT/STRADA;4018
+uf;PB;Nordeste;comercial_leve;2;TOYOTA/HILUX;1033
+uf;PB;Nordeste;comercial_leve;3;FIAT/TORO;775
+uf;PB;Nordeste;comercial_leve;4;VW/SAVEIRO;738
+uf;PB;Nordeste;comercial_leve;5;RAM/RAMPAGE;546
+uf;PB;Nordeste;comercial_leve;6;GM/S10;300
+uf;PB;Nordeste;comercial_leve;7;FORD/RANGER;255
+uf;PB;Nordeste;comercial_leve;8;RENAULT/MASTER;254
+uf;PB;Nordeste;comercial_leve;9;GM/MONTANA;215
+uf;PB;Nordeste;comercial_leve;10;FIAT/FIORINO;186
+uf;PB;Nordeste;comercial_leve;11;RENAULT/OROCH;158
+uf;PB;Nordeste;comercial_leve;12;MITSUBISHI/TRITON;153
+uf;PB;Nordeste;comercial_leve;13;GWM/POER;125
+uf;PB;Nordeste;comercial_leve;14;FIAT/TITANO;60
+uf;PB;Nordeste;comercial_leve;15;RAM/DAKOTA;39
+uf;PB;Nordeste;comercial_leve;16;FORD/MAVERICK;18
+uf;PB;Nordeste;comercial_leve;17;VW/AMAROK;5
+uf;PE;Nordeste;automovel;1;VW/POLO;5561
+uf;PE;Nordeste;automovel;2;BYD/DOLPHIN MINI;4659
+uf;PE;Nordeste;automovel;3;HYUNDAI/CRETA;3691
+uf;PE;Nordeste;automovel;4;FIAT/ARGO;3550
+uf;PE;Nordeste;automovel;5;GM/ONIX;3316
+uf;PE;Nordeste;automovel;6;VW/T CROSS;3286
+uf;PE;Nordeste;automovel;7;JEEP/COMPASS;3091
+uf;PE;Nordeste;automovel;8;BYD/DOLPHIN;2972
+uf;PE;Nordeste;automovel;9;FIAT/MOBI;2921
+uf;PE;Nordeste;automovel;10;FIAT/PULSE;2892
+uf;PE;Nordeste;automovel;11;HYUNDAI/HB20;2872
+uf;PE;Nordeste;automovel;12;GM/SPIN;2845
+uf;PE;Nordeste;automovel;13;VW/TERA;2730
+uf;PE;Nordeste;automovel;14;JEEP/RENEGADE;2489
+uf;PE;Nordeste;automovel;15;HONDA/HR-V;2415
+uf;PE;Nordeste;automovel;16;GM/TRACKER;2392
+uf;PE;Nordeste;automovel;17;RENAULT/KWID;2366
+uf;PE;Nordeste;automovel;18;TOYOTA/COROLLA CROSS;2308
+uf;PE;Nordeste;automovel;19;CAOA CHERY/TIGGO 7;1988
+uf;PE;Nordeste;automovel;20;GEELY/EX2;1985
+uf;PE;Nordeste;automovel;21;FIAT/FASTBACK;1930
+uf;PE;Nordeste;automovel;22;VW/NIVUS;1842
+uf;PE;Nordeste;automovel;23;NISSAN/KICKS;1810
+uf;PE;Nordeste;automovel;24;CAOA CHERY/TIGGO 5X;1436
+uf;PE;Nordeste;automovel;25;CITROEN/C3;1431
+uf;PE;Nordeste;automovel;26;BYD/SONG PRO;1363
+uf;PE;Nordeste;automovel;27;RENAULT/KARDIAN;1262
+uf;PE;Nordeste;automovel;28;GWM/HAVAL H6;1186
+uf;PE;Nordeste;automovel;29;JEEP/COMMANDER;1127
+uf;PE;Nordeste;automovel;30;TOYOTA/HILUX SW4;1120
+uf;PE;Nordeste;automovel;31;FIAT/CRONOS;1105
+uf;PE;Nordeste;automovel;32;RENAULT/DUSTER;1090
+uf;PE;Nordeste;automovel;33;HONDA/WR-V;1015
+uf;PE;Nordeste;automovel;34;TOYOTA/COROLLA;1006
+uf;PE;Nordeste;automovel;35;VW/VIRTUS;983
+uf;PE;Nordeste;automovel;36;HONDA/CITY (sedã e hatch);981
+uf;PE;Nordeste;automovel;37;GM/ONIX PLUS;975
+uf;PE;Nordeste;automovel;38;TOYOTA/YARIS CROSS;972
+uf;PE;Nordeste;automovel;39;CAOA CHERY/TIGGO 8;948
+uf;PE;Nordeste;automovel;40;OMODA JAECOO/JAECOO 7;947
+uf;PE;Nordeste;automovel;41;HYUNDAI/HB20S;915
+uf;PE;Nordeste;automovel;42;OMODA JAECOO/OMODA 5 ou JAECOO 5;775
+uf;PE;Nordeste;automovel;43;CITROEN/BASALT;736
+uf;PE;Nordeste;automovel;44;BYD/SONG PLUS;718
+uf;PE;Nordeste;automovel;45;NISSAN/KAIT;682
+uf;PE;Nordeste;automovel;46;GEELY/EX5 EM-I;463
+uf;PE;Nordeste;automovel;47;LEAPMOTOR/C10;323
+uf;PE;Nordeste;automovel;48;GWM/ORA 05;282
+uf;PE;Nordeste;automovel;49;BYD/KING;278
+uf;PE;Nordeste;automovel;50;GM/SONIC;270
+uf;PE;Nordeste;automovel;51;HYUNDAI/I20;224
+uf;PE;Nordeste;automovel;52;VW/TAOS;188
+uf;PE;Nordeste;automovel;53;FORD/TERRITORY;163
+uf;PE;Nordeste;automovel;54;JEEP/AVENGER;118
+uf;PE;Nordeste;automovel;55;RENAULT/E-KWID;117
+uf;PE;Nordeste;automovel;56;BYD/ATTO 2;40
+uf;PE;Nordeste;comercial_leve;1;FIAT/STRADA;8658
+uf;PE;Nordeste;comercial_leve;2;FIAT/TORO;2963
+uf;PE;Nordeste;comercial_leve;3;VW/SAVEIRO;1884
+uf;PE;Nordeste;comercial_leve;4;TOYOTA/HILUX;1847
+uf;PE;Nordeste;comercial_leve;5;FIAT/FIORINO;1109
+uf;PE;Nordeste;comercial_leve;6;RAM/RAMPAGE;994
+uf;PE;Nordeste;comercial_leve;7;GM/S10;924
+uf;PE;Nordeste;comercial_leve;8;FORD/RANGER;817
+uf;PE;Nordeste;comercial_leve;9;RENAULT/MASTER;566
+uf;PE;Nordeste;comercial_leve;10;MITSUBISHI/TRITON;555
+uf;PE;Nordeste;comercial_leve;11;RENAULT/OROCH;525
+uf;PE;Nordeste;comercial_leve;12;GM/MONTANA;355
+uf;PE;Nordeste;comercial_leve;13;FIAT/TITANO;166
+uf;PE;Nordeste;comercial_leve;14;GWM/POER;162
+uf;PE;Nordeste;comercial_leve;15;RAM/DAKOTA;68
+uf;PE;Nordeste;comercial_leve;16;FORD/MAVERICK;52
+uf;PE;Nordeste;comercial_leve;17;VW/AMAROK;14
+uf;PI;Nordeste;automovel;1;VW/POLO;2050
+uf;PI;Nordeste;automovel;2;TOYOTA/COROLLA CROSS;1496
+uf;PI;Nordeste;automovel;3;VW/T CROSS;1296
+uf;PI;Nordeste;automovel;4;FIAT/MOBI;1067
+uf;PI;Nordeste;automovel;5;HYUNDAI/CRETA;1059
+uf;PI;Nordeste;automovel;6;FIAT/ARGO;1044
+uf;PI;Nordeste;automovel;7;VW/TERA;1025
+uf;PI;Nordeste;automovel;8;FIAT/PULSE;931
+uf;PI;Nordeste;automovel;9;BYD/DOLPHIN MINI;880
+uf;PI;Nordeste;automovel;10;HONDA/HR-V;875
+uf;PI;Nordeste;automovel;11;GM/ONIX;784
+uf;PI;Nordeste;automovel;12;FIAT/FASTBACK;745
+uf;PI;Nordeste;automovel;13;JEEP/COMPASS;708
+uf;PI;Nordeste;automovel;14;GEELY/EX2;696
+uf;PI;Nordeste;automovel;15;TOYOTA/HILUX SW4;692
+uf;PI;Nordeste;automovel;16;GM/TRACKER;622
+uf;PI;Nordeste;automovel;17;VW/NIVUS;613
+uf;PI;Nordeste;automovel;18;RENAULT/KWID;602
+uf;PI;Nordeste;automovel;19;GWM/HAVAL H6;602
+uf;PI;Nordeste;automovel;20;TOYOTA/COROLLA;599
+uf;PI;Nordeste;automovel;21;NISSAN/KICKS;577
+uf;PI;Nordeste;automovel;22;TOYOTA/YARIS CROSS;565
+uf;PI;Nordeste;automovel;23;HYUNDAI/HB20;547
+uf;PI;Nordeste;automovel;24;BYD/SONG PRO;399
+uf;PI;Nordeste;automovel;25;FIAT/CRONOS;391
+uf;PI;Nordeste;automovel;26;VW/VIRTUS;371
+uf;PI;Nordeste;automovel;27;HONDA/CITY (sedã e hatch);358
+uf;PI;Nordeste;automovel;28;HONDA/WR-V;357
+uf;PI;Nordeste;automovel;29;JEEP/RENEGADE;340
+uf;PI;Nordeste;automovel;30;CAOA CHERY/TIGGO 7;287
+uf;PI;Nordeste;automovel;31;BYD/DOLPHIN;260
+uf;PI;Nordeste;automovel;32;RENAULT/KARDIAN;253
+uf;PI;Nordeste;automovel;33;RENAULT/DUSTER;253
+uf;PI;Nordeste;automovel;34;HYUNDAI/HB20S;253
+uf;PI;Nordeste;automovel;35;GM/ONIX PLUS;253
+uf;PI;Nordeste;automovel;36;BYD/SONG PLUS;220
+uf;PI;Nordeste;automovel;37;OMODA JAECOO/JAECOO 7;219
+uf;PI;Nordeste;automovel;38;JEEP/COMMANDER;219
+uf;PI;Nordeste;automovel;39;NISSAN/KAIT;195
+uf;PI;Nordeste;automovel;40;GM/SPIN;193
+uf;PI;Nordeste;automovel;41;GEELY/EX5 EM-I;189
+uf;PI;Nordeste;automovel;42;CITROEN/C3;173
+uf;PI;Nordeste;automovel;43;CITROEN/BASALT;169
+uf;PI;Nordeste;automovel;44;OMODA JAECOO/OMODA 5 ou JAECOO 5;147
+uf;PI;Nordeste;automovel;45;CAOA CHERY/TIGGO 8;139
+uf;PI;Nordeste;automovel;46;BYD/KING;126
+uf;PI;Nordeste;automovel;47;FORD/TERRITORY;95
+uf;PI;Nordeste;automovel;48;CAOA CHERY/TIGGO 5X;83
+uf;PI;Nordeste;automovel;49;GM/SONIC;78
+uf;PI;Nordeste;automovel;50;GWM/ORA 05;58
+uf;PI;Nordeste;automovel;51;LEAPMOTOR/C10;55
+uf;PI;Nordeste;automovel;52;VW/TAOS;45
+uf;PI;Nordeste;automovel;53;RENAULT/E-KWID;35
+uf;PI;Nordeste;automovel;54;JEEP/AVENGER;31
+uf;PI;Nordeste;automovel;55;HYUNDAI/I20;30
+uf;PI;Nordeste;automovel;56;BYD/ATTO 2;6
+uf;PI;Nordeste;comercial_leve;1;FIAT/STRADA;3703
+uf;PI;Nordeste;comercial_leve;2;TOYOTA/HILUX;1406
+uf;PI;Nordeste;comercial_leve;3;VW/SAVEIRO;616
+uf;PI;Nordeste;comercial_leve;4;FORD/RANGER;594
+uf;PI;Nordeste;comercial_leve;5;FIAT/TORO;550
+uf;PI;Nordeste;comercial_leve;6;RENAULT/OROCH;524
+uf;PI;Nordeste;comercial_leve;7;GM/S10;410
+uf;PI;Nordeste;comercial_leve;8;GM/MONTANA;295
+uf;PI;Nordeste;comercial_leve;9;RAM/RAMPAGE;294
+uf;PI;Nordeste;comercial_leve;10;RENAULT/MASTER;218
+uf;PI;Nordeste;comercial_leve;11;FIAT/FIORINO;171
+uf;PI;Nordeste;comercial_leve;12;MITSUBISHI/TRITON;160
+uf;PI;Nordeste;comercial_leve;13;GWM/POER;147
+uf;PI;Nordeste;comercial_leve;14;RAM/DAKOTA;42
+uf;PI;Nordeste;comercial_leve;15;FIAT/TITANO;38
+uf;PI;Nordeste;comercial_leve;16;FORD/MAVERICK;37
+uf;PI;Nordeste;comercial_leve;17;VW/AMAROK;4
+uf;PR;Sul;automovel;1;RENAULT/KWID;26792
+uf;PR;Sul;automovel;2;HYUNDAI/HB20;20969
+uf;PR;Sul;automovel;3;VW/POLO;18609
+uf;PR;Sul;automovel;4;GM/ONIX;18335
+uf;PR;Sul;automovel;5;VW/TERA;15688
+uf;PR;Sul;automovel;6;VW/T CROSS;12105
+uf;PR;Sul;automovel;7;HYUNDAI/HB20S;12084
+uf;PR;Sul;automovel;8;HYUNDAI/CRETA;10148
+uf;PR;Sul;automovel;9;VW/NIVUS;7805
+uf;PR;Sul;automovel;10;GM/TRACKER;7761
+uf;PR;Sul;automovel;11;GM/ONIX PLUS;7443
+uf;PR;Sul;automovel;12;VW/VIRTUS;6790
+uf;PR;Sul;automovel;13;JEEP/COMPASS;6340
+uf;PR;Sul;automovel;14;FIAT/FASTBACK;5507
+uf;PR;Sul;automovel;15;FIAT/ARGO;5297
+uf;PR;Sul;automovel;16;RENAULT/DUSTER;5176
+uf;PR;Sul;automovel;17;HONDA/HR-V;5046
+uf;PR;Sul;automovel;18;NISSAN/KICKS;4891
+uf;PR;Sul;automovel;19;BYD/DOLPHIN MINI;4539
+uf;PR;Sul;automovel;20;TOYOTA/COROLLA CROSS;4394
+uf;PR;Sul;automovel;21;GWM/HAVAL H6;4049
+uf;PR;Sul;automovel;22;RENAULT/E-KWID;3800
+uf;PR;Sul;automovel;23;BYD/DOLPHIN;3685
+uf;PR;Sul;automovel;24;CAOA CHERY/TIGGO 7;3669
+uf;PR;Sul;automovel;25;RENAULT/KARDIAN;3596
+uf;PR;Sul;automovel;26;FIAT/MOBI;3403
+uf;PR;Sul;automovel;27;JEEP/RENEGADE;3373
+uf;PR;Sul;automovel;28;FIAT/PULSE;3072
+uf;PR;Sul;automovel;29;TOYOTA/COROLLA;2782
+uf;PR;Sul;automovel;30;VW/TAOS;2752
+uf;PR;Sul;automovel;31;GM/SPIN;2620
+uf;PR;Sul;automovel;32;GEELY/EX2;2592
+uf;PR;Sul;automovel;33;TOYOTA/YARIS CROSS;2469
+uf;PR;Sul;automovel;34;BYD/SONG PRO;2440
+uf;PR;Sul;automovel;35;CAOA CHERY/TIGGO 5X;2275
+uf;PR;Sul;automovel;36;HONDA/CITY (sedã e hatch);2207
+uf;PR;Sul;automovel;37;BYD/SONG PLUS;2152
+uf;PR;Sul;automovel;38;CAOA CHERY/TIGGO 8;2106
+uf;PR;Sul;automovel;39;OMODA JAECOO/JAECOO 7;2075
+uf;PR;Sul;automovel;40;OMODA JAECOO/OMODA 5 ou JAECOO 5;1908
+uf;PR;Sul;automovel;41;CITROEN/BASALT;1890
+uf;PR;Sul;automovel;42;FORD/TERRITORY;1880
+uf;PR;Sul;automovel;43;NISSAN/KAIT;1872
+uf;PR;Sul;automovel;44;HONDA/WR-V;1698
+uf;PR;Sul;automovel;45;JEEP/COMMANDER;1631
+uf;PR;Sul;automovel;46;CITROEN/C3;1421
+uf;PR;Sul;automovel;47;TOYOTA/HILUX SW4;1349
+uf;PR;Sul;automovel;48;FIAT/CRONOS;1342
+uf;PR;Sul;automovel;49;BYD/KING;1331
+uf;PR;Sul;automovel;50;GM/SONIC;1318
+uf;PR;Sul;automovel;51;GEELY/EX5 EM-I;1026
+uf;PR;Sul;automovel;52;LEAPMOTOR/C10;461
+uf;PR;Sul;automovel;53;GWM/ORA 05;445
+uf;PR;Sul;automovel;54;HYUNDAI/I20;346
+uf;PR;Sul;automovel;55;JEEP/AVENGER;222
+uf;PR;Sul;automovel;56;BYD/ATTO 2;87
+uf;PR;Sul;comercial_leve;1;FIAT/STRADA;17364
+uf;PR;Sul;comercial_leve;2;VW/SAVEIRO;15500
+uf;PR;Sul;comercial_leve;3;FIAT/TORO;6433
+uf;PR;Sul;comercial_leve;4;FORD/RANGER;5490
+uf;PR;Sul;comercial_leve;5;GM/S10;4813
+uf;PR;Sul;comercial_leve;6;TOYOTA/HILUX;4274
+uf;PR;Sul;comercial_leve;7;RAM/RAMPAGE;2816
+uf;PR;Sul;comercial_leve;8;RENAULT/MASTER;2377
+uf;PR;Sul;comercial_leve;9;FIAT/FIORINO;2372
+uf;PR;Sul;comercial_leve;10;GM/MONTANA;2169
+uf;PR;Sul;comercial_leve;11;RENAULT/OROCH;1710
+uf;PR;Sul;comercial_leve;12;MITSUBISHI/TRITON;1530
+uf;PR;Sul;comercial_leve;13;VW/AMAROK;711
+uf;PR;Sul;comercial_leve;14;FORD/MAVERICK;599
+uf;PR;Sul;comercial_leve;15;FIAT/TITANO;589
+uf;PR;Sul;comercial_leve;16;GWM/POER;385
+uf;PR;Sul;comercial_leve;17;RAM/DAKOTA;310
+uf;RJ;Sudeste;automovel;1;FIAT/FASTBACK;7139
+uf;RJ;Sudeste;automovel;2;HYUNDAI/CRETA;5884
+uf;RJ;Sudeste;automovel;3;FIAT/PULSE;5504
+uf;RJ;Sudeste;automovel;4;VW/POLO;5285
+uf;RJ;Sudeste;automovel;5;VW/TERA;5132
+uf;RJ;Sudeste;automovel;6;HONDA/HR-V;4763
+uf;RJ;Sudeste;automovel;7;FIAT/ARGO;4672
+uf;RJ;Sudeste;automovel;8;VW/T CROSS;4621
+uf;RJ;Sudeste;automovel;9;JEEP/COMPASS;4541
+uf;RJ;Sudeste;automovel;10;TOYOTA/COROLLA CROSS;4509
+uf;RJ;Sudeste;automovel;11;BYD/DOLPHIN MINI;4367
+uf;RJ;Sudeste;automovel;12;NISSAN/KICKS;4231
+uf;RJ;Sudeste;automovel;13;VW/NIVUS;3996
+uf;RJ;Sudeste;automovel;14;BYD/DOLPHIN;3950
+uf;RJ;Sudeste;automovel;15;HONDA/CITY (sedã e hatch);3738
+uf;RJ;Sudeste;automovel;16;JEEP/RENEGADE;3544
+uf;RJ;Sudeste;automovel;17;GWM/HAVAL H6;3426
+uf;RJ;Sudeste;automovel;18;TOYOTA/COROLLA;3105
+uf;RJ;Sudeste;automovel;19;HYUNDAI/HB20;3084
+uf;RJ;Sudeste;automovel;20;HONDA/WR-V;3006
+uf;RJ;Sudeste;automovel;21;RENAULT/KWID;2981
+uf;RJ;Sudeste;automovel;22;CAOA CHERY/TIGGO 7;2832
+uf;RJ;Sudeste;automovel;23;CITROEN/BASALT;2784
+uf;RJ;Sudeste;automovel;24;FIAT/MOBI;2781
+uf;RJ;Sudeste;automovel;25;BYD/SONG PRO;2681
+uf;RJ;Sudeste;automovel;26;VW/VIRTUS;2618
+uf;RJ;Sudeste;automovel;27;CITROEN/C3;2562
+uf;RJ;Sudeste;automovel;28;GM/ONIX;2546
+uf;RJ;Sudeste;automovel;29;GM/SPIN;2435
+uf;RJ;Sudeste;automovel;30;BYD/SONG PLUS;2337
+uf;RJ;Sudeste;automovel;31;GM/TRACKER;2211
+uf;RJ;Sudeste;automovel;32;TOYOTA/YARIS CROSS;2177
+uf;RJ;Sudeste;automovel;33;FIAT/CRONOS;2148
+uf;RJ;Sudeste;automovel;34;CAOA CHERY/TIGGO 5X;2085
+uf;RJ;Sudeste;automovel;35;JEEP/COMMANDER;1850
+uf;RJ;Sudeste;automovel;36;RENAULT/KARDIAN;1802
+uf;RJ;Sudeste;automovel;37;NISSAN/KAIT;1798
+uf;RJ;Sudeste;automovel;38;GM/ONIX PLUS;1782
+uf;RJ;Sudeste;automovel;39;GEELY/EX2;1610
+uf;RJ;Sudeste;automovel;40;OMODA JAECOO/OMODA 5 ou JAECOO 5;1538
+uf;RJ;Sudeste;automovel;41;RENAULT/DUSTER;1414
+uf;RJ;Sudeste;automovel;42;OMODA JAECOO/JAECOO 7;1235
+uf;RJ;Sudeste;automovel;43;CAOA CHERY/TIGGO 8;1231
+uf;RJ;Sudeste;automovel;44;BYD/KING;1225
+uf;RJ;Sudeste;automovel;45;HYUNDAI/HB20S;1164
+uf;RJ;Sudeste;automovel;46;TOYOTA/HILUX SW4;703
+uf;RJ;Sudeste;automovel;47;VW/TAOS;668
+uf;RJ;Sudeste;automovel;48;GEELY/EX5 EM-I;604
+uf;RJ;Sudeste;automovel;49;LEAPMOTOR/C10;512
+uf;RJ;Sudeste;automovel;50;JEEP/AVENGER;429
+uf;RJ;Sudeste;automovel;51;GM/SONIC;373
+uf;RJ;Sudeste;automovel;52;HYUNDAI/I20;343
+uf;RJ;Sudeste;automovel;53;GWM/ORA 05;342
+uf;RJ;Sudeste;automovel;54;FORD/TERRITORY;269
+uf;RJ;Sudeste;automovel;55;RENAULT/E-KWID;115
+uf;RJ;Sudeste;automovel;56;BYD/ATTO 2;54
+uf;RJ;Sudeste;comercial_leve;1;FIAT/STRADA;4722
+uf;RJ;Sudeste;comercial_leve;2;VW/SAVEIRO;2722
+uf;RJ;Sudeste;comercial_leve;3;FIAT/TORO;2504
+uf;RJ;Sudeste;comercial_leve;4;RAM/RAMPAGE;1785
+uf;RJ;Sudeste;comercial_leve;5;RENAULT/MASTER;1219
+uf;RJ;Sudeste;comercial_leve;6;FIAT/FIORINO;1170
+uf;RJ;Sudeste;comercial_leve;7;TOYOTA/HILUX;656
+uf;RJ;Sudeste;comercial_leve;8;FORD/RANGER;610
+uf;RJ;Sudeste;comercial_leve;9;MITSUBISHI/TRITON;502
+uf;RJ;Sudeste;comercial_leve;10;GM/S10;437
+uf;RJ;Sudeste;comercial_leve;11;GM/MONTANA;375
+uf;RJ;Sudeste;comercial_leve;12;RENAULT/OROCH;319
+uf;RJ;Sudeste;comercial_leve;13;FORD/MAVERICK;227
+uf;RJ;Sudeste;comercial_leve;14;FIAT/TITANO;209
+uf;RJ;Sudeste;comercial_leve;15;RAM/DAKOTA;159
+uf;RJ;Sudeste;comercial_leve;16;GWM/POER;68
+uf;RJ;Sudeste;comercial_leve;17;VW/AMAROK;51
+uf;RN;Nordeste;automovel;1;GEELY/EX2;2057
+uf;RN;Nordeste;automovel;2;BYD/DOLPHIN MINI;1690
+uf;RN;Nordeste;automovel;3;VW/POLO;1512
+uf;RN;Nordeste;automovel;4;HYUNDAI/CRETA;1492
+uf;RN;Nordeste;automovel;5;VW/T CROSS;1197
+uf;RN;Nordeste;automovel;6;TOYOTA/COROLLA CROSS;982
+uf;RN;Nordeste;automovel;7;FIAT/ARGO;933
+uf;RN;Nordeste;automovel;8;GM/ONIX;902
+uf;RN;Nordeste;automovel;9;JEEP/COMPASS;882
+uf;RN;Nordeste;automovel;10;JEEP/RENEGADE;850
+uf;RN;Nordeste;automovel;11;VW/TERA;832
+uf;RN;Nordeste;automovel;12;FIAT/PULSE;832
+uf;RN;Nordeste;automovel;13;GM/TRACKER;827
+uf;RN;Nordeste;automovel;14;NISSAN/KICKS;810
+uf;RN;Nordeste;automovel;15;HYUNDAI/HB20;708
+uf;RN;Nordeste;automovel;16;FIAT/MOBI;708
+uf;RN;Nordeste;automovel;17;GWM/HAVAL H6;694
+uf;RN;Nordeste;automovel;18;CAOA CHERY/TIGGO 7;676
+uf;RN;Nordeste;automovel;19;OMODA JAECOO/JAECOO 7;654
+uf;RN;Nordeste;automovel;20;GM/SPIN;643
+uf;RN;Nordeste;automovel;21;FIAT/FASTBACK;614
+uf;RN;Nordeste;automovel;22;VW/NIVUS;607
+uf;RN;Nordeste;automovel;23;BYD/DOLPHIN;600
+uf;RN;Nordeste;automovel;24;HONDA/HR-V;589
+uf;RN;Nordeste;automovel;25;RENAULT/DUSTER;549
+uf;RN;Nordeste;automovel;26;BYD/SONG PRO;547
+uf;RN;Nordeste;automovel;27;RENAULT/KWID;530
+uf;RN;Nordeste;automovel;28;GEELY/EX5 EM-I;453
+uf;RN;Nordeste;automovel;29;TOYOTA/COROLLA;392
+uf;RN;Nordeste;automovel;30;NISSAN/KAIT;371
+uf;RN;Nordeste;automovel;31;CAOA CHERY/TIGGO 5X;362
+uf;RN;Nordeste;automovel;32;TOYOTA/HILUX SW4;353
+uf;RN;Nordeste;automovel;33;OMODA JAECOO/OMODA 5 ou JAECOO 5;326
+uf;RN;Nordeste;automovel;34;TOYOTA/YARIS CROSS;311
+uf;RN;Nordeste;automovel;35;CITROEN/C3;282
+uf;RN;Nordeste;automovel;36;RENAULT/KARDIAN;277
+uf;RN;Nordeste;automovel;37;CAOA CHERY/TIGGO 8;277
+uf;RN;Nordeste;automovel;38;JEEP/COMMANDER;260
+uf;RN;Nordeste;automovel;39;HONDA/CITY (sedã e hatch);243
+uf;RN;Nordeste;automovel;40;VW/VIRTUS;233
+uf;RN;Nordeste;automovel;41;HONDA/WR-V;229
+uf;RN;Nordeste;automovel;42;GM/ONIX PLUS;229
+uf;RN;Nordeste;automovel;43;FIAT/CRONOS;229
+uf;RN;Nordeste;automovel;44;CITROEN/BASALT;203
+uf;RN;Nordeste;automovel;45;HYUNDAI/HB20S;178
+uf;RN;Nordeste;automovel;46;BYD/SONG PLUS;172
+uf;RN;Nordeste;automovel;47;LEAPMOTOR/C10;148
+uf;RN;Nordeste;automovel;48;GWM/ORA 05;135
+uf;RN;Nordeste;automovel;49;GM/SONIC;92
+uf;RN;Nordeste;automovel;50;BYD/KING;91
+uf;RN;Nordeste;automovel;51;JEEP/AVENGER;51
+uf;RN;Nordeste;automovel;52;VW/TAOS;50
+uf;RN;Nordeste;automovel;53;HYUNDAI/I20;47
+uf;RN;Nordeste;automovel;54;RENAULT/E-KWID;41
+uf;RN;Nordeste;automovel;55;FORD/TERRITORY;29
+uf;RN;Nordeste;automovel;56;BYD/ATTO 2;10
+uf;RN;Nordeste;comercial_leve;1;FIAT/STRADA;2943
+uf;RN;Nordeste;comercial_leve;2;FIAT/TORO;887
+uf;RN;Nordeste;comercial_leve;3;TOYOTA/HILUX;677
+uf;RN;Nordeste;comercial_leve;4;VW/SAVEIRO;625
+uf;RN;Nordeste;comercial_leve;5;RAM/RAMPAGE;381
+uf;RN;Nordeste;comercial_leve;6;MITSUBISHI/TRITON;344
+uf;RN;Nordeste;comercial_leve;7;FORD/RANGER;284
+uf;RN;Nordeste;comercial_leve;8;FIAT/FIORINO;210
+uf;RN;Nordeste;comercial_leve;9;RENAULT/OROCH;201
+uf;RN;Nordeste;comercial_leve;10;GM/MONTANA;192
+uf;RN;Nordeste;comercial_leve;11;GM/S10;168
+uf;RN;Nordeste;comercial_leve;12;RENAULT/MASTER;151
+uf;RN;Nordeste;comercial_leve;13;GWM/POER;80
+uf;RN;Nordeste;comercial_leve;14;FIAT/TITANO;46
+uf;RN;Nordeste;comercial_leve;15;RAM/DAKOTA;22
+uf;RN;Nordeste;comercial_leve;16;FORD/MAVERICK;19
+uf;RN;Nordeste;comercial_leve;17;VW/AMAROK;6
+uf;RO;Norte;automovel;1;BYD/DOLPHIN MINI;1188
+uf;RO;Norte;automovel;2;GM/ONIX;1016
+uf;RO;Norte;automovel;3;VW/POLO;1001
+uf;RO;Norte;automovel;4;HYUNDAI/CRETA;878
+uf;RO;Norte;automovel;5;FIAT/ARGO;845
+uf;RO;Norte;automovel;6;HONDA/HR-V;831
+uf;RO;Norte;automovel;7;GM/TRACKER;804
+uf;RO;Norte;automovel;8;FIAT/FASTBACK;659
+uf;RO;Norte;automovel;9;FIAT/MOBI;608
+uf;RO;Norte;automovel;10;GWM/HAVAL H6;580
+uf;RO;Norte;automovel;11;HYUNDAI/HB20;527
+uf;RO;Norte;automovel;12;VW/T CROSS;463
+uf;RO;Norte;automovel;13;TOYOTA/COROLLA CROSS;449
+uf;RO;Norte;automovel;14;GEELY/EX2;430
+uf;RO;Norte;automovel;15;HONDA/CITY (sedã e hatch);395
+uf;RO;Norte;automovel;16;JEEP/COMPASS;393
+uf;RO;Norte;automovel;17;FIAT/PULSE;388
+uf;RO;Norte;automovel;18;VW/VIRTUS;381
+uf;RO;Norte;automovel;19;VW/TERA;369
+uf;RO;Norte;automovel;20;TOYOTA/COROLLA;355
+uf;RO;Norte;automovel;21;BYD/DOLPHIN;351
+uf;RO;Norte;automovel;22;FIAT/CRONOS;320
+uf;RO;Norte;automovel;23;GM/ONIX PLUS;318
+uf;RO;Norte;automovel;24;RENAULT/KWID;317
+uf;RO;Norte;automovel;25;HONDA/WR-V;315
+uf;RO;Norte;automovel;26;TOYOTA/HILUX SW4;284
+uf;RO;Norte;automovel;27;BYD/SONG PRO;258
+uf;RO;Norte;automovel;28;TOYOTA/YARIS CROSS;248
+uf;RO;Norte;automovel;29;CITROEN/BASALT;237
+uf;RO;Norte;automovel;30;VW/NIVUS;236
+uf;RO;Norte;automovel;31;JEEP/RENEGADE;211
+uf;RO;Norte;automovel;32;RENAULT/DUSTER;202
+uf;RO;Norte;automovel;33;FORD/TERRITORY;196
+uf;RO;Norte;automovel;34;CITROEN/C3;177
+uf;RO;Norte;automovel;35;NISSAN/KICKS;166
+uf;RO;Norte;automovel;36;HYUNDAI/HB20S;160
+uf;RO;Norte;automovel;37;BYD/KING;154
+uf;RO;Norte;automovel;38;BYD/SONG PLUS;128
+uf;RO;Norte;automovel;39;GWM/ORA 05;125
+uf;RO;Norte;automovel;40;GM/SONIC;118
+uf;RO;Norte;automovel;41;GM/SPIN;107
+uf;RO;Norte;automovel;42;RENAULT/KARDIAN;102
+uf;RO;Norte;automovel;43;CAOA CHERY/TIGGO 7;97
+uf;RO;Norte;automovel;44;JEEP/COMMANDER;83
+uf;RO;Norte;automovel;45;NISSAN/KAIT;62
+uf;RO;Norte;automovel;46;OMODA JAECOO/OMODA 5 ou JAECOO 5;61
+uf;RO;Norte;automovel;47;GEELY/EX5 EM-I;59
+uf;RO;Norte;automovel;48;OMODA JAECOO/JAECOO 7;48
+uf;RO;Norte;automovel;49;RENAULT/E-KWID;40
+uf;RO;Norte;automovel;50;HYUNDAI/I20;38
+uf;RO;Norte;automovel;51;CAOA CHERY/TIGGO 8;35
+uf;RO;Norte;automovel;52;CAOA CHERY/TIGGO 5X;34
+uf;RO;Norte;automovel;53;VW/TAOS;26
+uf;RO;Norte;automovel;54;BYD/ATTO 2;15
+uf;RO;Norte;automovel;55;JEEP/AVENGER;11
+uf;RO;Norte;automovel;56;LEAPMOTOR/C10;1
+uf;RO;Norte;comercial_leve;1;FIAT/STRADA;4900
+uf;RO;Norte;comercial_leve;2;TOYOTA/HILUX;2306
+uf;RO;Norte;comercial_leve;3;FORD/RANGER;1660
+uf;RO;Norte;comercial_leve;4;GM/S10;1099
+uf;RO;Norte;comercial_leve;5;FIAT/TORO;704
+uf;RO;Norte;comercial_leve;6;GM/MONTANA;579
+uf;RO;Norte;comercial_leve;7;VW/SAVEIRO;412
+uf;RO;Norte;comercial_leve;8;MITSUBISHI/TRITON;287
+uf;RO;Norte;comercial_leve;9;RENAULT/OROCH;248
+uf;RO;Norte;comercial_leve;10;RAM/RAMPAGE;237
+uf;RO;Norte;comercial_leve;11;GWM/POER;192
+uf;RO;Norte;comercial_leve;12;FIAT/TITANO;167
+uf;RO;Norte;comercial_leve;13;RENAULT/MASTER;124
+uf;RO;Norte;comercial_leve;14;FIAT/FIORINO;89
+uf;RO;Norte;comercial_leve;15;FORD/MAVERICK;45
+uf;RO;Norte;comercial_leve;16;VW/AMAROK;42
+uf;RO;Norte;comercial_leve;17;RAM/DAKOTA;36
+uf;RR;Norte;automovel;1;VW/POLO;513
+uf;RR;Norte;automovel;2;BYD/DOLPHIN MINI;467
+uf;RR;Norte;automovel;3;GM/ONIX;317
+uf;RR;Norte;automovel;4;FIAT/ARGO;259
+uf;RR;Norte;automovel;5;VW/TERA;227
+uf;RR;Norte;automovel;6;RENAULT/KWID;215
+uf;RR;Norte;automovel;7;VW/VIRTUS;188
+uf;RR;Norte;automovel;8;FIAT/MOBI;182
+uf;RR;Norte;automovel;9;HONDA/HR-V;169
+uf;RR;Norte;automovel;10;GM/TRACKER;164
+uf;RR;Norte;automovel;11;HYUNDAI/HB20;151
+uf;RR;Norte;automovel;12;BYD/DOLPHIN;151
+uf;RR;Norte;automovel;13;FORD/TERRITORY;136
+uf;RR;Norte;automovel;14;JEEP/COMPASS;129
+uf;RR;Norte;automovel;15;FIAT/FASTBACK;123
+uf;RR;Norte;automovel;16;TOYOTA/COROLLA CROSS;109
+uf;RR;Norte;automovel;17;GM/SPIN;106
+uf;RR;Norte;automovel;18;VW/T CROSS;103
+uf;RR;Norte;automovel;19;TOYOTA/COROLLA;102
+uf;RR;Norte;automovel;20;TOYOTA/HILUX SW4;101
+uf;RR;Norte;automovel;21;FIAT/PULSE;96
+uf;RR;Norte;automovel;22;BYD/SONG PRO;92
+uf;RR;Norte;automovel;23;HYUNDAI/CRETA;86
+uf;RR;Norte;automovel;24;HONDA/CITY (sedã e hatch);85
+uf;RR;Norte;automovel;25;NISSAN/KICKS;75
+uf;RR;Norte;automovel;26;RENAULT/KARDIAN;72
+uf;RR;Norte;automovel;27;JEEP/RENEGADE;69
+uf;RR;Norte;automovel;28;TOYOTA/YARIS CROSS;64
+uf;RR;Norte;automovel;29;GM/ONIX PLUS;64
+uf;RR;Norte;automovel;30;VW/NIVUS;60
+uf;RR;Norte;automovel;31;FIAT/CRONOS;58
+uf;RR;Norte;automovel;32;CAOA CHERY/TIGGO 7;54
+uf;RR;Norte;automovel;33;JEEP/COMMANDER;51
+uf;RR;Norte;automovel;34;RENAULT/DUSTER;50
+uf;RR;Norte;automovel;35;BYD/SONG PLUS;47
+uf;RR;Norte;automovel;36;HONDA/WR-V;46
+uf;RR;Norte;automovel;37;HYUNDAI/HB20S;43
+uf;RR;Norte;automovel;38;BYD/KING;41
+uf;RR;Norte;automovel;39;OMODA JAECOO/JAECOO 7;35
+uf;RR;Norte;automovel;40;CAOA CHERY/TIGGO 8;27
+uf;RR;Norte;automovel;41;OMODA JAECOO/OMODA 5 ou JAECOO 5;24
+uf;RR;Norte;automovel;42;GM/SONIC;23
+uf;RR;Norte;automovel;43;VW/TAOS;18
+uf;RR;Norte;automovel;44;NISSAN/KAIT;13
+uf;RR;Norte;automovel;45;CAOA CHERY/TIGGO 5X;13
+uf;RR;Norte;automovel;46;LEAPMOTOR/C10;9
+uf;RR;Norte;automovel;47;JEEP/AVENGER;6
+uf;RR;Norte;automovel;48;HYUNDAI/I20;6
+uf;RR;Norte;automovel;49;GWM/HAVAL H6;3
+uf;RR;Norte;automovel;50;RENAULT/E-KWID;2
+uf;RR;Norte;automovel;51;GWM/ORA 05;2
+uf;RR;Norte;automovel;52;GEELY/EX2;1
+uf;RR;Norte;comercial_leve;1;TOYOTA/HILUX;936
+uf;RR;Norte;comercial_leve;2;FIAT/STRADA;745
+uf;RR;Norte;comercial_leve;3;GM/MONTANA;421
+uf;RR;Norte;comercial_leve;4;FORD/RANGER;416
+uf;RR;Norte;comercial_leve;5;VW/SAVEIRO;323
+uf;RR;Norte;comercial_leve;6;FIAT/TORO;265
+uf;RR;Norte;comercial_leve;7;MITSUBISHI/TRITON;219
+uf;RR;Norte;comercial_leve;8;GM/S10;208
+uf;RR;Norte;comercial_leve;9;RAM/RAMPAGE;186
+uf;RR;Norte;comercial_leve;10;RENAULT/OROCH;172
+uf;RR;Norte;comercial_leve;11;FIAT/FIORINO;80
+uf;RR;Norte;comercial_leve;12;RENAULT/MASTER;40
+uf;RR;Norte;comercial_leve;13;FIAT/TITANO;36
+uf;RR;Norte;comercial_leve;14;FORD/MAVERICK;34
+uf;RR;Norte;comercial_leve;15;RAM/DAKOTA;15
+uf;RR;Norte;comercial_leve;16;VW/AMAROK;13
+uf;RR;Norte;comercial_leve;17;GWM/POER;2
+uf;RS;Sul;automovel;1;VW/POLO;7803
+uf;RS;Sul;automovel;2;VW/T CROSS;7521
+uf;RS;Sul;automovel;3;GM/TRACKER;7299
+uf;RS;Sul;automovel;4;JEEP/COMPASS;6654
+uf;RS;Sul;automovel;5;GM/ONIX;6273
+uf;RS;Sul;automovel;6;VW/TERA;5254
+uf;RS;Sul;automovel;7;BYD/DOLPHIN MINI;5223
+uf;RS;Sul;automovel;8;VW/NIVUS;5184
+uf;RS;Sul;automovel;9;HYUNDAI/CRETA;4655
+uf;RS;Sul;automovel;10;FIAT/FASTBACK;4430
+uf;RS;Sul;automovel;11;TOYOTA/COROLLA CROSS;4361
+uf;RS;Sul;automovel;12;FIAT/ARGO;4055
+uf;RS;Sul;automovel;13;BYD/DOLPHIN;4041
+uf;RS;Sul;automovel;14;JEEP/RENEGADE;3850
+uf;RS;Sul;automovel;15;HONDA/HR-V;3376
+uf;RS;Sul;automovel;16;NISSAN/KICKS;3292
+uf;RS;Sul;automovel;17;GEELY/EX2;3000
+uf;RS;Sul;automovel;18;FIAT/PULSE;2958
+uf;RS;Sul;automovel;19;RENAULT/KWID;2929
+uf;RS;Sul;automovel;20;CAOA CHERY/TIGGO 7;2905
+uf;RS;Sul;automovel;21;GM/ONIX PLUS;2898
+uf;RS;Sul;automovel;22;HYUNDAI/HB20;2805
+uf;RS;Sul;automovel;23;VW/VIRTUS;2797
+uf;RS;Sul;automovel;24;FIAT/MOBI;2796
+uf;RS;Sul;automovel;25;GWM/HAVAL H6;2600
+uf;RS;Sul;automovel;26;CAOA CHERY/TIGGO 5X;2008
+uf;RS;Sul;automovel;27;TOYOTA/COROLLA;1994
+uf;RS;Sul;automovel;28;CAOA CHERY/TIGGO 8;1782
+uf;RS;Sul;automovel;29;FORD/TERRITORY;1775
+uf;RS;Sul;automovel;30;GM/SPIN;1694
+uf;RS;Sul;automovel;31;CITROEN/BASALT;1670
+uf;RS;Sul;automovel;32;VW/TAOS;1629
+uf;RS;Sul;automovel;33;FIAT/CRONOS;1613
+uf;RS;Sul;automovel;34;TOYOTA/YARIS CROSS;1596
+uf;RS;Sul;automovel;35;HONDA/CITY (sedã e hatch);1565
+uf;RS;Sul;automovel;36;JEEP/COMMANDER;1516
+uf;RS;Sul;automovel;37;RENAULT/KARDIAN;1464
+uf;RS;Sul;automovel;38;CITROEN/C3;1461
+uf;RS;Sul;automovel;39;GM/SONIC;1349
+uf;RS;Sul;automovel;40;HONDA/WR-V;1344
+uf;RS;Sul;automovel;41;BYD/SONG PLUS;1255
+uf;RS;Sul;automovel;42;BYD/SONG PRO;1244
+uf;RS;Sul;automovel;43;TOYOTA/HILUX SW4;1158
+uf;RS;Sul;automovel;44;OMODA JAECOO/JAECOO 7;1040
+uf;RS;Sul;automovel;45;HYUNDAI/HB20S;1038
+uf;RS;Sul;automovel;46;RENAULT/DUSTER;972
+uf;RS;Sul;automovel;47;OMODA JAECOO/OMODA 5 ou JAECOO 5;944
+uf;RS;Sul;automovel;48;GEELY/EX5 EM-I;884
+uf;RS;Sul;automovel;49;NISSAN/KAIT;843
+uf;RS;Sul;automovel;50;GWM/ORA 05;618
+uf;RS;Sul;automovel;51;LEAPMOTOR/C10;571
+uf;RS;Sul;automovel;52;BYD/KING;505
+uf;RS;Sul;automovel;53;HYUNDAI/I20;248
+uf;RS;Sul;automovel;54;JEEP/AVENGER;220
+uf;RS;Sul;automovel;55;RENAULT/E-KWID;148
+uf;RS;Sul;automovel;56;BYD/ATTO 2;55
+uf;RS;Sul;comercial_leve;1;FIAT/STRADA;9108
+uf;RS;Sul;comercial_leve;2;VW/SAVEIRO;7535
+uf;RS;Sul;comercial_leve;3;FIAT/TORO;4825
+uf;RS;Sul;comercial_leve;4;TOYOTA/HILUX;3295
+uf;RS;Sul;comercial_leve;5;FORD/RANGER;2488
+uf;RS;Sul;comercial_leve;6;GM/MONTANA;2212
+uf;RS;Sul;comercial_leve;7;RAM/RAMPAGE;2077
+uf;RS;Sul;comercial_leve;8;GM/S10;1558
+uf;RS;Sul;comercial_leve;9;FIAT/FIORINO;1218
+uf;RS;Sul;comercial_leve;10;MITSUBISHI/TRITON;1107
+uf;RS;Sul;comercial_leve;11;RENAULT/OROCH;956
+uf;RS;Sul;comercial_leve;12;RENAULT/MASTER;901
+uf;RS;Sul;comercial_leve;13;FORD/MAVERICK;473
+uf;RS;Sul;comercial_leve;14;FIAT/TITANO;442
+uf;RS;Sul;comercial_leve;15;VW/AMAROK;364
+uf;RS;Sul;comercial_leve;16;GWM/POER;233
+uf;RS;Sul;comercial_leve;17;RAM/DAKOTA;222
+uf;SC;Sul;automovel;1;VW/T CROSS;8067
+uf;SC;Sul;automovel;2;JEEP/COMPASS;7973
+uf;SC;Sul;automovel;3;VW/POLO;7946
+uf;SC;Sul;automovel;4;HYUNDAI/CRETA;6792
+uf;SC;Sul;automovel;5;GM/TRACKER;5976
+uf;SC;Sul;automovel;6;VW/TERA;5885
+uf;SC;Sul;automovel;7;VW/NIVUS;5816
+uf;SC;Sul;automovel;8;HONDA/HR-V;5696
+uf;SC;Sul;automovel;9;GM/ONIX;5556
+uf;SC;Sul;automovel;10;FIAT/FASTBACK;4820
+uf;SC;Sul;automovel;11;JEEP/RENEGADE;4655
+uf;SC;Sul;automovel;12;BYD/DOLPHIN MINI;4287
+uf;SC;Sul;automovel;13;TOYOTA/COROLLA CROSS;4242
+uf;SC;Sul;automovel;14;HYUNDAI/HB20;4077
+uf;SC;Sul;automovel;15;FIAT/ARGO;4047
+uf;SC;Sul;automovel;16;GWM/HAVAL H6;3756
+uf;SC;Sul;automovel;17;NISSAN/KICKS;2913
+uf;SC;Sul;automovel;18;RENAULT/KWID;2897
+uf;SC;Sul;automovel;19;GM/ONIX PLUS;2861
+uf;SC;Sul;automovel;20;CAOA CHERY/TIGGO 7;2847
+uf;SC;Sul;automovel;21;FIAT/MOBI;2844
+uf;SC;Sul;automovel;22;FIAT/PULSE;2773
+uf;SC;Sul;automovel;23;BYD/SONG PLUS;2496
+uf;SC;Sul;automovel;24;HONDA/CITY (sedã e hatch);2351
+uf;SC;Sul;automovel;25;VW/VIRTUS;2310
+uf;SC;Sul;automovel;26;BYD/SONG PRO;2296
+uf;SC;Sul;automovel;27;OMODA JAECOO/JAECOO 7;2090
+uf;SC;Sul;automovel;28;VW/TAOS;2034
+uf;SC;Sul;automovel;29;BYD/DOLPHIN;2007
+uf;SC;Sul;automovel;30;TOYOTA/COROLLA;1918
+uf;SC;Sul;automovel;31;HONDA/WR-V;1847
+uf;SC;Sul;automovel;32;CAOA CHERY/TIGGO 8;1813
+uf;SC;Sul;automovel;33;JEEP/COMMANDER;1761
+uf;SC;Sul;automovel;34;CITROEN/BASALT;1712
+uf;SC;Sul;automovel;35;FORD/TERRITORY;1684
+uf;SC;Sul;automovel;36;OMODA JAECOO/OMODA 5 ou JAECOO 5;1669
+uf;SC;Sul;automovel;37;CAOA CHERY/TIGGO 5X;1602
+uf;SC;Sul;automovel;38;CITROEN/C3;1365
+uf;SC;Sul;automovel;39;TOYOTA/YARIS CROSS;1344
+uf;SC;Sul;automovel;40;TOYOTA/HILUX SW4;1309
+uf;SC;Sul;automovel;41;HYUNDAI/HB20S;1292
+uf;SC;Sul;automovel;42;RENAULT/KARDIAN;1270
+uf;SC;Sul;automovel;43;GEELY/EX2;1165
+uf;SC;Sul;automovel;44;GM/SPIN;1141
+uf;SC;Sul;automovel;45;FIAT/CRONOS;1069
+uf;SC;Sul;automovel;46;GM/SONIC;997
+uf;SC;Sul;automovel;47;NISSAN/KAIT;835
+uf;SC;Sul;automovel;48;BYD/KING;709
+uf;SC;Sul;automovel;49;RENAULT/DUSTER;706
+uf;SC;Sul;automovel;50;GEELY/EX5 EM-I;594
+uf;SC;Sul;automovel;51;LEAPMOTOR/C10;408
+uf;SC;Sul;automovel;52;HYUNDAI/I20;406
+uf;SC;Sul;automovel;53;GWM/ORA 05;341
+uf;SC;Sul;automovel;54;JEEP/AVENGER;323
+uf;SC;Sul;automovel;55;RENAULT/E-KWID;113
+uf;SC;Sul;automovel;56;BYD/ATTO 2;60
+uf;SC;Sul;comercial_leve;1;FIAT/STRADA;10352
+uf;SC;Sul;comercial_leve;2;VW/SAVEIRO;6355
+uf;SC;Sul;comercial_leve;3;FIAT/TORO;4367
+uf;SC;Sul;comercial_leve;4;FORD/RANGER;2735
+uf;SC;Sul;comercial_leve;5;RAM/RAMPAGE;2321
+uf;SC;Sul;comercial_leve;6;TOYOTA/HILUX;2284
+uf;SC;Sul;comercial_leve;7;FIAT/FIORINO;1982
+uf;SC;Sul;comercial_leve;8;GM/MONTANA;1228
+uf;SC;Sul;comercial_leve;9;MITSUBISHI/TRITON;1168
+uf;SC;Sul;comercial_leve;10;GM/S10;1133
+uf;SC;Sul;comercial_leve;11;RENAULT/MASTER;758
+uf;SC;Sul;comercial_leve;12;FORD/MAVERICK;589
+uf;SC;Sul;comercial_leve;13;RENAULT/OROCH;437
+uf;SC;Sul;comercial_leve;14;FIAT/TITANO;363
+uf;SC;Sul;comercial_leve;15;VW/AMAROK;313
+uf;SC;Sul;comercial_leve;16;RAM/DAKOTA;291
+uf;SC;Sul;comercial_leve;17;GWM/POER;253
+uf;SE;Nordeste;automovel;1;VW/POLO;1451
+uf;SE;Nordeste;automovel;2;VW/T CROSS;1412
+uf;SE;Nordeste;automovel;3;HYUNDAI/CRETA;1119
+uf;SE;Nordeste;automovel;4;FIAT/ARGO;1117
+uf;SE;Nordeste;automovel;5;TOYOTA/COROLLA CROSS;872
+uf;SE;Nordeste;automovel;6;JEEP/COMPASS;871
+uf;SE;Nordeste;automovel;7;GEELY/EX2;852
+uf;SE;Nordeste;automovel;8;GM/TRACKER;784
+uf;SE;Nordeste;automovel;9;FIAT/FASTBACK;742
+uf;SE;Nordeste;automovel;10;VW/VIRTUS;714
+uf;SE;Nordeste;automovel;11;BYD/DOLPHIN MINI;659
+uf;SE;Nordeste;automovel;12;NISSAN/KICKS;656
+uf;SE;Nordeste;automovel;13;HYUNDAI/HB20;575
+uf;SE;Nordeste;automovel;14;VW/TERA;570
+uf;SE;Nordeste;automovel;15;TOYOTA/COROLLA;540
+uf;SE;Nordeste;automovel;16;FIAT/PULSE;527
+uf;SE;Nordeste;automovel;17;VW/NIVUS;502
+uf;SE;Nordeste;automovel;18;BYD/SONG PRO;495
+uf;SE;Nordeste;automovel;19;GM/ONIX;490
+uf;SE;Nordeste;automovel;20;CAOA CHERY/TIGGO 7;489
+uf;SE;Nordeste;automovel;21;JEEP/RENEGADE;477
+uf;SE;Nordeste;automovel;22;HONDA/HR-V;456
+uf;SE;Nordeste;automovel;23;GM/SPIN;444
+uf;SE;Nordeste;automovel;24;GWM/HAVAL H6;395
+uf;SE;Nordeste;automovel;25;RENAULT/KWID;373
+uf;SE;Nordeste;automovel;26;FIAT/CRONOS;357
+uf;SE;Nordeste;automovel;27;FIAT/MOBI;350
+uf;SE;Nordeste;automovel;28;OMODA JAECOO/JAECOO 7;323
+uf;SE;Nordeste;automovel;29;GEELY/EX5 EM-I;304
+uf;SE;Nordeste;automovel;30;NISSAN/KAIT;280
+uf;SE;Nordeste;automovel;31;CITROEN/C3;272
+uf;SE;Nordeste;automovel;32;CITROEN/BASALT;257
+uf;SE;Nordeste;automovel;33;HONDA/CITY (sedã e hatch);246
+uf;SE;Nordeste;automovel;34;BYD/DOLPHIN;241
+uf;SE;Nordeste;automovel;35;OMODA JAECOO/OMODA 5 ou JAECOO 5;236
+uf;SE;Nordeste;automovel;36;BYD/SONG PLUS;224
+uf;SE;Nordeste;automovel;37;CAOA CHERY/TIGGO 5X;221
+uf;SE;Nordeste;automovel;38;TOYOTA/HILUX SW4;220
+uf;SE;Nordeste;automovel;39;TOYOTA/YARIS CROSS;190
+uf;SE;Nordeste;automovel;40;CAOA CHERY/TIGGO 8;179
+uf;SE;Nordeste;automovel;41;GM/ONIX PLUS;173
+uf;SE;Nordeste;automovel;42;RENAULT/KARDIAN;163
+uf;SE;Nordeste;automovel;43;HYUNDAI/HB20S;150
+uf;SE;Nordeste;automovel;44;JEEP/COMMANDER;132
+uf;SE;Nordeste;automovel;45;HONDA/WR-V;126
+uf;SE;Nordeste;automovel;46;RENAULT/DUSTER;125
+uf;SE;Nordeste;automovel;47;FORD/TERRITORY;118
+uf;SE;Nordeste;automovel;48;BYD/KING;117
+uf;SE;Nordeste;automovel;49;LEAPMOTOR/C10;99
+uf;SE;Nordeste;automovel;50;GM/SONIC;87
+uf;SE;Nordeste;automovel;51;GWM/ORA 05;65
+uf;SE;Nordeste;automovel;52;HYUNDAI/I20;60
+uf;SE;Nordeste;automovel;53;VW/TAOS;42
+uf;SE;Nordeste;automovel;54;JEEP/AVENGER;25
+uf;SE;Nordeste;automovel;55;BYD/ATTO 2;7
+uf;SE;Nordeste;automovel;56;RENAULT/E-KWID;4
+uf;SE;Nordeste;comercial_leve;1;FIAT/STRADA;1937
+uf;SE;Nordeste;comercial_leve;2;FORD/RANGER;776
+uf;SE;Nordeste;comercial_leve;3;VW/SAVEIRO;756
+uf;SE;Nordeste;comercial_leve;4;FIAT/TORO;721
+uf;SE;Nordeste;comercial_leve;5;TOYOTA/HILUX;555
+uf;SE;Nordeste;comercial_leve;6;RAM/RAMPAGE;297
+uf;SE;Nordeste;comercial_leve;7;GM/S10;182
+uf;SE;Nordeste;comercial_leve;8;MITSUBISHI/TRITON;174
+uf;SE;Nordeste;comercial_leve;9;FIAT/FIORINO;154
+uf;SE;Nordeste;comercial_leve;10;RENAULT/MASTER;120
+uf;SE;Nordeste;comercial_leve;11;RENAULT/OROCH;113
+uf;SE;Nordeste;comercial_leve;12;GM/MONTANA;110
+uf;SE;Nordeste;comercial_leve;13;FIAT/TITANO;85
+uf;SE;Nordeste;comercial_leve;14;GWM/POER;78
+uf;SE;Nordeste;comercial_leve;15;FORD/MAVERICK;35
+uf;SE;Nordeste;comercial_leve;16;RAM/DAKOTA;18
+uf;SE;Nordeste;comercial_leve;17;VW/AMAROK;1
+uf;SP;Sudeste;automovel;1;VW/T CROSS;65120
+uf;SP;Sudeste;automovel;2;VW/POLO;52584
+uf;SP;Sudeste;automovel;3;VW/TERA;34806
+uf;SP;Sudeste;automovel;4;TOYOTA/COROLLA CROSS;32063
+uf;SP;Sudeste;automovel;5;HONDA/HR-V;29671
+uf;SP;Sudeste;automovel;6;HYUNDAI/CRETA;27624
+uf;SP;Sudeste;automovel;7;VW/NIVUS;27506
+uf;SP;Sudeste;automovel;8;GM/ONIX;26889
+uf;SP;Sudeste;automovel;9;NISSAN/KICKS;26679
+uf;SP;Sudeste;automovel;10;FIAT/FASTBACK;26246
+uf;SP;Sudeste;automovel;11;GM/TRACKER;24995
+uf;SP;Sudeste;automovel;12;HONDA/CITY (sedã e hatch);24023
+uf;SP;Sudeste;automovel;13;HYUNDAI/HB20;23658
+uf;SP;Sudeste;automovel;14;JEEP/COMPASS;23105
+uf;SP;Sudeste;automovel;15;GWM/HAVAL H6;22563
+uf;SP;Sudeste;automovel;16;JEEP/RENEGADE;20502
+uf;SP;Sudeste;automovel;17;RENAULT/KWID;18083
+uf;SP;Sudeste;automovel;18;CAOA CHERY/TIGGO 7;17752
+uf;SP;Sudeste;automovel;19;BYD/DOLPHIN MINI;16562
+uf;SP;Sudeste;automovel;20;TOYOTA/COROLLA;15805
+uf;SP;Sudeste;automovel;21;FIAT/ARGO;15664
+uf;SP;Sudeste;automovel;22;VW/VIRTUS;14903
+uf;SP;Sudeste;automovel;23;CAOA CHERY/TIGGO 5X;14463
+uf;SP;Sudeste;automovel;24;FIAT/MOBI;13907
+uf;SP;Sudeste;automovel;25;BYD/SONG PRO;13051
+uf;SP;Sudeste;automovel;26;BYD/SONG PLUS;12971
+uf;SP;Sudeste;automovel;27;FIAT/PULSE;12877
+uf;SP;Sudeste;automovel;28;HONDA/WR-V;11929
+uf;SP;Sudeste;automovel;29;TOYOTA/YARIS CROSS;11178
+uf;SP;Sudeste;automovel;30;GM/ONIX PLUS;9751
+uf;SP;Sudeste;automovel;31;NISSAN/KAIT;9196
+uf;SP;Sudeste;automovel;32;GM/SPIN;8902
+uf;SP;Sudeste;automovel;33;HYUNDAI/HB20S;7943
+uf;SP;Sudeste;automovel;34;CAOA CHERY/TIGGO 8;7817
+uf;SP;Sudeste;automovel;35;OMODA JAECOO/OMODA 5 ou JAECOO 5;7718
+uf;SP;Sudeste;automovel;36;CITROEN/BASALT;7159
+uf;SP;Sudeste;automovel;37;BYD/DOLPHIN;7105
+uf;SP;Sudeste;automovel;38;JEEP/COMMANDER;6956
+uf;SP;Sudeste;automovel;39;VW/TAOS;6685
+uf;SP;Sudeste;automovel;40;RENAULT/KARDIAN;6490
+uf;SP;Sudeste;automovel;41;GEELY/EX2;6362
+uf;SP;Sudeste;automovel;42;OMODA JAECOO/JAECOO 7;5976
+uf;SP;Sudeste;automovel;43;BYD/KING;5817
+uf;SP;Sudeste;automovel;44;CITROEN/C3;5663
+uf;SP;Sudeste;automovel;45;RENAULT/DUSTER;4584
+uf;SP;Sudeste;automovel;46;TOYOTA/HILUX SW4;3792
+uf;SP;Sudeste;automovel;47;GM/SONIC;3625
+uf;SP;Sudeste;automovel;48;FIAT/CRONOS;3134
+uf;SP;Sudeste;automovel;49;GEELY/EX5 EM-I;2685
+uf;SP;Sudeste;automovel;50;FORD/TERRITORY;2366
+uf;SP;Sudeste;automovel;51;GWM/ORA 05;1647
+uf;SP;Sudeste;automovel;52;HYUNDAI/I20;1593
+uf;SP;Sudeste;automovel;53;LEAPMOTOR/C10;1466
+uf;SP;Sudeste;automovel;54;JEEP/AVENGER;1193
+uf;SP;Sudeste;automovel;55;RENAULT/E-KWID;436
+uf;SP;Sudeste;automovel;56;BYD/ATTO 2;269
+uf;SP;Sudeste;comercial_leve;1;FIAT/STRADA;36447
+uf;SP;Sudeste;comercial_leve;2;VW/SAVEIRO;26284
+uf;SP;Sudeste;comercial_leve;3;FIAT/TORO;19794
+uf;SP;Sudeste;comercial_leve;4;RAM/RAMPAGE;11382
+uf;SP;Sudeste;comercial_leve;5;FORD/RANGER;7530
+uf;SP;Sudeste;comercial_leve;6;TOYOTA/HILUX;7438
+uf;SP;Sudeste;comercial_leve;7;FIAT/FIORINO;7144
+uf;SP;Sudeste;comercial_leve;8;RENAULT/MASTER;6356
+uf;SP;Sudeste;comercial_leve;9;GM/S10;5750
+uf;SP;Sudeste;comercial_leve;10;GM/MONTANA;4181
+uf;SP;Sudeste;comercial_leve;11;FORD/MAVERICK;2737
+uf;SP;Sudeste;comercial_leve;12;MITSUBISHI/TRITON;2603
+uf;SP;Sudeste;comercial_leve;13;RENAULT/OROCH;2144
+uf;SP;Sudeste;comercial_leve;14;VW/AMAROK;1138
+uf;SP;Sudeste;comercial_leve;15;GWM/POER;1119
+uf;SP;Sudeste;comercial_leve;16;RAM/DAKOTA;1040
+uf;SP;Sudeste;comercial_leve;17;FIAT/TITANO;683
+uf;TO;Norte;automovel;1;VW/POLO;1046
+uf;TO;Norte;automovel;2;HYUNDAI/CRETA;956
+uf;TO;Norte;automovel;3;BYD/DOLPHIN MINI;755
+uf;TO;Norte;automovel;4;GM/TRACKER;574
+uf;TO;Norte;automovel;5;FIAT/MOBI;520
+uf;TO;Norte;automovel;6;VW/T CROSS;519
+uf;TO;Norte;automovel;7;HONDA/HR-V;512
+uf;TO;Norte;automovel;8;GM/ONIX;491
+uf;TO;Norte;automovel;9;FIAT/FASTBACK;471
+uf;TO;Norte;automovel;10;TOYOTA/COROLLA CROSS;455
+uf;TO;Norte;automovel;11;JEEP/COMPASS;455
+uf;TO;Norte;automovel;12;HYUNDAI/HB20;431
+uf;TO;Norte;automovel;13;VW/TERA;381
+uf;TO;Norte;automovel;14;FIAT/ARGO;369
+uf;TO;Norte;automovel;15;BYD/SONG PRO;354
+uf;TO;Norte;automovel;16;FIAT/PULSE;345
+uf;TO;Norte;automovel;17;GWM/HAVAL H6;339
+uf;TO;Norte;automovel;18;VW/NIVUS;328
+uf;TO;Norte;automovel;19;NISSAN/KICKS;326
+uf;TO;Norte;automovel;20;BYD/DOLPHIN;305
+uf;TO;Norte;automovel;21;TOYOTA/HILUX SW4;299
+uf;TO;Norte;automovel;22;CAOA CHERY/TIGGO 7;285
+uf;TO;Norte;automovel;23;TOYOTA/COROLLA;284
+uf;TO;Norte;automovel;24;JEEP/RENEGADE;245
+uf;TO;Norte;automovel;25;RENAULT/KWID;235
+uf;TO;Norte;automovel;26;VW/VIRTUS;211
+uf;TO;Norte;automovel;27;TOYOTA/YARIS CROSS;201
+uf;TO;Norte;automovel;28;CITROEN/BASALT;201
+uf;TO;Norte;automovel;29;HYUNDAI/HB20S;195
+uf;TO;Norte;automovel;30;FORD/TERRITORY;194
+uf;TO;Norte;automovel;31;HONDA/CITY (sedã e hatch);173
+uf;TO;Norte;automovel;32;HONDA/WR-V;171
+uf;TO;Norte;automovel;33;BYD/KING;138
+uf;TO;Norte;automovel;34;BYD/SONG PLUS;137
+uf;TO;Norte;automovel;35;FIAT/CRONOS;133
+uf;TO;Norte;automovel;36;GM/ONIX PLUS;131
+uf;TO;Norte;automovel;37;RENAULT/DUSTER;130
+uf;TO;Norte;automovel;38;CAOA CHERY/TIGGO 8;124
+uf;TO;Norte;automovel;39;JEEP/COMMANDER;110
+uf;TO;Norte;automovel;40;CAOA CHERY/TIGGO 5X;109
+uf;TO;Norte;automovel;41;CITROEN/C3;105
+uf;TO;Norte;automovel;42;RENAULT/KARDIAN;87
+uf;TO;Norte;automovel;43;GM/SONIC;77
+uf;TO;Norte;automovel;44;GM/SPIN;65
+uf;TO;Norte;automovel;45;NISSAN/KAIT;60
+uf;TO;Norte;automovel;46;HYUNDAI/I20;39
+uf;TO;Norte;automovel;47;GWM/ORA 05;32
+uf;TO;Norte;automovel;48;VW/TAOS;27
+uf;TO;Norte;automovel;49;BYD/ATTO 2;16
+uf;TO;Norte;automovel;50;JEEP/AVENGER;13
+uf;TO;Norte;automovel;51;RENAULT/E-KWID;10
+uf;TO;Norte;automovel;52;OMODA JAECOO/JAECOO 7;1
+uf;TO;Norte;automovel;53;GEELY/EX2;1
+uf;TO;Norte;comercial_leve;1;FIAT/STRADA;2832
+uf;TO;Norte;comercial_leve;2;FORD/RANGER;1732
+uf;TO;Norte;comercial_leve;3;TOYOTA/HILUX;1629
+uf;TO;Norte;comercial_leve;4;MITSUBISHI/TRITON;964
+uf;TO;Norte;comercial_leve;5;GM/S10;763
+uf;TO;Norte;comercial_leve;6;VW/SAVEIRO;585
+uf;TO;Norte;comercial_leve;7;FIAT/TORO;564
+uf;TO;Norte;comercial_leve;8;RAM/RAMPAGE;284
+uf;TO;Norte;comercial_leve;9;GM/MONTANA;257
+uf;TO;Norte;comercial_leve;10;RENAULT/OROCH;208
+uf;TO;Norte;comercial_leve;11;GWM/POER;158
+uf;TO;Norte;comercial_leve;12;FIAT/FIORINO;88
+uf;TO;Norte;comercial_leve;13;RENAULT/MASTER;59
+uf;TO;Norte;comercial_leve;14;RAM/DAKOTA;53
+uf;TO;Norte;comercial_leve;15;FIAT/TITANO;44
+uf;TO;Norte;comercial_leve;16;VW/AMAROK;43
+uf;TO;Norte;comercial_leve;17;FORD/MAVERICK;25
+regiao;Centro-Oeste;;automovel;1;VW/POLO;16154
+regiao;Centro-Oeste;;automovel;2;HYUNDAI/CRETA;14779
+regiao;Centro-Oeste;;automovel;3;BYD/DOLPHIN MINI;12162
+regiao;Centro-Oeste;;automovel;4;FIAT/ARGO;11196
+regiao;Centro-Oeste;;automovel;5;VW/T CROSS;10780
+regiao;Centro-Oeste;;automovel;6;HONDA/HR-V;10626
+regiao;Centro-Oeste;;automovel;7;TOYOTA/COROLLA CROSS;9894
+regiao;Centro-Oeste;;automovel;8;GWM/HAVAL H6;9545
+regiao;Centro-Oeste;;automovel;9;FIAT/FASTBACK;9339
+regiao;Centro-Oeste;;automovel;10;JEEP/COMPASS;8583
+regiao;Centro-Oeste;;automovel;11;HYUNDAI/HB20;8271
+regiao;Centro-Oeste;;automovel;12;VW/NIVUS;7999
+regiao;Centro-Oeste;;automovel;13;VW/TERA;7872
+regiao;Centro-Oeste;;automovel;14;BYD/DOLPHIN;7782
+regiao;Centro-Oeste;;automovel;15;GM/ONIX;7318
+regiao;Centro-Oeste;;automovel;16;BYD/SONG PRO;6985
+regiao;Centro-Oeste;;automovel;17;GM/TRACKER;6938
+regiao;Centro-Oeste;;automovel;18;FIAT/MOBI;6553
+regiao;Centro-Oeste;;automovel;19;FIAT/PULSE;6087
+regiao;Centro-Oeste;;automovel;20;CAOA CHERY/TIGGO 7;5749
+regiao;Centro-Oeste;;automovel;21;TOYOTA/COROLLA;5468
+regiao;Centro-Oeste;;automovel;22;BYD/SONG PLUS;5184
+regiao;Centro-Oeste;;automovel;23;JEEP/RENEGADE;5155
+regiao;Centro-Oeste;;automovel;24;HONDA/CITY (sedã e hatch);4734
+regiao;Centro-Oeste;;automovel;25;NISSAN/KICKS;4689
+regiao;Centro-Oeste;;automovel;26;BYD/KING;4514
+regiao;Centro-Oeste;;automovel;27;RENAULT/KWID;4507
+regiao;Centro-Oeste;;automovel;28;VW/VIRTUS;4203
+regiao;Centro-Oeste;;automovel;29;TOYOTA/HILUX SW4;4192
+regiao;Centro-Oeste;;automovel;30;GEELY/EX2;3936
+regiao;Centro-Oeste;;automovel;31;TOYOTA/YARIS CROSS;3717
+regiao;Centro-Oeste;;automovel;32;OMODA JAECOO/JAECOO 7;3592
+regiao;Centro-Oeste;;automovel;33;RENAULT/DUSTER;3402
+regiao;Centro-Oeste;;automovel;34;HONDA/WR-V;3283
+regiao;Centro-Oeste;;automovel;35;HYUNDAI/HB20S;3267
+regiao;Centro-Oeste;;automovel;36;GM/ONIX PLUS;3146
+regiao;Centro-Oeste;;automovel;37;OMODA JAECOO/OMODA 5 ou JAECOO 5;2928
+regiao;Centro-Oeste;;automovel;38;CAOA CHERY/TIGGO 8;2862
+regiao;Centro-Oeste;;automovel;39;CAOA CHERY/TIGGO 5X;2839
+regiao;Centro-Oeste;;automovel;40;CITROEN/BASALT;2510
+regiao;Centro-Oeste;;automovel;41;FIAT/CRONOS;2355
+regiao;Centro-Oeste;;automovel;42;JEEP/COMMANDER;2166
+regiao;Centro-Oeste;;automovel;43;FORD/TERRITORY;2047
+regiao;Centro-Oeste;;automovel;44;CITROEN/C3;2035
+regiao;Centro-Oeste;;automovel;45;RENAULT/KARDIAN;1732
+regiao;Centro-Oeste;;automovel;46;GM/SPIN;1525
+regiao;Centro-Oeste;;automovel;47;GEELY/EX5 EM-I;1471
+regiao;Centro-Oeste;;automovel;48;NISSAN/KAIT;1404
+regiao;Centro-Oeste;;automovel;49;GM/SONIC;1031
+regiao;Centro-Oeste;;automovel;50;VW/TAOS;974
+regiao;Centro-Oeste;;automovel;51;LEAPMOTOR/C10;963
+regiao;Centro-Oeste;;automovel;52;GWM/ORA 05;883
+regiao;Centro-Oeste;;automovel;53;HYUNDAI/I20;609
+regiao;Centro-Oeste;;automovel;54;JEEP/AVENGER;433
+regiao;Centro-Oeste;;automovel;55;RENAULT/E-KWID;197
+regiao;Centro-Oeste;;automovel;56;BYD/ATTO 2;139
+regiao;Centro-Oeste;;comercial_leve;1;FIAT/STRADA;30422
+regiao;Centro-Oeste;;comercial_leve;2;TOYOTA/HILUX;14616
+regiao;Centro-Oeste;;comercial_leve;3;FORD/RANGER;13085
+regiao;Centro-Oeste;;comercial_leve;4;FIAT/TORO;10832
+regiao;Centro-Oeste;;comercial_leve;5;GM/S10;8177
+regiao;Centro-Oeste;;comercial_leve;6;VW/SAVEIRO;7039
+regiao;Centro-Oeste;;comercial_leve;7;RAM/RAMPAGE;4582
+regiao;Centro-Oeste;;comercial_leve;8;MITSUBISHI/TRITON;3788
+regiao;Centro-Oeste;;comercial_leve;9;RENAULT/OROCH;2395
+regiao;Centro-Oeste;;comercial_leve;10;GM/MONTANA;2206
+regiao;Centro-Oeste;;comercial_leve;11;FIAT/FIORINO;1875
+regiao;Centro-Oeste;;comercial_leve;12;GWM/POER;1482
+regiao;Centro-Oeste;;comercial_leve;13;RENAULT/MASTER;1432
+regiao;Centro-Oeste;;comercial_leve;14;FIAT/TITANO;1250
+regiao;Centro-Oeste;;comercial_leve;15;RAM/DAKOTA;897
+regiao;Centro-Oeste;;comercial_leve;16;VW/AMAROK;772
+regiao;Centro-Oeste;;comercial_leve;17;FORD/MAVERICK;743
+regiao;Nordeste;;automovel;1;VW/POLO;27131
+regiao;Nordeste;;automovel;2;BYD/DOLPHIN MINI;22385
+regiao;Nordeste;;automovel;3;HYUNDAI/CRETA;22028
+regiao;Nordeste;;automovel;4;FIAT/ARGO;18384
+regiao;Nordeste;;automovel;5;VW/T CROSS;18297
+regiao;Nordeste;;automovel;6;TOYOTA/COROLLA CROSS;16751
+regiao;Nordeste;;automovel;7;FIAT/MOBI;14967
+regiao;Nordeste;;automovel;8;JEEP/COMPASS;14651
+regiao;Nordeste;;automovel;9;FIAT/PULSE;14382
+regiao;Nordeste;;automovel;10;VW/TERA;14197
+regiao;Nordeste;;automovel;11;GM/ONIX;13783
+regiao;Nordeste;;automovel;12;HYUNDAI/HB20;12713
+regiao;Nordeste;;automovel;13;GM/TRACKER;12558
+regiao;Nordeste;;automovel;14;HONDA/HR-V;12176
+regiao;Nordeste;;automovel;15;FIAT/FASTBACK;12082
+regiao;Nordeste;;automovel;16;JEEP/RENEGADE;11107
+regiao;Nordeste;;automovel;17;CAOA CHERY/TIGGO 7;10796
+regiao;Nordeste;;automovel;18;NISSAN/KICKS;10403
+regiao;Nordeste;;automovel;19;GEELY/EX2;10346
+regiao;Nordeste;;automovel;20;BYD/DOLPHIN;10054
+regiao;Nordeste;;automovel;21;VW/NIVUS;9487
+regiao;Nordeste;;automovel;22;RENAULT/KWID;9104
+regiao;Nordeste;;automovel;23;GM/SPIN;9062
+regiao;Nordeste;;automovel;24;GWM/HAVAL H6;8918
+regiao;Nordeste;;automovel;25;BYD/SONG PRO;7837
+regiao;Nordeste;;automovel;26;TOYOTA/COROLLA;7704
+regiao;Nordeste;;automovel;27;TOYOTA/HILUX SW4;7246
+regiao;Nordeste;;automovel;28;VW/VIRTUS;6213
+regiao;Nordeste;;automovel;29;CAOA CHERY/TIGGO 5X;6152
+regiao;Nordeste;;automovel;30;TOYOTA/YARIS CROSS;6097
+regiao;Nordeste;;automovel;31;FIAT/CRONOS;5385
+regiao;Nordeste;;automovel;32;RENAULT/DUSTER;5365
+regiao;Nordeste;;automovel;33;HONDA/CITY (sedã e hatch);4970
+regiao;Nordeste;;automovel;34;HONDA/WR-V;4633
+regiao;Nordeste;;automovel;35;CITROEN/C3;4606
+regiao;Nordeste;;automovel;36;JEEP/COMMANDER;4526
+regiao;Nordeste;;automovel;37;CAOA CHERY/TIGGO 8;4525
+regiao;Nordeste;;automovel;38;RENAULT/KARDIAN;4383
+regiao;Nordeste;;automovel;39;GM/ONIX PLUS;4323
+regiao;Nordeste;;automovel;40;OMODA JAECOO/JAECOO 7;4242
+regiao;Nordeste;;automovel;41;BYD/SONG PLUS;4239
+regiao;Nordeste;;automovel;42;NISSAN/KAIT;4053
+regiao;Nordeste;;automovel;43;HYUNDAI/HB20S;3887
+regiao;Nordeste;;automovel;44;CITROEN/BASALT;3750
+regiao;Nordeste;;automovel;45;OMODA JAECOO/OMODA 5 ou JAECOO 5;3157
+regiao;Nordeste;;automovel;46;GEELY/EX5 EM-I;2636
+regiao;Nordeste;;automovel;47;BYD/KING;1933
+regiao;Nordeste;;automovel;48;GM/SONIC;1615
+regiao;Nordeste;;automovel;49;GWM/ORA 05;1545
+regiao;Nordeste;;automovel;50;FORD/TERRITORY;1373
+regiao;Nordeste;;automovel;51;LEAPMOTOR/C10;1327
+regiao;Nordeste;;automovel;52;HYUNDAI/I20;1023
+regiao;Nordeste;;automovel;53;VW/TAOS;859
+regiao;Nordeste;;automovel;54;JEEP/AVENGER;619
+regiao;Nordeste;;automovel;55;RENAULT/E-KWID;421
+regiao;Nordeste;;automovel;56;BYD/ATTO 2;148
+regiao;Nordeste;;comercial_leve;1;FIAT/STRADA;50153
+regiao;Nordeste;;comercial_leve;2;TOYOTA/HILUX;15608
+regiao;Nordeste;;comercial_leve;3;FIAT/TORO;14845
+regiao;Nordeste;;comercial_leve;4;VW/SAVEIRO;10331
+regiao;Nordeste;;comercial_leve;5;FORD/RANGER;8539
+regiao;Nordeste;;comercial_leve;6;GM/S10;6633
+regiao;Nordeste;;comercial_leve;7;RAM/RAMPAGE;5959
+regiao;Nordeste;;comercial_leve;8;RENAULT/OROCH;4026
+regiao;Nordeste;;comercial_leve;9;FIAT/FIORINO;3759
+regiao;Nordeste;;comercial_leve;10;RENAULT/MASTER;3709
+regiao;Nordeste;;comercial_leve;11;MITSUBISHI/TRITON;3575
+regiao;Nordeste;;comercial_leve;12;GM/MONTANA;2766
+regiao;Nordeste;;comercial_leve;13;GWM/POER;1907
+regiao;Nordeste;;comercial_leve;14;FIAT/TITANO;1018
+regiao;Nordeste;;comercial_leve;15;RAM/DAKOTA;503
+regiao;Nordeste;;comercial_leve;16;FORD/MAVERICK;446
+regiao;Nordeste;;comercial_leve;17;VW/AMAROK;144
+regiao;Norte;;automovel;1;VW/POLO;12862
+regiao;Norte;;automovel;2;FIAT/ARGO;8800
+regiao;Norte;;automovel;3;BYD/DOLPHIN MINI;7737
+regiao;Norte;;automovel;4;GM/ONIX;6815
+regiao;Norte;;automovel;5;HYUNDAI/CRETA;6694
+regiao;Norte;;automovel;6;GM/TRACKER;5646
+regiao;Norte;;automovel;7;VW/TERA;5567
+regiao;Norte;;automovel;8;HONDA/HR-V;5299
+regiao;Norte;;automovel;9;FIAT/MOBI;5231
+regiao;Norte;;automovel;10;HYUNDAI/HB20;4770
+regiao;Norte;;automovel;11;FIAT/FASTBACK;3518
+regiao;Norte;;automovel;12;RENAULT/KWID;3398
+regiao;Norte;;automovel;13;VW/T CROSS;3263
+regiao;Norte;;automovel;14;TOYOTA/COROLLA CROSS;3079
+regiao;Norte;;automovel;15;JEEP/COMPASS;3039
+regiao;Norte;;automovel;16;VW/VIRTUS;2927
+regiao;Norte;;automovel;17;FIAT/PULSE;2855
+regiao;Norte;;automovel;18;HONDA/CITY (sedã e hatch);2768
+regiao;Norte;;automovel;19;GM/ONIX PLUS;2718
+regiao;Norte;;automovel;20;BYD/DOLPHIN;2574
+regiao;Norte;;automovel;21;VW/NIVUS;2486
+regiao;Norte;;automovel;22;JEEP/RENEGADE;2316
+regiao;Norte;;automovel;23;TOYOTA/COROLLA;2272
+regiao;Norte;;automovel;24;HONDA/WR-V;2236
+regiao;Norte;;automovel;25;NISSAN/KICKS;2203
+regiao;Norte;;automovel;26;TOYOTA/HILUX SW4;2142
+regiao;Norte;;automovel;27;FIAT/CRONOS;2044
+regiao;Norte;;automovel;28;GWM/HAVAL H6;1897
+regiao;Norte;;automovel;29;BYD/SONG PRO;1888
+regiao;Norte;;automovel;30;CAOA CHERY/TIGGO 7;1881
+regiao;Norte;;automovel;31;TOYOTA/YARIS CROSS;1807
+regiao;Norte;;automovel;32;HYUNDAI/HB20S;1642
+regiao;Norte;;automovel;33;CITROEN/C3;1472
+regiao;Norte;;automovel;34;GM/SPIN;1469
+regiao;Norte;;automovel;35;RENAULT/DUSTER;1335
+regiao;Norte;;automovel;36;CITROEN/BASALT;1330
+regiao;Norte;;automovel;37;RENAULT/KARDIAN;1325
+regiao;Norte;;automovel;38;GEELY/EX2;1303
+regiao;Norte;;automovel;39;BYD/SONG PLUS;1131
+regiao;Norte;;automovel;40;FORD/TERRITORY;1037
+regiao;Norte;;automovel;41;CAOA CHERY/TIGGO 8;1007
+regiao;Norte;;automovel;42;JEEP/COMMANDER;965
+regiao;Norte;;automovel;43;CAOA CHERY/TIGGO 5X;913
+regiao;Norte;;automovel;44;GM/SONIC;883
+regiao;Norte;;automovel;45;BYD/KING;840
+regiao;Norte;;automovel;46;NISSAN/KAIT;798
+regiao;Norte;;automovel;47;GWM/ORA 05;599
+regiao;Norte;;automovel;48;HYUNDAI/I20;440
+regiao;Norte;;automovel;49;VW/TAOS;294
+regiao;Norte;;automovel;50;GEELY/EX5 EM-I;277
+regiao;Norte;;automovel;51;OMODA JAECOO/OMODA 5 ou JAECOO 5;276
+regiao;Norte;;automovel;52;LEAPMOTOR/C10;239
+regiao;Norte;;automovel;53;OMODA JAECOO/JAECOO 7;214
+regiao;Norte;;automovel;54;RENAULT/E-KWID;175
+regiao;Norte;;automovel;55;JEEP/AVENGER;129
+regiao;Norte;;automovel;56;BYD/ATTO 2;97
+regiao;Norte;;comercial_leve;1;FIAT/STRADA;20354
+regiao;Norte;;comercial_leve;2;TOYOTA/HILUX;12187
+regiao;Norte;;comercial_leve;3;GM/S10;10105
+regiao;Norte;;comercial_leve;4;FORD/RANGER;7377
+regiao;Norte;;comercial_leve;5;GM/MONTANA;5855
+regiao;Norte;;comercial_leve;6;VW/SAVEIRO;4337
+regiao;Norte;;comercial_leve;7;MITSUBISHI/TRITON;4264
+regiao;Norte;;comercial_leve;8;FIAT/TORO;3870
+regiao;Norte;;comercial_leve;9;RAM/RAMPAGE;2358
+regiao;Norte;;comercial_leve;10;RENAULT/OROCH;2202
+regiao;Norte;;comercial_leve;11;FIAT/FIORINO;1345
+regiao;Norte;;comercial_leve;12;RENAULT/MASTER;746
+regiao;Norte;;comercial_leve;13;FIAT/TITANO;702
+regiao;Norte;;comercial_leve;14;GWM/POER;566
+regiao;Norte;;comercial_leve;15;RAM/DAKOTA;341
+regiao;Norte;;comercial_leve;16;FORD/MAVERICK;241
+regiao;Norte;;comercial_leve;17;VW/AMAROK;225
+regiao;Sudeste;;automovel;1;FIAT/ARGO;120163
+regiao;Sudeste;;automovel;2;VW/POLO;115911
+regiao;Sudeste;;automovel;3;VW/T CROSS;103335
+regiao;Sudeste;;automovel;4;FIAT/MOBI;83966
+regiao;Sudeste;;automovel;5;HYUNDAI/HB20;83319
+regiao;Sudeste;;automovel;6;GM/ONIX;79331
+regiao;Sudeste;;automovel;7;VW/TERA;68883
+regiao;Sudeste;;automovel;8;HYUNDAI/CRETA;59768
+regiao;Sudeste;;automovel;9;FIAT/FASTBACK;55506
+regiao;Sudeste;;automovel;10;GM/ONIX PLUS;54958
+regiao;Sudeste;;automovel;11;JEEP/COMPASS;50673
+regiao;Sudeste;;automovel;12;FIAT/PULSE;50154
+regiao;Sudeste;;automovel;13;NISSAN/KICKS;49145
+regiao;Sudeste;;automovel;14;RENAULT/KWID;47760
+regiao;Sudeste;;automovel;15;HONDA/HR-V;47334
+regiao;Sudeste;;automovel;16;TOYOTA/COROLLA CROSS;45921
+regiao;Sudeste;;automovel;17;VW/NIVUS;45792
+regiao;Sudeste;;automovel;18;GM/TRACKER;43865
+regiao;Sudeste;;automovel;19;JEEP/RENEGADE;40104
+regiao;Sudeste;;automovel;20;HYUNDAI/HB20S;38466
+regiao;Sudeste;;automovel;21;VW/VIRTUS;35311
+regiao;Sudeste;;automovel;22;HONDA/CITY (sedã e hatch);34919
+regiao;Sudeste;;automovel;23;GWM/HAVAL H6;33541
+regiao;Sudeste;;automovel;24;BYD/DOLPHIN MINI;29096
+regiao;Sudeste;;automovel;25;FIAT/CRONOS;25715
+regiao;Sudeste;;automovel;26;CAOA CHERY/TIGGO 7;25613
+regiao;Sudeste;;automovel;27;TOYOTA/COROLLA;25407
+regiao;Sudeste;;automovel;28;BYD/SONG PRO;20488
+regiao;Sudeste;;automovel;29;BYD/SONG PLUS;20124
+regiao;Sudeste;;automovel;30;CAOA CHERY/TIGGO 5X;19585
+regiao;Sudeste;;automovel;31;GM/SPIN;19116
+regiao;Sudeste;;automovel;32;HONDA/WR-V;18164
+regiao;Sudeste;;automovel;33;TOYOTA/YARIS CROSS;17098
+regiao;Sudeste;;automovel;34;BYD/DOLPHIN;16770
+regiao;Sudeste;;automovel;35;NISSAN/KAIT;16677
+regiao;Sudeste;;automovel;36;CITROEN/BASALT;15984
+regiao;Sudeste;;automovel;37;JEEP/COMMANDER;15395
+regiao;Sudeste;;automovel;38;CITROEN/C3;12751
+regiao;Sudeste;;automovel;39;CAOA CHERY/TIGGO 8;11966
+regiao;Sudeste;;automovel;40;OMODA JAECOO/OMODA 5 ou JAECOO 5;11638
+regiao;Sudeste;;automovel;41;RENAULT/KARDIAN;11260
+regiao;Sudeste;;automovel;42;VW/TAOS;10493
+regiao;Sudeste;;automovel;43;GEELY/EX2;10303
+regiao;Sudeste;;automovel;44;RENAULT/DUSTER;9604
+regiao;Sudeste;;automovel;45;OMODA JAECOO/JAECOO 7;9502
+regiao;Sudeste;;automovel;46;BYD/KING;8756
+regiao;Sudeste;;automovel;47;GM/SONIC;8163
+regiao;Sudeste;;automovel;48;TOYOTA/HILUX SW4;7103
+regiao;Sudeste;;automovel;49;HYUNDAI/I20;5782
+regiao;Sudeste;;automovel;50;FORD/TERRITORY;4293
+regiao;Sudeste;;automovel;51;GEELY/EX5 EM-I;4076
+regiao;Sudeste;;automovel;52;LEAPMOTOR/C10;3078
+regiao;Sudeste;;automovel;53;GWM/ORA 05;2438
+regiao;Sudeste;;automovel;54;JEEP/AVENGER;1921
+regiao;Sudeste;;automovel;55;RENAULT/E-KWID;1076
+regiao;Sudeste;;automovel;56;BYD/ATTO 2;443
+regiao;Sudeste;;comercial_leve;1;FIAT/STRADA;131105
+regiao;Sudeste;;comercial_leve;2;VW/SAVEIRO;54811
+regiao;Sudeste;;comercial_leve;3;FIAT/TORO;47290
+regiao;Sudeste;;comercial_leve;4;FIAT/FIORINO;25857
+regiao;Sudeste;;comercial_leve;5;TOYOTA/HILUX;24923
+regiao;Sudeste;;comercial_leve;6;RAM/RAMPAGE;23086
+regiao;Sudeste;;comercial_leve;7;GM/S10;19028
+regiao;Sudeste;;comercial_leve;8;FORD/RANGER;16810
+regiao;Sudeste;;comercial_leve;9;RENAULT/MASTER;11581
+regiao;Sudeste;;comercial_leve;10;GM/MONTANA;11156
+regiao;Sudeste;;comercial_leve;11;RENAULT/OROCH;5723
+regiao;Sudeste;;comercial_leve;12;MITSUBISHI/TRITON;5676
+regiao;Sudeste;;comercial_leve;13;FORD/MAVERICK;3880
+regiao;Sudeste;;comercial_leve;14;GWM/POER;1958
+regiao;Sudeste;;comercial_leve;15;FIAT/TITANO;1882
+regiao;Sudeste;;comercial_leve;16;RAM/DAKOTA;1794
+regiao;Sudeste;;comercial_leve;17;VW/AMAROK;1709
+regiao;Sul;;automovel;1;VW/POLO;34358
+regiao;Sul;;automovel;2;RENAULT/KWID;32618
+regiao;Sul;;automovel;3;GM/ONIX;30164
+regiao;Sul;;automovel;4;HYUNDAI/HB20;27851
+regiao;Sul;;automovel;5;VW/T CROSS;27693
+regiao;Sul;;automovel;6;VW/TERA;26827
+regiao;Sul;;automovel;7;HYUNDAI/CRETA;21595
+regiao;Sul;;automovel;8;GM/TRACKER;21036
+regiao;Sul;;automovel;9;JEEP/COMPASS;20967
+regiao;Sul;;automovel;10;VW/NIVUS;18805
+regiao;Sul;;automovel;11;FIAT/FASTBACK;14757
+regiao;Sul;;automovel;12;HYUNDAI/HB20S;14414
+regiao;Sul;;automovel;13;HONDA/HR-V;14118
+regiao;Sul;;automovel;14;BYD/DOLPHIN MINI;14049
+regiao;Sul;;automovel;15;FIAT/ARGO;13399
+regiao;Sul;;automovel;16;GM/ONIX PLUS;13202
+regiao;Sul;;automovel;17;TOYOTA/COROLLA CROSS;12997
+regiao;Sul;;automovel;18;VW/VIRTUS;11897
+regiao;Sul;;automovel;19;JEEP/RENEGADE;11878
+regiao;Sul;;automovel;20;NISSAN/KICKS;11096
+regiao;Sul;;automovel;21;GWM/HAVAL H6;10405
+regiao;Sul;;automovel;22;BYD/DOLPHIN;9733
+regiao;Sul;;automovel;23;CAOA CHERY/TIGGO 7;9421
+regiao;Sul;;automovel;24;FIAT/MOBI;9043
+regiao;Sul;;automovel;25;FIAT/PULSE;8803
+regiao;Sul;;automovel;26;RENAULT/DUSTER;6854
+regiao;Sul;;automovel;27;GEELY/EX2;6757
+regiao;Sul;;automovel;28;TOYOTA/COROLLA;6694
+regiao;Sul;;automovel;29;VW/TAOS;6415
+regiao;Sul;;automovel;30;RENAULT/KARDIAN;6330
+regiao;Sul;;automovel;31;HONDA/CITY (sedã e hatch);6123
+regiao;Sul;;automovel;32;BYD/SONG PRO;5980
+regiao;Sul;;automovel;33;BYD/SONG PLUS;5903
+regiao;Sul;;automovel;34;CAOA CHERY/TIGGO 5X;5885
+regiao;Sul;;automovel;35;CAOA CHERY/TIGGO 8;5701
+regiao;Sul;;automovel;36;GM/SPIN;5455
+regiao;Sul;;automovel;37;TOYOTA/YARIS CROSS;5409
+regiao;Sul;;automovel;38;FORD/TERRITORY;5339
+regiao;Sul;;automovel;39;CITROEN/BASALT;5272
+regiao;Sul;;automovel;40;OMODA JAECOO/JAECOO 7;5205
+regiao;Sul;;automovel;41;JEEP/COMMANDER;4908
+regiao;Sul;;automovel;42;HONDA/WR-V;4889
+regiao;Sul;;automovel;43;OMODA JAECOO/OMODA 5 ou JAECOO 5;4521
+regiao;Sul;;automovel;44;CITROEN/C3;4247
+regiao;Sul;;automovel;45;RENAULT/E-KWID;4061
+regiao;Sul;;automovel;46;FIAT/CRONOS;4024
+regiao;Sul;;automovel;47;TOYOTA/HILUX SW4;3816
+regiao;Sul;;automovel;48;GM/SONIC;3664
+regiao;Sul;;automovel;49;NISSAN/KAIT;3550
+regiao;Sul;;automovel;50;BYD/KING;2545
+regiao;Sul;;automovel;51;GEELY/EX5 EM-I;2504
+regiao;Sul;;automovel;52;LEAPMOTOR/C10;1440
+regiao;Sul;;automovel;53;GWM/ORA 05;1404
+regiao;Sul;;automovel;54;HYUNDAI/I20;1000
+regiao;Sul;;automovel;55;JEEP/AVENGER;765
+regiao;Sul;;automovel;56;BYD/ATTO 2;202
+regiao;Sul;;comercial_leve;1;FIAT/STRADA;36824
+regiao;Sul;;comercial_leve;2;VW/SAVEIRO;29390
+regiao;Sul;;comercial_leve;3;FIAT/TORO;15625
+regiao;Sul;;comercial_leve;4;FORD/RANGER;10713
+regiao;Sul;;comercial_leve;5;TOYOTA/HILUX;9853
+regiao;Sul;;comercial_leve;6;GM/S10;7504
+regiao;Sul;;comercial_leve;7;RAM/RAMPAGE;7214
+regiao;Sul;;comercial_leve;8;GM/MONTANA;5609
+regiao;Sul;;comercial_leve;9;FIAT/FIORINO;5572
+regiao;Sul;;comercial_leve;10;RENAULT/MASTER;4036
+regiao;Sul;;comercial_leve;11;MITSUBISHI/TRITON;3805
+regiao;Sul;;comercial_leve;12;RENAULT/OROCH;3103
+regiao;Sul;;comercial_leve;13;FORD/MAVERICK;1661
+regiao;Sul;;comercial_leve;14;FIAT/TITANO;1394
+regiao;Sul;;comercial_leve;15;VW/AMAROK;1388
+regiao;Sul;;comercial_leve;16;GWM/POER;871
+regiao;Sul;;comercial_leve;17;RAM/DAKOTA;823
+Brasil;Brasil;;automovel;1;VW/POLO;206416
+Brasil;Brasil;;automovel;2;FIAT/ARGO;171942
+Brasil;Brasil;;automovel;3;VW/T CROSS;163368
+Brasil;Brasil;;automovel;4;GM/ONIX;137411
+Brasil;Brasil;;automovel;5;HYUNDAI/HB20;136924
+Brasil;Brasil;;automovel;6;HYUNDAI/CRETA;124864
+Brasil;Brasil;;automovel;7;VW/TERA;123346
+Brasil;Brasil;;automovel;8;FIAT/MOBI;119760
+Brasil;Brasil;;automovel;9;JEEP/COMPASS;97913
+Brasil;Brasil;;automovel;10;RENAULT/KWID;97387
+Brasil;Brasil;;automovel;11;FIAT/FASTBACK;95202
+Brasil;Brasil;;automovel;12;GM/TRACKER;90043
+Brasil;Brasil;;automovel;13;HONDA/HR-V;89553
+Brasil;Brasil;;automovel;14;TOYOTA/COROLLA CROSS;88642
+Brasil;Brasil;;automovel;15;BYD/DOLPHIN MINI;85429
+Brasil;Brasil;;automovel;16;VW/NIVUS;84569
+Brasil;Brasil;;automovel;17;FIAT/PULSE;82281
+Brasil;Brasil;;automovel;18;GM/ONIX PLUS;78347
+Brasil;Brasil;;automovel;19;NISSAN/KICKS;77536
+Brasil;Brasil;;automovel;20;JEEP/RENEGADE;70560
+Brasil;Brasil;;automovel;21;GWM/HAVAL H6;64306
+Brasil;Brasil;;automovel;22;HYUNDAI/HB20S;61676
+Brasil;Brasil;;automovel;23;VW/VIRTUS;60551
+Brasil;Brasil;;automovel;24;HONDA/CITY (sedã e hatch);53514
+Brasil;Brasil;;automovel;25;CAOA CHERY/TIGGO 7;53460
+Brasil;Brasil;;automovel;26;TOYOTA/COROLLA;47545
+Brasil;Brasil;;automovel;27;BYD/DOLPHIN;46913
+Brasil;Brasil;;automovel;28;BYD/SONG PRO;43178
+Brasil;Brasil;;automovel;29;FIAT/CRONOS;39523
+Brasil;Brasil;;automovel;30;GM/SPIN;36627
+Brasil;Brasil;;automovel;31;BYD/SONG PLUS;36581
+Brasil;Brasil;;automovel;32;CAOA CHERY/TIGGO 5X;35374
+Brasil;Brasil;;automovel;33;TOYOTA/YARIS CROSS;34128
+Brasil;Brasil;;automovel;34;HONDA/WR-V;33205
+Brasil;Brasil;;automovel;35;GEELY/EX2;32645
+Brasil;Brasil;;automovel;36;CITROEN/BASALT;28846
+Brasil;Brasil;;automovel;37;JEEP/COMMANDER;27960
+Brasil;Brasil;;automovel;38;RENAULT/DUSTER;26560
+Brasil;Brasil;;automovel;39;NISSAN/KAIT;26482
+Brasil;Brasil;;automovel;40;CAOA CHERY/TIGGO 8;26061
+Brasil;Brasil;;automovel;41;CITROEN/C3;25111
+Brasil;Brasil;;automovel;42;RENAULT/KARDIAN;25030
+Brasil;Brasil;;automovel;43;TOYOTA/HILUX SW4;24499
+Brasil;Brasil;;automovel;44;OMODA JAECOO/JAECOO 7;22755
+Brasil;Brasil;;automovel;45;OMODA JAECOO/OMODA 5 ou JAECOO 5;22520
+Brasil;Brasil;;automovel;46;VW/TAOS;19035
+Brasil;Brasil;;automovel;47;BYD/KING;18588
+Brasil;Brasil;;automovel;48;GM/SONIC;15356
+Brasil;Brasil;;automovel;49;FORD/TERRITORY;14089
+Brasil;Brasil;;automovel;50;GEELY/EX5 EM-I;10964
+Brasil;Brasil;;automovel;51;HYUNDAI/I20;8854
+Brasil;Brasil;;automovel;52;LEAPMOTOR/C10;7047
+Brasil;Brasil;;automovel;53;GWM/ORA 05;6869
+Brasil;Brasil;;automovel;54;RENAULT/E-KWID;5930
+Brasil;Brasil;;automovel;55;JEEP/AVENGER;3867
+Brasil;Brasil;;automovel;56;BYD/ATTO 2;1029
+Brasil;Brasil;;comercial_leve;1;FIAT/STRADA;268858
+Brasil;Brasil;;comercial_leve;2;VW/SAVEIRO;105908
+Brasil;Brasil;;comercial_leve;3;FIAT/TORO;92462
+Brasil;Brasil;;comercial_leve;4;TOYOTA/HILUX;77187
+Brasil;Brasil;;comercial_leve;5;FORD/RANGER;56524
+Brasil;Brasil;;comercial_leve;6;GM/S10;51447
+Brasil;Brasil;;comercial_leve;7;RAM/RAMPAGE;43199
+Brasil;Brasil;;comercial_leve;8;FIAT/FIORINO;38408
+Brasil;Brasil;;comercial_leve;9;GM/MONTANA;27592
+Brasil;Brasil;;comercial_leve;10;RENAULT/MASTER;21504
+Brasil;Brasil;;comercial_leve;11;MITSUBISHI/TRITON;21108
+Brasil;Brasil;;comercial_leve;12;RENAULT/OROCH;17449
+Brasil;Brasil;;comercial_leve;13;FORD/MAVERICK;6971
+Brasil;Brasil;;comercial_leve;14;GWM/POER;6784
+Brasil;Brasil;;comercial_leve;15;FIAT/TITANO;6246
+Brasil;Brasil;;comercial_leve;16;RAM/DAKOTA;4358
+Brasil;Brasil;;comercial_leve;17;VW/AMAROK;4238
