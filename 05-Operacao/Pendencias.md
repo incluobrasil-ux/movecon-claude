@@ -21,6 +21,11 @@ Material em `08-Treinamento/`. Antes do dia:
 - [ ] Nicho de cada vendedor e quem aprova as peças dele.
 - [ ] **SDR depois do Grok:** quem responde o lead no CRM? O bot do Grok recebia pelo webhook e respondia pela API do CRM. No CRM em produção, o módulo `ai-agents` só faz triagem (AGT-01) e resumo diário (AGT-09), e a chave do "Meu Claude" é só de leitura. Falta ligar um SDR que leia as "Regras do meu SDR" de cada vendedor e responda pela API (e a chave da Anthropic no CRM).
 
+## Perfil @joyceliraah_ (aberta em 02/12/2026)
+- [ ] **OK dos 25 Reels** de `10-Trabalho/2026-12-02-videos-joyceliraah/editados/` (md5 em `md5.txt`; folhas `folha-*.jpg`). Pontos para olhar, no `LEIA-ME.md`: pessoa ao fundo no 19 (0,3–1,5 s), retângulo claro na fusão do 20 (10,1–10,4 s), tampa meio transparente nas fusões do 18, placa escura no 22, Hilux 2012 desacelerada (24).
+- [ ] **Postagem:** em qual perfil do BitBrowser fica a conta dela, quem aprova e o ritmo; legendas com a praça dela ("VCA" na bio) ainda não foram feitas.
+- [ ] **Ferramenta `tampa_plaquetas.py`:** o Windows bloqueou às vezes o `numpy.random` (grão do preenchimento) e o `-shortest` corta o último quadro de alguns clipes; os ajudantes rodaram por invólucros em `tampados/_trabalho/`. Corrigir na ferramenta do cofre.
+
 ## Perfil @tananconsorcio (aberta em 27/11/2026)
 - [ ] Link do WhatsApp na bio (https://wa.me/5577998392976): o Instagram só deixa pôr link pelo app do celular (conferido no computador e no modo celular do navegador em 27/11).
 - [ ] Destaques fixados (Quem sou, Família, Contemplados): "Salvar story em Itens Arquivados" estava desligado e foi ligado em 27/11. Os 14 stories entram no arquivo quando expirarem (28/11, de 03h a 05h); depois disso dá para montar os destaques pelo computador. Para ter hoje: no app, abrir o story → Destacar.

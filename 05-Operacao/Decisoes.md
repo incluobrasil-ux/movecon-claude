@@ -8,6 +8,12 @@ Registro das decisões do gestor e do operador, **da mais nova para a mais antig
 
 Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_arquivo-grok/movecon/marketplace/HANDOFF-POSTADOR-2026-11-14.md` e as notas dos bots.
 
+## Dezembro de 2026
+
+| Data e hora | Decisão (palavras do Samuel quando registradas) | Afeta |
+|---|---|---|
+| 02/12 13h19 | **Vídeos de carro para a @joyceliraah_, com entrada e parcelas e a identidade visual dela:** "vamos mudar o @ de todos esses videos, o @ correto vai serr @joyceliraah_ e precisamos colocar todos esses videos no padão de entrada mais baixo sem o lance do bolso, ai quero também trabalhar a identidade visual dos videos com base no perfil dela, faça isso" (sobre os prints da lista de carros prontos). Nas perguntas, escolheu "Entrada 18% e parcela 0,9%" e "Abra pelo BitBrowser, só olhando". O que muda:<br>• 25 Reels com o @joyceliraah_ e as pílulas "Entrada de R$ X" e "Parcelas de R$ Y" (`calc_valores.py --reel`), sem lance: os 12 do "passo a passo", os 10 brutos de 25/11 e 3 reservas de 27/11;<br>• identidade tirada do perfil dela (visto em 02/12 no "perfil que vai andar", só olhando): preto e dourado dos destaques e caixas brancas com texto preto condensado do Reel de carro dela, nas posições do Padrão mínimo (`07-Ferramentas/scripts/edicao/editar_reel_joyce.py`);<br>• fora do lote: R2 (mesmo vídeo do 12), R4 Commander Overland (letreiro e telefone da loja o vídeo todo) e R6 Kicks Platinum (5,7 s limpos); a Hilux SRV 2012 (10 s limpos) saiu desacelerada para 11 s, o mínimo;<br>Vídeos e LEIA-ME: `10-Trabalho/2026-12-02-videos-joyceliraah/` (aguardam OK) | [[Padrao minimo de edicao]], [[Calculo de entrada e parcela]] |
+
 ## Novembro de 2026
 
 | Data e hora | Decisão (palavras do Samuel quando registradas) | Afeta |

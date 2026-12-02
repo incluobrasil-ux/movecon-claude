@@ -49,6 +49,7 @@ Medidas em % da altura do quadro (1920 px):
 - **Proibido na tela:** número de meses, crédito, porcentagem, lance, "sem juros", MOVECON, logo, aviso legal e "vídeo ilustrativo".
 - **Exceção (27/11/2026):** no teste HP1 do perfil do Samuel, as pílulas são "1ª parcela de R$ X" e "Lance de R$ Y" (`"pilulas"` no `lote.json`, valores de `calc_valores.py --hp1`). Só nesse teste.
 - **Modelo "passo a passo" (27/11/2026, ~20h50, perfil do Samuel, ver [[Decisoes]]):** no lugar das pílulas, "PLANEJAMENTO A CURTO PRAZO" + "pagando parcela e ofertando lance para antecipar a liberação" no topo, modelo e @, e 3 passos que entram um por vez: 1ª parcela (0 s), lance (2 s) e demais parcelas depois do lance (4 s, em destaque), com "plano de 80 meses"; rodapé verde a partir de 1,2 s. "Lance" e "80 meses" podem aparecer na tela nesse modelo. Valores: [[Calculo de entrada e parcela]]. Visual aguardando OK.
+- **Tema da @joyceliraah_ (02/12/2026, ver [[Decisoes]]):** mesmos itens e posições da tabela acima, com a identidade do perfil dela: entrada em caixa branca com texto preto condensado; parcelas em caixa preta com borda e texto dourados; colchete dourado; modelo em caixa branca; @ em etiqueta preta com letra serifada dourada; filete dourado acima do rodapé branco. Ferramenta: `07-Ferramentas/scripts/edicao/editar_reel_joyce.py` (mesmo uso do `editar_reel.py`). Só nos vídeos dela.
 - **Os valores da tela e da legenda são os mesmos.** Calcule com `calc_valores.py <valor> --reel`.
 
 ## A3. Imagem limpa
