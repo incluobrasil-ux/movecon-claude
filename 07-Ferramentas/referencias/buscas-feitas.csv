@@ -836,3 +836,333 @@ data;ferramenta;termo;pais;status;coletados;pc;saida
 2026-11-28 03:39;brutos_meta;porsche 911 pôr do sol;BR;inativos;0;DESKTOP-QBB3SNO;10-Trabalho/2026-11-28-brutos-porsche-911/meta-7.json
 2026-11-28 03:40;brutos_meta;porsche 911 rodovia;BR;inativos;0;DESKTOP-QBB3SNO;10-Trabalho/2026-11-28-brutos-porsche-911/meta-7.json
 2026-11-28 03:40;brutos_meta;911 carrera passeio;BR;inativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-11-28-brutos-porsche-911/meta-7.json
+2026-12-03 13:31;ig_posts(sem login);links-top20.txt;BR;ativos;20;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/referencia-maranata/ig-maranata.json
+2026-12-03 13:34;brutos_meta;pagina:262704120765690;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-1-paginas.json
+2026-12-03 13:35;brutos_meta;pagina:105986315237577;BR;inativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-1-paginas.json
+2026-12-03 13:36;brutos_meta;pagina:409171162282939;BR;inativos;17;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-1-paginas.json
+2026-12-03 13:36;brutos_meta;pagina:104533065737260;BR;inativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-1-paginas.json
+2026-12-03 13:37;brutos_meta;pagina:146754375190939;BR;inativos;4;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-1-paginas.json
+2026-12-03 13:38;brutos_meta;LondrinaCred;BR;inativos;25;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-2-londrinacred.json
+2026-12-03 13:39;brutos_meta;pagina:873353099202526;BR;inativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-3-credlondrina.json
+2026-12-03 13:40;brutos_meta;casa térrea com piscina à venda;BR;ativos;69;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:40;brutos_meta;casa nova com piscina à venda;BR;ativos;48;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:41;brutos_meta;casa com área gourmet à venda;BR;ativos;59;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:41;brutos_meta;casa moderna à venda;BR;ativos;51;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:42;brutos_meta;casa recém construída à venda;BR;ativos;49;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:42;shorts_youtube;tour casa térrea à venda;BR;ativos;3;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/shorts.json
+2026-12-03 13:42;brutos_meta;casa custo benefício à venda;BR;ativos;57;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:43;brutos_meta;casa com espaço gourmet e piscina;BR;ativos;78;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:43;shorts_youtube;casa à venda com piscina tour;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/shorts.json
+2026-12-03 13:44;brutos_meta;casa pronta para morar com piscina;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:44;shorts_youtube;casa nova à venda tour completo;BR;ativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/shorts.json
+2026-12-03 13:44;brutos_meta;casa de esquina à venda;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:44;shorts_youtube;casa à venda bahia tour;BR;ativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/shorts.json
+2026-12-03 13:45;brutos_meta;casa alto padrão térrea;BR;ativos;39;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:45;shorts_youtube;casa à venda goiânia tour;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/shorts.json
+2026-12-03 13:45;brutos_meta;casa à venda feira de santana;BR;ativos;13;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:46;brutos_meta;casa à venda camaçari;BR;ativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:46;brutos_meta;casa à venda lauro de freitas;BR;ativos;11;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:47;brutos_meta;casa à venda petrolina;BR;ativos;22;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:47;brutos_meta;casa à venda aracaju;BR;ativos;21;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:48;brutos_meta;casa à venda teresina;BR;ativos;34;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:48;brutos_meta;casa à venda goiânia;BR;ativos;67;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:49;brutos_meta;casa à venda aparecida de goiânia;BR;ativos;20;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:49;brutos_meta;casa à venda montes claros;BR;ativos;10;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:50;brutos_meta;casa à venda juazeiro;BR;ativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:50;brutos_meta;casa à venda itabuna;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:51;brutos_meta;casa à venda barreiras;BR;ativos;6;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-4-termos.json
+2026-12-03 13:52;brutos_meta;casa com piscina e churrasqueira à venda;BR;ativos;77;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:52;brutos_meta;casa nova com área gourmet;BR;ativos;55;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:53;brutos_meta;casa padrão médio à venda;BR;ativos;42;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:53;brutos_meta;casa dos sonhos à venda;BR;ativos;55;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:54;brutos_meta;casa com suíte e piscina à venda;BR;ativos;25;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:54;brutos_meta;casa térrea moderna à venda;BR;ativos;59;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:55;brutos_meta;casa com jardim à venda;BR;ativos;51;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:55;brutos_meta;casa à venda luís eduardo magalhães;BR;ativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:56;brutos_meta;casa à venda anápolis;BR;ativos;35;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:57;brutos_meta;casa à venda uberlândia;BR;ativos;42;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:57;brutos_meta;casa à venda rio verde;BR;ativos;47;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:58;brutos_meta;casa à venda palmas;BR;ativos;49;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:58;brutos_meta;casa à venda cuiabá;BR;ativos;52;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:59;brutos_meta;casa à venda são luís;BR;ativos;48;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 13:59;brutos_meta;casa à venda caruaru;BR;ativos;20;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 14:00;brutos_meta;casa à venda joão pessoa;BR;ativos;59;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 14:00;brutos_meta;casa à venda natal;BR;ativos;75;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 14:01;brutos_meta;casa à venda maceió;BR;ativos;35;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-5-termos.json
+2026-12-03 14:03;brutos_meta;pagina:658115207391960;BR;inativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-6-paginas.json
+2026-12-03 14:03;brutos_meta;pagina:105277872117812;BR;inativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-6-paginas.json
+2026-12-03 14:04;brutos_meta;pagina:106220848426097;BR;inativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-6-paginas.json
+2026-12-03 14:05;brutos_meta;pagina:338881752646314;BR;inativos;4;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-6-paginas.json
+2026-12-03 14:05;brutos_meta;pagina:237074236430463;BR;inativos;5;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-6-paginas.json
+2026-12-03 14:06;brutos_meta;pagina:103797462826812;BR;inativos;3;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-6-paginas.json
+2026-12-03 14:07;brutos_meta;pagina:1153300941515751;BR;inativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-6-paginas.json
+2026-12-03 14:14;brutos_meta;pagina:1314718185050342;BR;inativos;3;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-7-paginas.json
+2026-12-03 14:15;brutos_meta;pagina:731308873398089;BR;inativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-7-paginas.json
+2026-12-03 14:16;brutos_meta;pagina:480726988449912;BR;inativos;4;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-7-paginas.json
+2026-12-03 14:16;brutos_meta;pagina:545760171963441;BR;inativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/meta-7-paginas.json
+2026-12-03 14:19;shorts_youtube;casa térrea nova à venda 3 quartos;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/shorts-2.json
+2026-12-03 14:20;shorts_youtube;casa à venda com área gourmet tour;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/shorts-2.json
+2026-12-03 14:21;shorts_youtube;casa nova à venda nordeste;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/shorts-2.json
+2026-12-03 14:21;shorts_youtube;casa à venda aparecida de goiânia tour;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah/shorts-2.json
+2026-12-03 15:51;brutos_meta;pagina:313955062664781;BR;inativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-1-paginas.json
+2026-12-03 15:51;brutos_meta;pagina:1176782875529149;BR;inativos;16;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-1-paginas.json
+2026-12-03 15:52;brutos_meta;pagina:1428123094090251;BR;inativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-1-paginas.json
+2026-12-03 15:52;shorts_youtube;casa à venda senador canedo;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 15:52;brutos_meta;pagina:1126177317253389;BR;inativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-1-paginas.json
+2026-12-03 15:53;brutos_meta;pagina:263231490694013;BR;inativos;47;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-1-paginas.json
+2026-12-03 15:53;shorts_youtube;casa à venda anápolis;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 15:53;brutos_meta;casa à venda senador canedo;BR;ativos;46;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:54;brutos_meta;casa à venda trindade;BR;ativos;30;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:54;brutos_meta;casa à venda goianira;BR;ativos;16;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:55;shorts_youtube;casa térrea com piscina à venda;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 15:55;brutos_meta;casa à venda valparaíso de goiás;BR;ativos;13;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:55;shorts_youtube;casa nova à venda goiânia;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 15:55;brutos_meta;casa à venda águas lindas;BR;ativos;23;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:56;brutos_meta;casa à venda luziânia;BR;ativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:56;brutos_meta;casa à venda brasília;BR;ativos;96;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:56;shorts_youtube;casa à venda uberlândia;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 15:57;brutos_meta;casa à venda campo grande;BR;ativos;76;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:57;shorts_youtube;casa à venda campo grande ms;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 15:57;brutos_meta;casa à venda várzea grande;BR;ativos;12;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:58;brutos_meta;casa à venda rondonópolis;BR;ativos;9;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:58;tiktok_links;links achados por busca na web (tiktok casa à venda goiás);BR;ok;6;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/tiktok.json
+2026-12-03 15:58;brutos_meta;casa à venda sinop;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:59;shorts_youtube;casa à venda ribeirão preto;BR;ativos;9;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 15:59;brutos_meta;casa à venda imperatriz;BR;ativos;18;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 15:59;shorts_youtube;tour casa nova à venda;BR;ativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 15:59;brutos_meta;casa à venda araguaína;BR;ativos;33;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 16:00;brutos_meta;casa à venda caldas novas;BR;ativos;23;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-2-cidades.json
+2026-12-03 16:01;shorts_youtube;casa pronta para morar à venda;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 16:01;brutos_meta;casa à venda ribeirão preto;BR;ativos;91;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:01;brutos_meta;casa à venda hortolândia;BR;ativos;35;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:02;brutos_meta;casa à venda sumaré;BR;ativos;30;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:02;shorts_youtube;casa à venda trindade goiás;BR;ativos;3;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/shorts-1.json
+2026-12-03 16:02;brutos_meta;casa à venda indaiatuba;BR;ativos;68;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:03;brutos_meta;casa à venda atibaia;BR;ativos;95;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:03;brutos_meta;casa à venda uberaba;BR;ativos;35;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:04;brutos_meta;casa à venda franca;BR;ativos;79;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:04;brutos_meta;casa à venda maringá;BR;ativos;114;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:05;brutos_meta;casa à venda sorocaba;BR;ativos;69;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:06;brutos_meta;casa à venda bragança paulista;BR;ativos;62;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:06;brutos_meta;casa nova à venda goiânia;BR;ativos;26;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 16:07;brutos_meta;casa com piscina à venda goiânia;BR;ativos;65;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-imoveis-joyceliraah-lote2/meta-3-termos.json
+2026-12-03 18:46;brutos_meta;bmw x7;BR;ativos;66;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:47;brutos_meta;bmw x6 m;BR;ativos;83;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:47;brutos_meta;bmw m3;BR;ativos;68;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:48;brutos_meta;bmw m4;BR;ativos;48;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:48;brutos_meta;bmw m5;BR;ativos;36;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:49;brutos_meta;bmw ix;BR;ativos;16;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:49;brutos_meta;mercedes gls;BR;ativos;8;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:50;brutos_meta;mercedes amg;BR;ativos;69;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:50;shorts_youtube;range rover sport à venda;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 18:50;brutos_meta;amg gt;BR;ativos;45;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:51;brutos_meta;mercedes g63;BR;ativos;23;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:51;brutos_meta;range rover sport;BR;ativos;62;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:52;brutos_meta;range rover velar;BR;ativos;45;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:52;shorts_youtube;bmw x5 à venda;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 18:52;brutos_meta;range rover autobiography;BR;ativos;5;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:53;brutos_meta;defender 110;BR;ativos;53;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:53;brutos_meta;defender 130;BR;ativos;6;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:53;shorts_youtube;porsche macan à venda;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 18:54;brutos_meta;audi q8;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:54;shorts_youtube;mercedes gle à venda;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 18:54;brutos_meta;audi rs6;BR;ativos;19;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:55;brutos_meta;audi e-tron gt;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:55;shorts_youtube;defender 110 à venda;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 18:55;shorts_youtube;audi q8 à venda;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 18:55;brutos_meta;porsche taycan;BR;ativos;19;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:56;brutos_meta;porsche panamera;BR;ativos;47;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:56;shorts_youtube;volvo xc90 à venda;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 18:56;brutos_meta;land cruiser;BR;ativos;26;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:57;shorts_youtube;ram 3500 à venda;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 18:57;brutos_meta;ram trx;BR;ativos;18;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:57;brutos_meta;ram 3500 limited;BR;ativos;10;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:58;brutos_meta;f-150 raptor;BR;ativos;12;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:58;shorts_youtube;bmw x6 à venda;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 18:58;brutos_meta;f-150 lariat;BR;ativos;20;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:59;brutos_meta;mustang mach 1;BR;ativos;16;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:59;brutos_meta;silverado high country;BR;ativos;19;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 18:59;shorts_youtube;range rover velar à venda;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/shorts.json
+2026-12-03 19:00;brutos_meta;corvette;BR;ativos;65;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 19:00;brutos_meta;volvo xc90 ultra;BR;ativos;6;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 19:01;brutos_meta;lexus rx;BR;ativos;20;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta.json
+2026-12-03 19:01;brutos_meta;bmw m340i;BR;ativos;25;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:02;brutos_meta;bmw 540i;BR;ativos;4;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:02;brutos_meta;bmw i4 m50;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:03;brutos_meta;mercedes gle 400e;BR;ativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:03;brutos_meta;gle coupé;BR;ativos;17;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:04;brutos_meta;amg c43;BR;ativos;3;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:04;brutos_meta;amg glc 43 coupé;BR;ativos;3;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:05;brutos_meta;mercedes eqe;BR;ativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:05;brutos_meta;audi rs3;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:06;brutos_meta;audi rs5;BR;ativos;15;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:06;brutos_meta;audi sq5;BR;ativos;10;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:07;brutos_meta;land rover discovery;BR;ativos;46;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:07;brutos_meta;jaguar f-pace;BR;ativos;16;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:08;brutos_meta;maserati levante;BR;ativos;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:08;brutos_meta;jeep grand cherokee 4xe;BR;ativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:09;brutos_meta;wrangler rubicon;BR;ativos;5;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:09;brutos_meta;ram 2500 laramie;BR;ativos;82;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:10;brutos_meta;mustang gt performance;BR;ativos;18;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:10;brutos_meta;camaro ss;BR;ativos;24;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:11;brutos_meta;volvo xc90 recharge;BR;ativos;9;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:11;brutos_meta;lexus nx 350h;BR;ativos;15;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:12;brutos_meta;denza d9;BR;ativos;63;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:12;brutos_meta;blindado pronta entrega;BR;ativos;75;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:13;brutos_meta;importado laudo cautelar;BR;ativos;5;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:13;brutos_meta;suv premium único dono;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:14;brutos_meta;land rover único dono;BR;ativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:14;brutos_meta;porsche pronta entrega;BR;ativos;50;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-2.json
+2026-12-03 19:30;brutos_meta;mercedes gle 450;BR;ativos;16;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:30;brutos_meta;gle 53 amg;BR;ativos;8;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:31;brutos_meta;mercedes gls 450;BR;ativos;5;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:31;brutos_meta;amg c63;BR;ativos;13;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:32;brutos_meta;range rover vogue;BR;ativos;11;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:32;brutos_meta;range rover sport hse;BR;ativos;33;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:33;brutos_meta;audi rs q8;BR;ativos;16;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:33;brutos_meta;audi rs6 avant;BR;ativos;5;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:34;brutos_meta;porsche macan s;BR;ativos;24;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:34;brutos_meta;macan gts;BR;ativos;15;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:35;brutos_meta;volvo xc90 t8;BR;ativos;55;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:35;brutos_meta;ram 3500 laramie;BR;ativos;42;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:35;brutos_meta;silverado ltz;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:36;brutos_meta;land cruiser 300;BR;ativos;3;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:36;brutos_meta;bmw z4 m40i;BR;ativos;4;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:37;brutos_meta;toyota gr supra;BR;ativos;12;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-3.json
+2026-12-03 19:39;brutos_meta;bmw x5;BR;inativos;144;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:39;brutos_meta;mercedes gle;BR;inativos;111;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:40;brutos_meta;range rover sport;BR;inativos;62;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:40;brutos_meta;range rover velar;BR;inativos;38;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:41;brutos_meta;audi q8;BR;inativos;87;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:42;brutos_meta;porsche panamera;BR;inativos;87;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:42;brutos_meta;volvo xc90;BR;inativos;119;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:43;brutos_meta;ram 2500;BR;inativos;106;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:43;brutos_meta;bmw m4;BR;inativos;69;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:44;brutos_meta;mercedes amg;BR;inativos;114;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:44;brutos_meta;land rover discovery;BR;inativos;81;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:45;brutos_meta;jaguar f-type;BR;inativos;62;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-4.json
+2026-12-03 19:50;brutos_meta;suv de luxo seminovo;BR;ativos;40;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:50;brutos_meta;importados de luxo;BR;ativos;103;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:51;brutos_meta;carro de luxo à venda;BR;ativos;81;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:51;brutos_meta;esportivo à venda;BR;ativos;91;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:52;brutos_meta;superesportivo à venda;BR;ativos;8;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:52;brutos_meta;bmw seminova;BR;ativos;45;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:53;brutos_meta;mercedes seminova;BR;ativos;11;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:53;brutos_meta;land rover seminovo;BR;ativos;10;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:54;brutos_meta;audi seminovo;BR;ativos;37;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:54;brutos_meta;volvo xc90 seminovo;BR;ativos;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:55;brutos_meta;carro premium seminovo;BR;ativos;99;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-03 19:55;brutos_meta;picape full size;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-03-brutos-carros-400k/meta-5.json
+2026-12-04 12:39;brutos_meta;honda civic seminovo;BR;ativos;37;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:39;brutos_meta;mercedes 1620;BR;ativos;44;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-1.json
+2026-12-04 12:39;brutos_meta;civic g10;BR;ativos;37;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:40;brutos_meta;hilux srv 2024;BR;ativos;28;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:40;brutos_meta;civic touring;BR;ativos;51;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:40;brutos_meta;mb 1620 truck;BR;ativos;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-1.json
+2026-12-04 12:40;brutos_meta;hilux gr-s;BR;ativos;20;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:40;brutos_meta;civic sport;BR;ativos;59;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:40;brutos_meta;volvo fh 540;BR;ativos;91;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-1.json
+2026-12-04 12:41;brutos_meta;s10 z71;BR;ativos;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:41;brutos_meta;civic si;BR;ativos;27;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:41;brutos_meta;volvo fh 460 seminovo;BR;ativos;6;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-1.json
+2026-12-04 12:41;brutos_meta;hilux sr;BR;ativos;55;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:41;brutos_meta;s10 ltz 2025;BR;ativos;56;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:41;brutos_meta;hilux cabine dupla seminova;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:42;brutos_meta;vw 24.280 constellation;BR;ativos;26;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-1.json
+2026-12-04 12:42;brutos_meta;ranger raptor;BR;ativos;69;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:42;brutos_meta;hilux 4x4 diesel;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:42;brutos_meta;vw 13.190 toco;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-1.json
+2026-12-04 12:42;brutos_meta;ranger storm;BR;ativos;50;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:42;brutos_meta;creta limited;BR;ativos;70;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:42;brutos_meta;caminhão toco à venda;BR;ativos;33;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-1.json
+2026-12-04 12:43;brutos_meta;ranger xls;BR;ativos;60;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:43;brutos_meta;creta platinum;BR;ativos;60;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:43;brutos_meta;vw meteor 28.460;BR;ativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-1.json
+2026-12-04 12:43;brutos_meta;triton hpe-s;BR;ativos;64;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:43;brutos_meta;creta action;BR;ativos;74;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:44;brutos_meta;l200 savana;BR;ativos;6;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:44;brutos_meta;hyundai creta seminovo;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:44;brutos_meta;sw4 srx;BR;ativos;57;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:44;brutos_meta;audi a3 sportback;BR;ativos;76;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:45;brutos_meta;gwm h9;BR;ativos;69;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:45;brutos_meta;audi q3 sportback;BR;ativos;8;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:45;brutos_meta;haval h6 gt;BR;ativos;79;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:45;brutos_meta;audi a4;BR;ativos;55;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta.json
+2026-12-04 12:46;brutos_meta;haval h6 seminovo;BR;ativos;58;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:46;brutos_meta;byd seal 2025;BR;ativos;18;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:47;brutos_meta;byd king gs;BR;ativos;65;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:47;brutos_meta;byd dolphin gs;BR;ativos;68;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:48;brutos_meta;bmw 320i m sport;BR;ativos;68;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:48;brutos_meta;bmw 330e;BR;ativos;64;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:48;brutos_meta;mercedes c300 amg line;BR;ativos;12;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:49;brutos_meta;mercedes c200 avantgarde;BR;ativos;8;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:49;brutos_meta;corolla altis;BR;ativos;67;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:50;brutos_meta;corolla gr-s;BR;ativos;34;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:50;brutos_meta;creta n line;BR;ativos;69;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:51;brutos_meta;creta platinum 2026;BR;ativos;13;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta.json
+2026-12-04 12:58;brutos_meta;mercedes 1620;BR;inativos;44;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-2.json
+2026-12-04 12:59;brutos_meta;1620 truck;BR;inativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-2.json
+2026-12-04 12:59;brutos_meta;caminhão 1620 à venda;BR;inativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-2.json
+2026-12-04 13:00;brutos_meta;toco seminovo;BR;inativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-2.json
+2026-12-04 13:01;brutos_meta;vw 13.180;BR;inativos;12;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-2.json
+2026-12-04 13:01;brutos_meta;vw 13.190 constellation;BR;inativos;1;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-2.json
+2026-12-04 13:02;brutos_meta;volvo fh 540 2018;BR;inativos;5;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-2.json
+2026-12-04 13:02;brutos_meta;vw constellation toco;BR;inativos;5;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/meta-2.json
+2026-12-04 13:05;brutos_meta;civic;BR;inativos;173;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-2.json
+2026-12-04 13:06;brutos_meta;creta;BR;inativos;152;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-2.json
+2026-12-04 13:07;brutos_meta;hilux;BR;inativos;141;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-2.json
+2026-12-04 13:08;brutos_meta;audi a3;BR;inativos;105;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-2.json
+2026-12-04 13:09;brutos_meta;civic exr;BR;ativos;30;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-3.json
+2026-12-04 13:10;brutos_meta;civic lxr;BR;ativos;79;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-3.json
+2026-12-04 13:10;brutos_meta;creta pulse;BR;ativos;78;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-3.json
+2026-12-04 13:11;brutos_meta;creta prestige;BR;ativos;71;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-3.json
+2026-12-04 13:11;brutos_meta;hilux srx 2020;BR;ativos;47;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-3.json
+2026-12-04 13:12;brutos_meta;audi q3 prestige;BR;ativos;13;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-3.json
+2026-12-04 13:26;ig_posts(sem login);ig-links.json;BR;ativos;300;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-caminhoes-barbarainvest/ig.json
+2026-12-04 13:34;brutos_meta;hilux 2.8 srv;BR;ativos;78;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:34;brutos_meta;gwm h9 seminova;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:34;brutos_meta;hilux srv 2019;BR;ativos;10;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:34;brutos_meta;haval h9;BR;ativos;93;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:35;brutos_meta;hilux srv 2017;BR;ativos;9;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:35;brutos_meta;tank 300;BR;ativos;85;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:35;brutos_meta;hilux revisada;BR;ativos;102;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:35;brutos_meta;byd dolphin plus;BR;ativos;64;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:36;brutos_meta;hilux única dona;BR;ativos;2;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:36;brutos_meta;byd dolphin 2025;BR;ativos;52;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:36;brutos_meta;toyota hilux seminova;BR;ativos;4;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:36;brutos_meta;dolphin seminovo;BR;ativos;43;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:37;brutos_meta;audi a3 2018;BR;ativos;81;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:37;brutos_meta;hilux srx 2023;BR;ativos;71;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:37;brutos_meta;audi a3 sedan prestige;BR;ativos;46;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:37;brutos_meta;hilux srv 2022;BR;ativos;15;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:38;brutos_meta;audi q3 2019;BR;ativos;7;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:38;brutos_meta;hilux cd diesel 4x4;BR;ativos;82;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:38;brutos_meta;audi q3 ambiente;BR;ativos;20;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:38;brutos_meta;mercedes glc 300;BR;ativos;23;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:39;brutos_meta;mercedes gla 200;BR;ativos;60;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:39;brutos_meta;audi seminovo revisado;BR;ativos;5;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-carros-raisa/meta-4.json
+2026-12-04 13:39;brutos_meta;mercedes c300 2022;BR;ativos;3;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:40;brutos_meta;corolla xei 2024;BR;ativos;77;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:40;brutos_meta;corolla hybrid altis;BR;ativos;63;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:41;brutos_meta;s10 high country 2024;BR;ativos;50;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 13:41;brutos_meta;ranger limited 2024;BR;ativos;45;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-2.json
+2026-12-04 15:20;ig_posts(sem login);links-nao-usados.txt;BR;ativos;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-pietra-maranata/ig-maranata-resto.json
+2026-12-04 15:23;ig_posts(sem login);links-nao-usados.txt;BR;ativos;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-pietra-maranata/ig-maranata-resto.json
+2026-12-04 15:28;brutos_meta;haval h6 phev;BR;ativos;93;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-3.json
+2026-12-04 15:28;brutos_meta;gwm h6 2024;BR;ativos;39;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-3.json
+2026-12-04 15:29;brutos_meta;haval h6 hev;BR;ativos;96;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-3.json
+2026-12-04 15:29;brutos_meta;haval h6 2025;BR;ativos;45;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-3.json
+2026-12-04 15:30;brutos_meta;gwm haval seminovo;BR;ativos;51;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-3.json
+2026-12-04 15:30;brutos_meta;h6 phev seminovo;BR;ativos;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-brutos-andrehenrique/meta-3.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casas à venda bahia;BR;ativos;80;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casa brumado;BR;ativos;64;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casas guanambi;BR;ativos;75;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casas vitória da conquista;BR;ativos;63;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);crédito imobiliário bahia;BR;vazio;0;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);consórcio casa bahia;BR;ativos;52;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casa à venda feira de santana;BR;ativos;55;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casas santo antônio de jesus;BR;ativos;61;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casa à venda jequié;BR;ativos;62;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casa livramento de nossa senhora;BR;ativos;60;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casa caetité;BR;ativos;43;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
+2026-12-04 18:42;ig_busca(perfil3 só leitura);casa à venda irecê;BR;ativos;51;DESKTOP-QBB3SNO;10-Trabalho/2026-12-04-imoveis-rayane-lote2/busca-ig.json
