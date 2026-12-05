@@ -1,6 +1,8 @@
 # Resumo das tabelas de vendas (enviadas pelo Samuel em 22/10, 03h21)
 
 > **22/10 03h53 (segundo o CEO, resposta do Samuel às 03h52):** as tabelas da administradora estão válidas; desconsidere a data "válida até" de agosto. Hiper 1 = MOVECON 1 e hiper 2 = MOVECON 2 (vale até o Samuel corrigir). NÃO usar as tabelas 4051, 4052, 4168 e 4169.
+>
+> **05/12/2026 (Samuel): superado.** Todas as tabelas valem, inclusive 4051, 4052, 4168 e 4169. Ver [[Decisoes]].
 
 
 Pasta: `/workspace/movecon/tabelas/2026-10-22/Tabelas de vendas/` (35 PDFs, todos da ALPHA ADMINISTRADORA DE CONSÓRCIO LTDA, marca MOVECON).
