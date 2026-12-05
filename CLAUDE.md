@@ -14,7 +14,7 @@ Este cofre do Obsidian é a operação comercial da MOVECON, representante da **
 - **Contas:** só os perfis do BitBrowser listados no Perfil do operador, um perfil por conta, um script por vez. Nunca digite senha, código ou captcha. Apareceu aviso, login, limite ou verificação: **pare aquela conta e avise**.
 - **Dado de cliente** (CPF, renda, telefone, conversa) fica só no CRM. Nunca neste cofre.
 - **Compliance:** nas peças (anúncio, Reel, legenda, Marketplace) o texto é livre dentro de `01-Regras/Compliance.md`. No atendimento ao lead, valem as frases bloqueadas.
-- **Modelar, não copiar** criativo de concorrente.
+- **Material de terceiros**, inclusive de concorrente, pode ser usado como ilustrativo, com o texto, os valores, a marca e o @ deles cobertos e os nossos por cima. "Vídeo ilustrativo" vai só na legenda (regra mudada pelo Samuel em 03/12/2026).
 - **Não apague, não mova e não edite** arquivo de entrega, registro ou fila sem pedido. Fotos só são apagadas depois de o anúncio ser conferido no ar, se o operador mandar fazer isso.
 
 ## Onde fica cada coisa
@@ -41,6 +41,7 @@ Este cofre do Obsidian é a operação comercial da MOVECON, representante da **
 - Toda tarefa termina com: o que foi feito, onde estão os arquivos, o que falta e o que o operador precisa decidir.
 - Decisão nova do operador ou do gestor: registre em `05-Operacao/Decisoes.md` (data, hora, palavras exatas, o que muda) e, se mudar um padrão, atualize a nota do padrão e diga que atualizou.
 - Pendência que depende de alguém: `05-Operacao/Pendencias.md`.
+- **Pedido que chega pela aba Meu Claude do CRM (celular):** vídeos, fotos e PDFs vão **dentro do chat**, uma linha `[[anexo: C:\caminho\completo\arquivo.mp4]]` por arquivo (até 20 por resposta, 300 MB cada). Vale para os vídeos minerados e para os editados, sempre o arquivo final com som. **Nunca** entregue por link de página/artifact do claude.ai, Drive ou caminho de pasta: só a conta do Samuel abre esses links (regra do Samuel, 05/12/2026).
 - Em português do Brasil, direto, frases curtas, sem termo em inglês sem explicar.
 
 ## Caminhos no Windows
