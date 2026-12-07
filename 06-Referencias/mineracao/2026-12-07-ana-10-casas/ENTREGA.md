@@ -18,3 +18,6 @@ Entradas pedidas pela Ana (15 a 55 mil). As parcelas não vieram no pedido: segu
 "Parcela fixa" ficou de fora: a parcela do consórcio é reajustada, a frase seria falsa.
 
 Refazer: `py -3 editar.py [números]`. Originais (não publicar): `originais/`.
+
+## v2 (07/12, noite)
+A Ana pediu "deixe as caligrafia menores é simples" e escolheu 01, 02, 04, 05, 07, 08 e 10. Saída em `editados-v2/`. Postagem pendente (ver Pendencias).

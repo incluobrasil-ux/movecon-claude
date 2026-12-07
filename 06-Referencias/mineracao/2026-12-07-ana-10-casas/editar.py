@@ -80,50 +80,48 @@ def check(d, cx, cy, s, cor):
 
 def balao_zap(d, cx, cy, r):
     """Ícone simples de conversa (círculo com rabinho e telefone estilizado), branco."""
-    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=BRANCO, width=6)
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=BRANCO, width=max(3, r // 4))
     d.polygon([(cx - r * 0.75, cy + r * 0.55), (cx - r * 1.05, cy + r * 1.05), (cx - r * 0.35, cy + r * 0.9)], fill=BRANCO)
     d.ellipse([cx - r * 0.3, cy - r * 0.3, cx + r * 0.3, cy + r * 0.3], fill=BRANCO)
 
 
 def overlay(frase, ent, parc, beneficio, cor, saida):
+    """v2 (07/12, pedido da Ana: "deixe as caligrafia menores é simples"): letras menores, caixas mais finas, sem contorno."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     c = cor + (255,)
-    # topo: frase colorida em caixa branca + faixa da cidade
-    rt = (60, 170, W - 60, 330)
-    d.rounded_rectangle(rt, 22, fill=BRANCO)
-    centro(d, rt, [(frase, c)], 76)
-    fc = fonte(44); wc = d.textlength(CIDADE, font=fc)
-    rc = (int((W - wc - 64) / 2), 346, int((W + wc + 64) / 2), 418)
-    d.rounded_rectangle(rc, 36, fill=c)
-    centro(d, rc, [(CIDADE, BRANCO)], 44)
-    # valores
-    re = (110, 1130, W - 110, 1250)
-    d.rounded_rectangle(re, 20, fill=BRANCO)
-    centro(d, re, [("Entrada ", GRAFITE), (br(ent), VERDE)], 74)
-    rp = (150, 1266, W - 150, 1370)
-    d.rounded_rectangle(rp, 20, fill=BRANCO)
-    centro(d, rp, [("Parcela ", GRAFITE), (br(parc), c)], 66)
-    # benefício: selo na cor do vídeo com visto branco
-    fb = fonte(48); wb = d.textlength(beneficio, font=fb)
-    rb = (int((W - wb - 130) / 2), 1394, int((W + wb + 130) / 2), 1480)
-    d.rounded_rectangle(rb, 43, fill=c, outline=BRANCO, width=4)
-    check(d, rb[0] + 50, 1437, 40, BRANCO)
-    asc, desc = fb.getmetrics(); d.text((rb[0] + 92, 1437 - (asc + desc) / 2), beneficio, font=fb, fill=BRANCO)
-    # chamada para o WhatsApp
-    fz = fonte(52); tz = "Chame no WhatsApp"; wz = d.textlength(tz, font=fz)
-    rz = (int((W - wz - 150) / 2), 1506, int((W + wz + 150) / 2), 1600)
-    d.rounded_rectangle(rz, 47, fill=ZAP)
-    balao_zap(d, rz[0] + 58, 1553, 24)
-    asc, desc = fz.getmetrics(); d.text((rz[0] + 108, 1553 - (asc + desc) / 2), tz, font=fz, fill=BRANCO)
-    fa = fonte(36); wa = d.textlength(HANDLE, font=fa)
-    d.text(((W - wa) / 2, 1618), HANDLE, font=fa, fill=BRANCO, stroke_width=3, stroke_fill=(0, 0, 0, 255))
-    sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sombra.paste((0, 0, 0, 80), mask=im.split()[3])
-    Image.alpha_composite(sombra.filter(ImageFilter.GaussianBlur(7)), im).save(saida)
+    f = fonte(54); wf = d.textlength(frase, font=f)
+    rt = (int((W - wf - 80) / 2), 190, int((W + wf + 80) / 2), 290)
+    d.rounded_rectangle(rt, 18, fill=BRANCO)
+    centro(d, rt, [(frase, c)], 54)
+    fc = fonte(32); wc = d.textlength(CIDADE, font=fc)
+    rc = (int((W - wc - 48) / 2), 302, int((W + wc + 48) / 2), 354)
+    d.rounded_rectangle(rc, 26, fill=c)
+    centro(d, rc, [(CIDADE, BRANCO)], 32)
+    fv = fonte(50); te = [("Entrada ", GRAFITE), (br(ent), VERDE)]; tp = [("Parcela ", GRAFITE), (br(parc), c)]
+    wv = max(sum(d.textlength(t, font=fv) for t, _ in x) for x in (te, tp)) + 80
+    re = (int((W - wv) / 2), 1200, int((W + wv) / 2), 1286)
+    d.rounded_rectangle(re, 16, fill=BRANCO); centro(d, re, te, 50)
+    rp = (re[0], 1298, re[2], 1384)
+    d.rounded_rectangle(rp, 16, fill=BRANCO); centro(d, rp, tp, 50)
+    fb = fonte(34); wb = d.textlength(beneficio, font=fb)
+    rb = (int((W - wb - 96) / 2), 1402, int((W + wb + 96) / 2), 1464)
+    d.rounded_rectangle(rb, 31, fill=c)
+    check(d, rb[0] + 36, 1433, 28, BRANCO)
+    asc, desc = fb.getmetrics(); d.text((rb[0] + 66, 1433 - (asc + desc) / 2), beneficio, font=fb, fill=BRANCO)
+    fz = fonte(38); tz = "Chame no WhatsApp"; wz = d.textlength(tz, font=fz)
+    rz = (int((W - wz - 110) / 2), 1482, int((W + wz + 110) / 2), 1552)
+    d.rounded_rectangle(rz, 35, fill=ZAP)
+    balao_zap(d, rz[0] + 42, 1517, 17)
+    asc, desc = fz.getmetrics(); d.text((rz[0] + 78, 1517 - (asc + desc) / 2), tz, font=fz, fill=BRANCO)
+    fa = fonte(30); wa = d.textlength(HANDLE, font=fa)
+    d.text(((W - wa) / 2, 1566), HANDLE, font=fa, fill=BRANCO, stroke_width=2, stroke_fill=(0, 0, 0, 255))
+    sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sombra.paste((0, 0, 0, 70), mask=im.split()[3])
+    Image.alpha_composite(sombra.filter(ImageFilter.GaussianBlur(6)), im).save(saida)
 
 
 def render(i, n, src, ss, ate, frase, ent, parc, ben, extra):
     tmp = T / "_overlays"; tmp.mkdir(exist_ok=True)
-    out = T / "editados"; out.mkdir(exist_ok=True)
+    out = T / "editados-v2"; out.mkdir(exist_ok=True)
     ov = tmp / f"{n}.png"
     overlay(frase, ent, parc, ben, CORES[i], ov)
     d = round((ate - ss) / VELOC, 2)
