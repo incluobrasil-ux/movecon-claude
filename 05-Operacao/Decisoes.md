@@ -10,6 +10,8 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **07/12/2026, noite (Raisa, pelo CRM):** "Perfeito! É nesse estilo que quero! Para os próximos quero que você coloque as entras de 40 á 90 mil e parcelas de 3 á 5 mil." O que muda na @raisa_consorcio: o estilo do lote premium 3 (15 a 20 s, sem placa nem logo de loja) está aprovado; nos próximos lotes, entrada de R$ 40 a 90 mil e parcela de R$ 3 a 5 mil (mesma conta da tabela 4659, lance de cerca de 10% a 25% da carta; na prática, carros de ~R$ 210 mil a ~R$ 328 mil com 2 cartas). [[Reels premium Raisa]].
+
 - **07/12/2026, noite (Raisa, pelo CRM):** "Volte a trabalhar Dessa vez com vídeos de 15 á 20 segundos mostrando mais o carro e é muito importante que não apareça logo de concessionária, placas, muito cuidado com isso! Lembre disso nos próximos comandos". O que muda: Reels da @raisa_consorcio passam a ter 15 a 20 s; conferência de placa e logo de loja quadro a quadro. [[Reels premium Raisa]].
 
 - **07/12/2026, noite (Raisa, pelo CRM):** "Perfeito! Ao receber o comando \" volte a trabalhar \" Quero que você inicie mais vídeos nesse padrão". O que muda: o lote premium de 07/12 vira o padrão da @raisa_consorcio; ao receber "volte a trabalhar", o Claude começa sozinho um lote novo de 10 Reels. Padrão: [[Reels premium Raisa]].
