@@ -12,6 +12,11 @@ O que depende de decisão de alguém. Quando resolver, mova a linha para [[Decis
 - Decidir: tirar ou corrigir o Reel da SW4 e trocar os arquivos e legendas dos quatro antes de postar.
 - [x] Hashtags e "Vídeo ilustrativo": resolvido em 24/11 pelo [[Padrao minimo de edicao]] (5 hashtags e última linha "Parcelamento. Vídeo ilustrativo.").
 
+## 7 Reels de casa da @ana.realiza para postar (aberta em 07/12/2026)
+Pasta `10-Trabalho/2026-12-07-ana-10-casas/editados-v2/` (01, 02, 04, 05, 07, 08, 10), legendas em `legendas.md`. A Ana pediu "Postar".
+- [ ] OK do Samuel nos valores (fora da tabela da Alpha; parcelas confirmadas pela Ana).
+- [ ] Perfil do BitBrowser da @ana.realiza (não está no cofre). Até lá, a Ana posta pelo celular.
+
 ## Treinamento presencial do comercial (abertas em 20/11/2026)
 Material em `08-Treinamento/`. Antes do dia:
 - [ ] Mandar o padrão da parte inicial do perfil (pesquisas antigas) para trocar o bloco 2 de [[02-Parte 1 - Perfil nichado]].
