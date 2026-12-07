@@ -1,0 +1,27 @@
+---
+tipo: padrao
+conta: "@raisa_consorcio"
+atualizado: 2026-12-07
+---
+# Reels premium da Raisa (@raisa_consorcio)
+
+**Gatilho:** quando a Raisa mandar **"volte a trabalhar"** (pela aba Meu Claude do CRM), comece um **lote novo de 10 Reels neste padrão**, sem pedir confirmação. Ela pediu isso em 07/12/2026: "Ao receber o comando 'volte a trabalhar' Quero que você inicie mais vídeos nesse padrão". Modelo aprovado ("Perfeito!"): `10-Trabalho/2026-12-07-raisa-premium/` (cópia em `06-Referencias/mineracao/2026-12-07-raisa-premium/`).
+
+## Regras do lote (pedido dela de 07/12)
+- 10 vídeos, cada um com **carro, valores e chamada diferentes**. **Nunca repetir carro** já usado em lote dela: confira todas as linhas com `@raisa_consorcio` em [[Ja minerado]]. Também não repita entrada, parcela nem chamada de lotes anteriores (ver os `lote.json` de `10-Trabalho/*raisa*`).
+- Marcas variadas e premium: BMW, Audi, Range Rover, Volvo, Jaecoo, BYD, Volkswagen, Mercedes, Porsche e outras. Porsche e Range Rover Sport não cabem nas faixas de valor; Mercedes só com vídeo limpo.
+- **Entrada de R$ 40 a 60 mil e parcela de R$ 2 a 4 mil.** Tabela Alpha 4659 (HP1), lance de 15% a 22% da carta: entrada = 1ª parcela + lance; parcela = cheia × (1 − lance). Conta: `py -3 10-Trabalho/2026-12-07-raisa-premium/contas_lance.py <lance> <preço> ...` (rode na pasta dela, junto com `contas_bolso.py`). Preço de referência vem de anúncio real (nunca inventar).
+- Vídeo: 10 a 15 s, exterior e parte de baixo do carro, closes de detalhe, sem música (`"musica": "app"`), boa qualidade.
+- **Sem placa, sem pessoa, sem logo, fachada, plaqueta ou adesivo de loja** (tampar com `tampa_plaquetas.py` ou cortar o trecho). A marca do próprio carro pode aparecer.
+- Referência de estilo: TikTok @garagem75_br e @bamaqseminovos (sem login dão captcha).
+
+## Visual
+`py -3 07-Ferramentas/scripts/edicao/editar_reel_raisa.py lote.json --handle @raisa_consorcio` — nome do carro em serifa off-white com filete laranja, entrada em caixa off-white, parcelas em caixa preta com borda laranja, chamada em itálico no rodapé (campo `cta`, 2 linhas curtas).
+
+## Entrega por vídeo
+Modelo, ideia de cenas, entrada e parcelas, chamada exclusiva, legenda pronta (com "Vídeo ilustrativo.", valores de simulação sujeitos a análise, contemplação por sorteio ou lance sem data garantida, taxa de administração) e hashtags. Gerar `ENTREGA.md` e `planilha.csv` (ver `entrega.py` do lote de 07/12). No chat: 10 editados + 10 originais em `[[anexo: ...]]`.
+
+## Fluxo rápido
+1. Banco primeiro: `banco_brutos.py buscar <modelo> --livre`; depois Meta (`brutos_meta.py`) e TikTok (`tiktok_discover.py`).
+2. Cortar (`cortar.py`), tampar, conferir com `grade.py`, editar, conferir a folha de quadros.
+3. Registrar em [[Ja minerado]], `banco_brutos.py atualizar`, commit e push.
