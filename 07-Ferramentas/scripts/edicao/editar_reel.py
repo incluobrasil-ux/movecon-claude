@@ -83,7 +83,7 @@ def cta(saida, linhas=None):
     """Rodapé. `linhas` (opcional, campo "cta" do lote): troca a chamada padrão por outra, 1 ou 2 linhas."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     f = fonte("BarlowCondensed-ExtraBold.ttf", 70)
-    for i, linha in enumerate(linhas or ["CLIQUE NO LINK", "E FALE DIRETAMENTE NO WHATSAPP"]):
+    for i, linha in enumerate([x.upper() for x in linhas] if linhas else ["CLIQUE NO LINK", "E FALE DIRETAMENTE NO WHATSAPP"]):
         l, t, r, b = d.textbbox((0, 0), linha, font=f)
         x, y = (W - (r - l)) // 2 - l, 1590 + i * 78 - t
         for dx, dy in ((3, 4), (2, 3)):
@@ -176,7 +176,7 @@ def editar(p, handle, tmp):
         sys.exit(f"ERRO: \"pilulas\" precisa de 2 textos, ex.: [\"1ª parcela de R$ 11.635\", \"Lance de R$ 183.617\"] ({p['arquivo']})")
     v = overlay(p["modelo"], p["valor"], handle, p.get("parcela_vermelha", False), ov, pil)
     if p.get("cta") or not ct.exists():
-        cta(ct, [str(x).upper() for x in p["cta"]] if p.get("cta") else None)
+        cta(ct, [str(x) for x in p["cta"]] if p.get("cta") else None)
     d = min(dur(p["arquivo"]), 15.0)
     tarjas = []
     if p.get("placas") and Path(p["placas"]).exists():
