@@ -26,20 +26,34 @@ Igual à v3 de 05/12, mais o telefone e sem a quantidade de parcelas (07/12):
 ## Valores: a escada da conta
 Conta definida pelo Samuel em 05/12 ("é pra usar a base de valores de caminhão pra fzr esses"): Simulador do CRM, pesados, MOVECON 7 (tabela 4076), lance embutido de 30%, `contas_pesados.py`, sobre o **valor estimado da casa**, no olho e sempre por baixo. Na tela, "Entrada" é a 1ª parcela e "Parcela" é o valor da 2ª à 150ª. **A quantidade de parcelas não aparece**, nem na tela nem na legenda (Pietra, 07/12: "mantenha o designer assim mas RETIRE a quantidade de parcelas"). Ver [[Calculo de entrada e parcela]].
 
-| valor estimado | Entrada | Parcela |
-|---|---|---|
-| R$ 130 mil | R$ 18.629 | R$ 1.654 |
-| R$ 140 mil | R$ 20.821 | R$ 1.848 |
-| R$ 150 mil | R$ 21.917 | R$ 1.945 |
-| R$ 170 mil | R$ 25.204 | R$ 2.237 |
-| R$ 190 mil | R$ 27.396 | R$ 2.432 |
-| R$ 200 mil | R$ 29.587 | R$ 2.626 |
-| R$ 220 mil | R$ 31.779 | R$ 2.821 |
-| R$ 230 mil | R$ 33.971 | R$ 3.015 |
-| R$ 280 mil | R$ 40.546 | R$ 3.599 |
-| R$ 350 mil | R$ 50.408 | R$ 4.474 |
+**Valores variados (Pietra, 07/12):** "siga esse mesmo ritmo de valores aí só mude mesmo os valores exatos". A tabela 4076 tem um degrau a cada ~R$ 11 mil de crédito. Estimativa redonda (130, 150, 170 mil...) cai sempre no mesmo degrau, e aí o número se repete entre vídeos. Por isso: **cada vídeo usa um degrau que ainda não saiu na conta.** Escolha a estimativa da casa dentro da faixa do degrau livre. Depois do lote, marque os degraus usados aqui.
 
-Valores tirados de `cp.simular(valor, 80000, 0.3)` em 07/12. Num lote, use um degrau diferente por vídeo, do mais barato ao mais caro.
+| estimativa da casa | Entrada | Parcela | já saiu? |
+|---|---|---|---|
+| 120 a 122 mil | R$ 17.533 | R$ 1.556 | |
+| 123 a 130 mil | R$ 18.629 | R$ 1.654 | sim (05/12 e 07/12) |
+| 131 a 137 mil | R$ 19.725 | R$ 1.751 | sim (07/12, 2º lote) |
+| 138 a 145 mil | R$ 20.821 | R$ 1.848 | sim (05/12) |
+| 146 a 153 mil | R$ 21.917 | R$ 1.945 | sim (05/12 e 07/12) |
+| 154 a 160 mil | R$ 23.012 | R$ 2.043 | |
+| 161 a 168 mil | R$ 24.108 | R$ 2.140 | sim (07/12, 2º lote) |
+| 169 a 175 mil | R$ 25.204 | R$ 2.237 | sim (05/12 e 07/12) |
+| 176 a 183 mil | R$ 26.300 | R$ 2.334 | |
+| 184 a 191 mil | R$ 27.396 | R$ 2.432 | não (só na @ana.realiza) |
+| 192 a 198 mil | R$ 28.492 | R$ 2.529 | |
+| 199 a 206 mil | R$ 29.587 | R$ 2.626 | sim (05/12 e 07/12) |
+| 207 a 214 mil | R$ 30.683 | R$ 2.724 | sim (07/12, 2º lote) |
+| 215 a 221 mil | R$ 31.779 | R$ 2.821 | sim (05/12 e 07/12) |
+| 222 a 229 mil | R$ 32.875 | R$ 2.918 | |
+| 230 a 237 mil | R$ 33.971 | R$ 3.015 | não (só na @ana.realiza) |
+| 238 a 244 mil | R$ 35.067 | R$ 3.113 | |
+| 245 a 252 mil | R$ 36.162 | R$ 3.210 | |
+| 253 a 260 mil | R$ 37.258 | R$ 3.307 | |
+| 261 a 267 mil | R$ 38.354 | R$ 3.404 | |
+| 268 a 275 mil | R$ 39.450 | R$ 3.502 | |
+| 276 a 283 mil | R$ 40.546 | R$ 3.599 | sim (05/12) |
+
+Valores tirados de `cp.simular(valor, 80000, 0.3)` em 07/12 (1 carta, crédito de R$ 174.873 a R$ 404.394). R$ 350 mil deu R$ 50.408 / R$ 4.474 (já saiu, 05/12). "Já saiu" foi conferido em `valores-v3.json` (05/12) e nos `valores.json` das rotinas de 07/12. Num lote, um degrau diferente por vídeo, do mais barato ao mais caro, dando preferência aos que ainda não saíram. Quando todos tiverem saído, repita o que saiu há mais tempo.
 
 ## Legenda: padrão da conta
 Modelo da própria Pietra (print mandado pelo CRM em 07/12, "use de exemplo os modelos anteriores"). Ele substitui o A5 nesta conta:
@@ -63,7 +77,7 @@ Vídeo ilustrativo.
 ## Passo a passo da rotina
 1. `banco_brutos.py buscar --tema casa --livre --limpo 14` + `folha_capas.py` na lista. Escolha casas novas e simples no olho. **Confira também a pasta da v3** (`valores-v3.json`) e as rotinas anteriores: o banco não marcava as fontes da v3.
 2. Para cada casa: OCR a cada 1 s (`peneira.py`) e tiras de quadros a cada 1,5 s (`tiras.py`) procurando pessoa, reflexo em vidro e espelho, e mão. A triagem antiga do banco só olha texto.
-3. Valores pela escada; frase e cor sem repetir; render; `conferir.py`; folha; md5.
+3. Valores pela escada, em degraus que ainda não saíram; frase e cor sem repetir no lote nem no lote anterior; render; `conferir.py`; folha; md5.
 4. Entregue pelo chat: os originais e os editados, cada um com `[[anexo: ...]]`, mais as legendas no texto.
 5. Registre em [[Ja minerado]], `selecao.json` na pasta do dia e `banco_brutos.py atualizar`.
 
@@ -73,3 +87,4 @@ Vídeo ilustrativo.
 | 04/12 | `10-Trabalho/2026-12-04-imoveis-pietra-maranata/editados` | 15 | 1º estilo (tabela 4074 em triplo) |
 | 05/12 | `.../editados-v2` e `.../editados-v3` | 15 | v2 com valores redondos; v3 com a escada dos caminhões (padrão atual) |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-5/editados` | 5 | v3 + telefone; 1ª rotina (ainda com "149x"; dali em diante, sem a quantidade) |
+| 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3/editados` | 3 | sem a quantidade de parcelas; 1º lote com degraus novos (19.725, 24.108, 30.683) |
