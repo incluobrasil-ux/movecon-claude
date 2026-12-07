@@ -10,6 +10,8 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **07/12/2026, noite (Ana Carolina, pelo CRM):** "crie vídeos mais longos em torno de 60 segundos, pegue vídeos de CASAS , e que mostre mais os detalhes. Deixe sem áudio. Deixe com cores mais básicas". O que muda na @ana.realiza: além dos Reels curtos, tour de casa de ~60 s em velocidade normal, arte em branco e preto com letras pequenas, sem música (áudio mudo). `10-Trabalho/2026-12-07-ana-10-casas/editados-60s/`.
+
 - **07/12/2026, noite (Ana Carolina, pelo CRM):** "Postar pelo celular". O que muda: os 7 Reels de casa da @ana.realiza (`editados-v2/`) são postados pela própria Ana no celular; o Claude não posta nessa conta.
 
 - **07/12/2026, noite (Ana Carolina, pelo CRM):** "Manter valores de parcelas mas deixe as caligrafia menores é simples" e "Postar vídeo 1 , 2, 4,5, 7,8,10". O que muda: o padrão das casas da @ana.realiza fica com letras menores e caixas mais finas (`10-Trabalho/2026-12-07-ana-10-casas/editados-v2/`); 03, 06 e 09 ficam de fora. A postagem não foi feita pelo Claude (sem perfil do BitBrowser da @ana.realiza no cofre; valores fora da tabela aguardam o Samuel), ver [[Pendencias]].

@@ -20,4 +20,11 @@ Entradas pedidas pela Ana (15 a 55 mil). As parcelas não vieram no pedido: segu
 Refazer: `py -3 editar.py [números]`. Originais (não publicar): `originais/`.
 
 ## v2 (07/12, noite)
-A Ana pediu "deixe as caligrafia menores é simples" e escolheu 01, 02, 04, 05, 07, 08 e 10. Saída em `editados-v2/`. Postagem pendente (ver Pendencias).
+A Ana pediu "deixe as caligrafia menores é simples" e escolheu 01, 02, 04, 05, 07, 08 e 10. Saída em `editados-v2/`. A Ana posta pelo celular.
+
+## Lote de 60 s (07/12, noite)
+Pedido: "crie vídeos mais longos em torno de 60 segundos, pegue vídeos de CASAS, e que mostre mais os detalhes. Deixe sem áudio. Deixe com cores mais básicas".
+`editar_60s.py` → `editados-60s/` (11 a 15): tour em 1x, branco e preto, letras pequenas, áudio mudo. Legendas: `legendas-60s.md`.
+11 YouTube y00 (2-62 s) · 12 YouTube y26 (1-61 s, logo "Mantovani" desfocado no canto) · 13 sobrado Cambé 850 (30-90 s) · 14 casa Cambé 550 (28-88 s) · 15 c04 (0,3-59,3 s; depois disso há reflexo de quem filma no box).
+13, 14 e 15 são casas que a Ana já postou em 15 s, agora com os outros cômodos. y00 e y26 vieram dos 40 tours do YouTube baixados para a Rayane em 05/12 e nunca usados; os outros 38 têm corretor, texto ou marca d'água.
+Valores: 50.000/2.000, 20.000/850, 45.000/1.800, 30.000/1.200, 35.000/1.400 (escala da Ana; fora da tabela, aguarda OK do Samuel).
