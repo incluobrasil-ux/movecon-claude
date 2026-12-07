@@ -87,4 +87,4 @@ Vídeo ilustrativo.
 | 04/12 | `10-Trabalho/2026-12-04-imoveis-pietra-maranata/editados` | 15 | 1º estilo (tabela 4074 em triplo) |
 | 05/12 | `.../editados-v2` e `.../editados-v3` | 15 | v2 com valores redondos; v3 com a escada dos caminhões (padrão atual) |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-5/editados` | 5 | v3 + telefone; 1ª rotina (ainda com "149x"; dali em diante, sem a quantidade) |
-| 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3/editados` | 3 | sem a quantidade de parcelas; 1º lote com degraus novos (19.725, 24.108, 30.683) |
+| 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3/editados` | 3 | sem a quantidade de parcelas; 1º lote com degraus novos (19.725, 24.108, 30.683). Pietra: "exatamente da maneira que eu gostaria": é o modelo a seguir |
