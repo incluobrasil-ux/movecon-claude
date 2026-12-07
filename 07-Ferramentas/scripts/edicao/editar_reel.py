@@ -79,10 +79,11 @@ def overlay(modelo, valor, handle, parcela_vermelha, saida, pilulas=None):
     return v
 
 
-def cta(saida):
+def cta(saida, linhas=None):
+    """Rodapé. `linhas` (opcional, campo "cta" do lote): troca a chamada padrão por outra, 1 ou 2 linhas."""
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     f = fonte("BarlowCondensed-ExtraBold.ttf", 70)
-    for i, linha in enumerate(["CLIQUE NO LINK", "E FALE DIRETAMENTE NO WHATSAPP"]):
+    for i, linha in enumerate(linhas or ["CLIQUE NO LINK", "E FALE DIRETAMENTE NO WHATSAPP"]):
         l, t, r, b = d.textbbox((0, 0), linha, font=f)
         x, y = (W - (r - l)) // 2 - l, 1590 + i * 78 - t
         for dx, dy in ((3, 4), (2, 3)):
@@ -169,13 +170,13 @@ def conferir_entrada(p):
 def editar(p, handle, tmp):
     conferir_entrada(p)
     base = Path(p["saida"]).stem
-    ov, ct = tmp / f"{base}-ov.png", tmp / "cta.png"
+    ov, ct = tmp / f"{base}-ov.png", tmp / (f"{base}-cta.png" if p.get("cta") else "cta.png")
     pil = p.get("pilulas")
     if pil is not None and (not isinstance(pil, list) or len(pil) != 2 or not all(str(x).strip() for x in pil)):
         sys.exit(f"ERRO: \"pilulas\" precisa de 2 textos, ex.: [\"1ª parcela de R$ 11.635\", \"Lance de R$ 183.617\"] ({p['arquivo']})")
     v = overlay(p["modelo"], p["valor"], handle, p.get("parcela_vermelha", False), ov, pil)
-    if not ct.exists():
-        cta(ct)
+    if p.get("cta") or not ct.exists():
+        cta(ct, [str(x).upper() for x in p["cta"]] if p.get("cta") else None)
     d = min(dur(p["arquivo"]), 15.0)
     tarjas = []
     if p.get("placas") and Path(p["placas"]).exists():
