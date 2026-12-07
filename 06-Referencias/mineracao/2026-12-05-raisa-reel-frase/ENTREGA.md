@@ -25,3 +25,10 @@ O consórcio é isso: você organiza, a parcela cabe no bolso e o seu objetivo s
 - Paisagem: TikTok sem login (busca /discover "scopello", "windows to the sea" etc., 150 links): Scopello, os mesmos rochedos do exemplo.
   0-5 s janela aberta para os rochedos (@wanderlustdaydreaming 7602432064255741191); 5-10 s rochedos (@whoismerty 7562623931702709526); 10-15 s varanda com buganvília em Positano (7616452591207091476).
   Textinhos dos criadores apagados (delogo) e cobertos pela frase. Script: `montar2.py`, texto: `texto.py`.
+
+## v3 (07/12) — o próprio Reel do exemplo
+Raisa: "Entre no @ pegue o vídeo que encaminhei como referente e me mande mantendo 100% da qualidade e do conteúdo" + link https://www.instagram.com/reel/DcR5lKTON2v/
+- Baixado sem login (yt-dlp, maior qualidade disponível: 1080x1920, 30 fps, 8,1 s): `original/reel-DcR5lKTON2v-original.mp4` (com o som original).
+- O vídeo não tem @ nem marca da outra página gravados na imagem.
+- `editado/reel-frase-raisa-original-com-arroba.mp4`: mesmo vídeo, mesma duração, + @raisa_consorcio no canto inferior direito, sem música (faixa muda), H.264 em alta qualidade.
+- Ao postar: "Vídeo ilustrativo" na legenda (regra de material de terceiros).
