@@ -10,6 +10,8 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **07/12/2026 ~10h (Pietra, pelo CRM, rotina @pietra.investimentos):** "Quantidade: 5 / Edição: igual ao último / Valores: pela escada da conta / Legenda: padrão da conta / Postagem manual, música na hora / Acrescentar: número de telefone na tela: (77) 98125-5017 / manter padrao do perfil". O que muda, só nesta conta e daqui em diante: os Reels levam, abaixo dos valores, uma faixa colorida com o telefone (77) 98125-5017. A legenda segue o padrão A5, com "Fala comigo: (77) 98125-5017". O Claude entendeu "escada da conta" como os degraus da conta da v3 de 05/12 (pesados, MOVECON 7, 30% embutido), um degrau por vídeo. Sai sem som, porque a música é posta no app. A nota de rotina não existia e foi criada: `05-Operacao/Rotina/pietra.investimentos.md`. A Pietra não está registrada como aprovadora: os 5 vídeos de `10-Trabalho/2026-12-07-pietra-rotina-5/` **aguardam OK do Samuel**.
+
 | Data e hora | Decisão (palavras do Samuel quando registradas) | Afeta |
 |---|---|---|
 | 05/12 (noite) | Ana Carolina (Meu Claude): "Insira em cada anúncio valores diferentes e progressivos de entrada e parcelas. Exemplo: um vídeo com entrada de R$ 25 mil e parcelas de R$ 1.200; outro com entrada de R$ 30 mil e parcelas de R$ 2.000" + "letras grandes, bonitas, modernas e coloridas [...] vermelho, branco e dourado" + "Coloque o @ana. Realiz.autos". O que muda: tema próprio `editar_reel_ana.py` (frase grande no topo, cartão vermelho/dourado) só nos vídeos dela; valores dela, progressivos, fora da tabela da Alpha; "simulação ilustrativa" na legenda (não na arte, Compliance A) | [[Padrao minimo de edicao]] |

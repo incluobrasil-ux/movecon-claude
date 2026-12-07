@@ -1,6 +1,6 @@
 ---
 tipo: referencia
-atualizado: 2026-12-05
+atualizado: 2026-12-07
 ---
 # Já minerado (leia ANTES de qualquer mineração)
 
@@ -23,6 +23,7 @@ Esta é a lista de tudo o que já foi minerado, do mais novo para o mais antigo.
 
 | Data | Tipo | Tema | O que achou | Onde está |
 |---|---|---|---|---|
+| 2026-12-07 | brutos do banco + edição | **5 casas para a @pietra.investimentos** (1ª "Rotina" pelo CRM: "Edição: igual ao último", telefone (77) 98125-5017 na tela) | **Sem busca nova:** banco (`buscar --tema casa --livre --limpo 14`, 75 vídeos) + folha de capas. Escolhidas 5 casas novas e simples da Biblioteca da Meta (busca de 03/12): anúncios 1160487076563048, 953584263682538, 1439138087934914, 1618493743102783, 2447021899123966. **Lição:** a triagem do banco só olha texto. Em 3 das 5 havia pessoa, reflexo de quem filma (espelho e vidro) ou mão: confira com quadros a cada 1,5 s. O banco também não marcava as fontes da v3 de 05/12 (Ana e Pietra), e uma delas (1684147576495229) aparecia como livre; agora elas estão listadas em `selecao.json` | `10-Trabalho/2026-12-07-pietra-rotina-5/`, [[pietra.investimentos]] (rotina) |
 | 2026-12-06 | referência (estilo) | **estilo do TikTok @tulioferreiraimoveis para a @rayane_costaconsorcio** (10 roteiros de casa popular) | TikTok /discover sem login ("tulio ferreira imoveis", "tulioferreiraimoveis", "casa a venda tulio ferreira"): 62 links, **14 vídeos do perfil baixados**. Estilo: 14/14 abrem na fachada vista da rua, plano-sequência andando (lente 0,5x, estabilizador), 21 a 71 s, nenhum texto na tela (só assinatura "Túlio Ferreira" nos novos), sem narração, 10/14 com música gospel/inspiracional, informações e preço só na legenda ("Comenta EU QUERO"). Casas de padrão médio em Anápolis-GO. Não usar os vídeos dele (têm assinatura): só referência | `10-Trabalho/2026-12-06-rayane-roteiros-tulio/`, `2026-12-06-rayane-roteiros-tulio/` |
 | 2026-12-05 | brutos TikTok (seção 2) | **paisagem de janela com mar (Scopello) para Reel de frase da @raisa_consorcio** (base: print de Reel de frase sobre consórcio) | Mixkit grátis (10 vídeos de mar: não ficou parecido). TikTok /discover sem login: "scopello", "italy aesthetic videos", "windows to the sea", "colazione sicilia", "window view italy", "sea view window" (os termos genéricos "janela vista mar cafe da manha" deram vídeos aleatórios). Usados: janela para os rochedos (@wanderlustdaydreaming), rochedos (@whoismerty), varanda em Positano | `10-Trabalho/2026-12-05-raisa-reel-frase`, [[2026-12-05-raisa-reel-frase/ENTREGA]] |
 | 2026-12-05 | brutos TikTok (seção 2) | picapes (Hilux, S10, Ranger, RAM, Amarok) e vans escolar/turismo para a @ana.realiz.autos | **Caminho novo sem login: páginas tiktok.com/discover/<termo> abrem sem captcha e listam ~25 vídeos cada** (16 termos = 390 links). Filtrados 100 de perfis de loja; 39 passaram na peneira; **10 aprovados e editados** (Ranger XLS, 3 S10, 2 Hilux, 2 Sprinter, 2 RAM 2500). Amarok e Master: nenhum limpo. Lojas boas: tomazin.veiculos, bslmotors, carstop_pb, casal.auto, chicoautomoveis. Vans quase sempre com vendedor falando ou legenda | `2026-12-05-ana-picapes-vans/` |
