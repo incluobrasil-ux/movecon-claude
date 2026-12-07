@@ -35,12 +35,12 @@ Conta definida pelo Samuel em 05/12 ("é pra usar a base de valores de caminhão
 | 131 a 137 mil | R$ 19.725 | R$ 1.751 | sim (07/12, 2º lote) |
 | 138 a 145 mil | R$ 20.821 | R$ 1.848 | sim (05/12) |
 | 146 a 153 mil | R$ 21.917 | R$ 1.945 | sim (05/12 e 07/12) |
-| 154 a 160 mil | R$ 23.012 | R$ 2.043 | |
+| 154 a 160 mil | R$ 23.012 | R$ 2.043 | sim (07/12, 3º lote) |
 | 161 a 168 mil | R$ 24.108 | R$ 2.140 | sim (07/12, 2º lote) |
 | 169 a 175 mil | R$ 25.204 | R$ 2.237 | sim (05/12 e 07/12) |
-| 176 a 183 mil | R$ 26.300 | R$ 2.334 | |
+| 176 a 183 mil | R$ 26.300 | R$ 2.334 | sim (07/12, 3º lote) |
 | 184 a 191 mil | R$ 27.396 | R$ 2.432 | não (só na @ana.realiza) |
-| 192 a 198 mil | R$ 28.492 | R$ 2.529 | |
+| 192 a 198 mil | R$ 28.492 | R$ 2.529 | sim (07/12, 3º lote) |
 | 199 a 206 mil | R$ 29.587 | R$ 2.626 | sim (05/12 e 07/12) |
 | 207 a 214 mil | R$ 30.683 | R$ 2.724 | sim (07/12, 2º lote) |
 | 215 a 221 mil | R$ 31.779 | R$ 2.821 | sim (05/12 e 07/12) |
@@ -88,3 +88,4 @@ Vídeo ilustrativo.
 | 05/12 | `.../editados-v2` e `.../editados-v3` | 15 | v2 com valores redondos; v3 com a escada dos caminhões (padrão atual) |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-5/editados` | 5 | v3 + telefone; 1ª rotina (ainda com "149x"; dali em diante, sem a quantidade) |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3/editados` | 3 | sem a quantidade de parcelas; 1º lote com degraus novos (19.725, 24.108, 30.683). Pietra: "exatamente da maneira que eu gostaria": é o modelo a seguir |
+| 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3b/editados` | 3 | mesmo modelo ("mais 3 videos. nessa mesma pegada ai"); degraus 23.012, 26.300, 28.492 |
