@@ -11,8 +11,8 @@ atualizado: 2026-12-07
 - 10 vídeos, cada um com **carro, valores e chamada diferentes**. **Nunca repetir carro** já usado em lote dela: confira todas as linhas com `@raisa_consorcio` em [[Ja minerado]]. Também não repita entrada, parcela nem chamada de lotes anteriores (ver os `lote.json` de `10-Trabalho/*raisa*`).
 - Marcas variadas e premium: BMW, Audi, Range Rover, Volvo, Jaecoo, BYD, Volkswagen, Mercedes, Porsche e outras. Porsche e Range Rover Sport não cabem nas faixas de valor; Mercedes só com vídeo limpo.
 - **Entrada de R$ 40 a 60 mil e parcela de R$ 2 a 4 mil.** Tabela Alpha 4659 (HP1), lance de 15% a 22% da carta: entrada = 1ª parcela + lance; parcela = cheia × (1 − lance). Conta: `py -3 10-Trabalho/2026-12-07-raisa-premium/contas_lance.py <lance> <preço> ...` (rode na pasta dela, junto com `contas_bolso.py`). Preço de referência vem de anúncio real (nunca inventar).
-- Vídeo: 10 a 15 s, exterior e parte de baixo do carro, closes de detalhe, sem música (`"musica": "app"`), boa qualidade.
-- **Sem placa, sem pessoa, sem logo, fachada, plaqueta ou adesivo de loja** (tampar com `tampa_plaquetas.py` ou cortar o trecho). A marca do próprio carro pode aparecer.
+- **Vídeo: 15 a 20 s** (Raisa, 07/12: "vídeos de 15 á 20 segundos mostrando mais o carro"), mostrando o carro inteiro e mais ângulos, exterior e parte de baixo do carro, closes de detalhe, sem música (`"musica": "app"`), boa qualidade.
+- **Sem placa, sem pessoa, sem logo, fachada, plaqueta ou adesivo de loja** (Raisa, 07/12: "é muito importante que não apareça logo de concessionária, placas, muito cuidado com isso! Lembre disso nos próximos comandos"). Conferir quadro a quadro (folha a cada 0,5 s) antes de entregar (tampar com `tampa_plaquetas.py` ou cortar o trecho). A marca do próprio carro pode aparecer.
 - Referência de estilo: TikTok @garagem75_br e @bamaqseminovos (sem login dão captcha).
 
 ## Visual

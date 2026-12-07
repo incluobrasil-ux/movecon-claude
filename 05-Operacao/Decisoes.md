@@ -10,6 +10,8 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **07/12/2026, noite (Raisa, pelo CRM):** "Volte a trabalhar Dessa vez com vídeos de 15 á 20 segundos mostrando mais o carro e é muito importante que não apareça logo de concessionária, placas, muito cuidado com isso! Lembre disso nos próximos comandos". O que muda: Reels da @raisa_consorcio passam a ter 15 a 20 s; conferência de placa e logo de loja quadro a quadro. [[Reels premium Raisa]].
+
 - **07/12/2026, noite (Raisa, pelo CRM):** "Perfeito! Ao receber o comando \" volte a trabalhar \" Quero que você inicie mais vídeos nesse padrão". O que muda: o lote premium de 07/12 vira o padrão da @raisa_consorcio; ao receber "volte a trabalhar", o Claude começa sozinho um lote novo de 10 Reels. Padrão: [[Reels premium Raisa]].
 
 - **07/12/2026, noite (Raisa, pelo CRM):** "Trabalhar com marcas e modelos variados: Porsche, BMW, Mercedes-Benz, Audi, Range Rover, Jaecoo, BYD, Volkswagen e outros. Nunca repetir veículos já utilizados [...] Entradas entre R$ 40 mil e R$ 60 mil. Parcelas entre R$ 2 mil e R$ 4 mil [...] Cores: laranja, off-white e preto. Fonte premium, elegante e moderna [...] Não mostrar placas. Não mostrar pessoas. Não mostrar logos, fachadas ou marcas de lojas." O que muda na @raisa_consorcio: tema visual novo (`07-Ferramentas/scripts/edicao/editar_reel_raisa.py`); nenhum carro repetido entre lotes. **Aguarda OK da Raisa/Samuel:** para caber nas duas faixas, o lance passou de 30% fixo para 15% a 22% da carta (entrada = 1ª parcela + lance; parcela = cheia × (1 − lance)). Entrega: `10-Trabalho/2026-12-07-raisa-premium/`.

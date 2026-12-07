@@ -177,7 +177,7 @@ def editar(p, handle, tmp):
     v = overlay(p["modelo"], p["valor"], handle, p.get("parcela_vermelha", False), ov, pil)
     if p.get("cta") or not ct.exists():
         cta(ct, [str(x) for x in p["cta"]] if p.get("cta") else None)
-    d = min(dur(p["arquivo"]), 15.0)
+    d = min(dur(p["arquivo"]), float(p.get("max_s", 15.0)))  # max_s: teto do vídeo (Raisa, 07/12: 15 a 20 s)
     tarjas = []
     if p.get("placas") and Path(p["placas"]).exists():
         for c in suavizar(json.load(open(p["placas"]))["caixas"]):
