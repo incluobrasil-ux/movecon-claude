@@ -10,6 +10,8 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **07/12/2026, noite (Ana Carolina, pelo CRM):** "Postar pelo celular". O que muda: os 7 Reels de casa da @ana.realiza (`editados-v2/`) são postados pela própria Ana no celular; o Claude não posta nessa conta.
+
 - **07/12/2026, noite (Ana Carolina, pelo CRM):** "Manter valores de parcelas mas deixe as caligrafia menores é simples" e "Postar vídeo 1 , 2, 4,5, 7,8,10". O que muda: o padrão das casas da @ana.realiza fica com letras menores e caixas mais finas (`10-Trabalho/2026-12-07-ana-10-casas/editados-v2/`); 03, 06 e 09 ficam de fora. A postagem não foi feita pelo Claude (sem perfil do BitBrowser da @ana.realiza no cofre; valores fora da tabela aguardam o Samuel), ver [[Pendencias]].
 
 - **07/12/2026, tarde (Ana Carolina, pelo CRM):** "crie 10 anúncios de imóveis de acordo o padrão do perfil @ana.realiza, deixando mais simples, com entradas variáveis entre 15mil até 55mil [...] em cada anúncio você cite um benefício como (parcela fixa, aprovação para autônomos, negativados, score baixo, negocie a parcela e etc) + a chamativa para o WhatsApp". O que muda na @ana.realiza: v2 simples com selo de benefício e botão "Chame no WhatsApp", entrada de 15 a 55 mil (parcelas na escala dela de 05/12; fora da tabela, aguarda OK do Samuel). "Parcela fixa" não entra (parcela é reajustada). Entrega: `10-Trabalho/2026-12-07-ana-10-casas/`.

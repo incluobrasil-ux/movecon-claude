@@ -15,7 +15,7 @@ O que depende de decisão de alguém. Quando resolver, mova a linha para [[Decis
 ## 7 Reels de casa da @ana.realiza para postar (aberta em 07/12/2026)
 Pasta `10-Trabalho/2026-12-07-ana-10-casas/editados-v2/` (01, 02, 04, 05, 07, 08, 10), legendas em `legendas.md`. A Ana pediu "Postar".
 - [ ] OK do Samuel nos valores (fora da tabela da Alpha; parcelas confirmadas pela Ana).
-- [ ] Perfil do BitBrowser da @ana.realiza (não está no cofre). Até lá, a Ana posta pelo celular.
+- [x] Postagem: a Ana posta pelo celular (07/12, noite: "Postar pelo celular").
 
 ## Treinamento presencial do comercial (abertas em 20/11/2026)
 Material em `08-Treinamento/`. Antes do dia:
