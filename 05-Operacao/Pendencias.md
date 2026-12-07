@@ -6,6 +6,10 @@ atualizado: 2026-11-26
 
 O que depende de decisão de alguém. Quando resolver, mova a linha para [[Decisoes]] com as palavras exatas.
 
+## Vídeo repetido entre contas (achado em 07/12/2026, rotina da @pietra.investimentos)
+- [ ] O vídeo 02 do 3º lote da Pietra (`10-Trabalho/2026-12-07-pietra-rotina-3b/editados/02-casa-entrada-26300-parcela-2334.mp4`, anúncio 1148574117922840) usa a mesma casa que a @joyceliraah_ recebeu editada em 03/12 (`2026-12-03-imoveis-joyceliraah/editados/18-casa-cuiaba-mt-sem-valor.mp4`). O banco de brutos não ligava as duas. Samuel: decidir se ele pode ir ao ar na @pietra.investimentos ou se o Claude troca a casa.
+- [ ] O banco de brutos (`banco_brutos.py`) não reconhece como usados os aprovados renomeados com a cidade (Joyce, 03/12) nem as cópias em `originais/` de outras contas. Ver a lição de 07/12 em [[Ja minerado]].
+
 ## URGENTE: valores errados no ar (achado em 19/11/2026, ao montar este cofre)
 - [ ] Os vídeos de Hilux, SW4, Daily e Ducato da pasta "criativos" do PC dos bots são as versões **de antes** do seu ajuste de 14/11, 09h12 (Hilux 35 mil, SW4 40 mil, Daily 35 mil, Ducato 20 mil de entrada). O Reel da **SW4 postado hoje às 09h06 na @tanan_intermediacoes** tem o md5 `b7bf…`, que é da pasta `antes-entrada-0912`.
 - [ ] As legendas do `fila.json` desses quatro mostram 62.400, 76.400, 44.600 e 54.400, e não os valores aprovados.

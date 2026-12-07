@@ -76,7 +76,8 @@ Vídeo ilustrativo.
 
 ## Passo a passo da rotina
 1. `banco_brutos.py buscar --tema casa --livre --limpo 14` + `folha_capas.py` na lista. Escolha casas novas e simples no olho. **Confira também a pasta da v3** (`valores-v3.json`) e as rotinas anteriores: o banco não marcava as fontes da v3.
-2. Para cada casa: OCR a cada 1 s (`peneira.py`) e tiras de quadros a cada 1,5 s (`tiras.py`) procurando pessoa, reflexo em vidro e espelho, e mão. A triagem antiga do banco só olha texto.
+2. Confira se a casa não foi usada por outra conta: procure o número do anúncio e o nome do arquivo em todo `10-Trabalho/` e nos `aprovados.json` (o banco não pega aprovados renomeados nem cópias em `originais/`).
+3. Para cada casa: OCR a cada 1 s (`peneira.py`) e tiras de quadros a cada 1,5 s (`tiras.py`) procurando pessoa, reflexo em vidro e espelho, e mão. A triagem antiga do banco só olha texto.
 3. Valores pela escada, em degraus que ainda não saíram; frase e cor sem repetir no lote nem no lote anterior; render; `conferir.py`; folha; md5.
 4. Entregue pelo chat: os originais e os editados, cada um com `[[anexo: ...]]`, mais as legendas no texto.
 5. Registre em [[Ja minerado]], `selecao.json` na pasta do dia e `banco_brutos.py atualizar`.
@@ -88,5 +89,5 @@ Vídeo ilustrativo.
 | 05/12 | `.../editados-v2` e `.../editados-v3` | 15 | v2 com valores redondos; v3 com a escada dos caminhões (padrão atual) |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-5/editados` | 5 | v3 + telefone; 1ª rotina (ainda com "149x"; dali em diante, sem a quantidade) |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3/editados` | 3 | sem a quantidade de parcelas; 1º lote com degraus novos (19.725, 24.108, 30.683). Pietra: "exatamente da maneira que eu gostaria": é o modelo a seguir |
-| 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3b/editados` | 3 | mesmo modelo ("mais 3 videos. nessa mesma pegada ai"); degraus 23.012, 26.300, 28.492 |
+| 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3b/editados` | 3 | mesmo modelo ("mais 3 videos. nessa mesma pegada ai"); degraus 23.012, 26.300, 28.492. **Atenção:** o 02 (1148574117922840) é a mesma casa que a @joyceliraah_ recebeu em 03/12 (ver [[Pendencias]]) |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-5b/editados` | 5 | mesmo modelo ("faz mais 5"); degraus 17.533, 20.821, 27.396, 32.875, 33.971. Na faixa de 120 a 237 mil, todos os degraus já saíram: o próximo lote repete os mais antigos (05/12) ou sobe para 35.067 em diante |
