@@ -42,17 +42,23 @@ Conta definida pelo Samuel em 05/12 ("é pra usar a base de valores de caminhão
 Valores tirados de `cp.simular(valor, 80000, 0.3)` em 07/12. Num lote, use um degrau diferente por vídeo, do mais barato ao mais caro.
 
 ## Legenda: padrão da conta
-Padrão A5 de [[Padrao minimo de edicao]], com o telefone:
+Modelo da própria Pietra (print mandado pelo CRM em 07/12, "use de exemplo os modelos anteriores"). Ele substitui o A5 nesta conta:
 ```
-<gancho de 1 linha sobre a casa ou o aluguel>
-✔ Entrada de R$ X
-✔ 149x de R$ Y
-✔ Atendimento em Vitória da Conquista e região
-<1 linha sobre o que se vê na casa>
-Fala comigo: (77) 98125-5017
-#casapropria #<tipo: casanova, sobrado...> #<sairdoaluguel, casaparcelada...> #parcelamento #vitoriadaconquista
-Parcelamento. Vídeo ilustrativo.
+<emoji> <gancho de 1 linha sobre o que se vê na casa>
+
+💰 Entrada de R$ X
+📆 149 parcelas de R$ Y
+
+Funciona assim: pela carta de crédito, você dá a entrada e parcela o restante em valores que cabem no seu mês.
+
+📍 Vitória da Conquista e região
+📲 Quer saber como funciona? Me chama no WhatsApp pelo link da bio!
+
+#casapropria #cartadecredito #financiamentoimobiliario #imoveis #vitoriadaconquista
+Vídeo ilustrativo.
 ```
+- Valores iguais aos da tela, sem centavos. A tela arredonda ao real, e escrever ",00" mudaria o número.
+- No print vinha "Imagem ilustrativa."; em Reel use "Vídeo ilustrativo.".
 
 ## Passo a passo da rotina
 1. `banco_brutos.py buscar --tema casa --livre --limpo 14` + `folha_capas.py` na lista. Escolha casas novas e simples no olho. **Confira também a pasta da v3** (`valores-v3.json`) e as rotinas anteriores: o banco não marcava as fontes da v3.
