@@ -82,7 +82,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4068 (MOVECON 3) | R$ 174.913,11 | R$ 12.394 | R$ 1.306 | sim (08/12) |
 | 4068 (MOVECON 3) | R$ 180.555,47 | R$ 12.794 | R$ 1.348 | |
 | 4068 (MOVECON 3) | R$ 186.197,83 | R$ 13.193 | R$ 1.390 | |
-| 4064 (MOVECON 4) | R$ 141.058,96 | R$ 10.677 | R$ 1.049 | |
+| 4064 (MOVECON 4) | R$ 141.058,96 | R$ 10.677 | R$ 1.049 | sim (08/12) |
 | 4064 (MOVECON 4) | R$ 152.343,68 | R$ 11.532 | R$ 1.133 | |
 | 4064 (MOVECON 4) | R$ 163.628,39 | R$ 12.386 | R$ 1.217 | |
 | 4064 (MOVECON 4) | R$ 174.913,11 | R$ 13.240 | R$ 1.301 | sim (08/12) |
@@ -94,7 +94,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4060 (MOVECON 5) | R$ 186.197,83 | R$ 16.058 | R$ 1.374 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 141.058,96 | R$ 12.889 | R$ 1.037 | |
 | 4056 (MOVECON 6) | R$ 152.343,68 | R$ 13.920 | R$ 1.120 | |
-| 4056 (MOVECON 6) | R$ 163.628,39 | R$ 14.951 | R$ 1.202 | |
+| 4056 (MOVECON 6) | R$ 163.628,39 | R$ 14.951 | R$ 1.202 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 174.913,11 | R$ 15.982 | R$ 1.285 | |
 | 4056 (MOVECON 6) | R$ 180.555,47 | R$ 16.497 | R$ 1.327 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 185.360,00 | R$ 16.936 | R$ 1.362 | |
@@ -142,3 +142,4 @@ Vídeo ilustrativo.
 | 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-3c/editados` | 3 | **cores em tons** (Pietra: "varie mais as cores [...] poe lilas, por exemplo, um rosa bebe"): tom claro no fundo da frase, da cidade e do telefone e tom forte da mesma cor nas letras e valores; lilás, rosa bebê, azul bebê. Degraus 35.067, 36.162, 37.258. Fontes de uma busca nova na Meta (08/12). Próximos lotes: variar os tons (ex.: verde-menta, pêssego, amarelo-claro, coral, lavanda), sem repetir o mesmo tom no lote |
 | 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-4/editados` | 4 | 1º lote com **parcela até R$ 1.400** (tabelas de imóvel): 14.598/1.249, 11.194/1.179, 16.497/1.327, 13.240/1.301. Tons verde-menta, pêssego, lavanda, coral |
 | 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-3d/editados` | 3 | 1º lote com a **edição nova** (5 trechos curtos em ordem trocada, zoom, enquadramento deslocado, cor). 12.394/1.306, 16.058/1.374, 14.845/1.268. Tons amarelo-manteiga, turquesa-claro, rosa-chá |
+| 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-2e/editados` | 2 | 1º lote no modelo cartão (roxo, petróleo) com a edição em trechos; 4064 10.677/1.049 e 4056 14.951/1.202 |
