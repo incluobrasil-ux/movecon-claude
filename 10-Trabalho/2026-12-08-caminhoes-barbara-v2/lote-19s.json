@@ -1,0 +1,80 @@
+[
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/clipes19/01-caminhao-volvo-fh540-globetrotter-2018.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/editados-19s/01-caminhao-volvo-fh540-globetrotter-2018.mp4",
+  "modelo": "Volvo FH 540 2018",
+  "valor": 461585.0,
+  "musica": "C:/Users/Samuel/Documents/MOVECON-Claude/_arquivo-grok/movecon/criativos/musica/2026-10-22/bmw/01-kontraa-goldn-uk-drill-music-116392.mp3",
+  "musica_in": 6.27,
+  "pilulas": [
+   "Entrada de R$ 67.941",
+   "Parcela de R$ 6.031"
+  ],
+  "max_s": 19.0
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/clipes19/02-caminhao-volvo-fh540-rodocacamba-2022.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/editados-19s/02-caminhao-volvo-fh540-rodocacamba-2022.mp4",
+  "modelo": "Volvo FH 540 2022",
+  "valor": 681290.0,
+  "musica": "C:/Users/Samuel/Documents/MOVECON-Claude/_arquivo-grok/movecon/criativos/musica/2026-10-22/bmw/02-kulakovka-danger-music-620575.mp3",
+  "musica_in": 15.81,
+  "pilulas": [
+   "Entrada de R$ 70.108",
+   "Parcela de R$ 8.945"
+  ],
+  "max_s": 19.0
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/clipes19/03-caminhao-vw-24280-constellation-2023-bau.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/editados-19s/03-caminhao-vw-24280-constellation-2023-bau.mp4",
+  "modelo": "VW 24.280 Constellation 2023",
+  "valor": 489800.0,
+  "musica": "C:/Users/Samuel/Documents/MOVECON-Claude/_arquivo-grok/movecon/criativos/musica/2026-10-22/bmw/03-rockot-experimental-cinematic-hip-hop-315904.mp3",
+  "musica_in": 12.35,
+  "pilulas": [
+   "Entrada de R$ 72.325",
+   "Parcela de R$ 6.420"
+  ],
+  "max_s": 19.0
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/clipes19/04-caminhao-volvo-fh460-globetrotter-2020.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/editados-19s/04-caminhao-volvo-fh460-globetrotter-2020.mp4",
+  "modelo": "Volvo FH 460 2020",
+  "valor": 390000.0,
+  "musica": "C:/Users/Samuel/Documents/MOVECON-Claude/_arquivo-grok/movecon/criativos/musica/2026-10-22/bmw/02-kulakovka-danger-music-620575.mp3",
+  "musica_in": 15.81,
+  "pilulas": [
+   "Entrada de R$ 56.983",
+   "Parcela de R$ 5.058"
+  ],
+  "max_s": 19.0
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/clipes19/05-caminhao-volvo-fh460-globetrotter-2021.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/editados-19s/05-caminhao-volvo-fh460-globetrotter-2021.mp4",
+  "modelo": "Volvo FH 460 2021",
+  "valor": 579900.0,
+  "musica": "C:/Users/Samuel/Documents/MOVECON-Claude/_arquivo-grok/movecon/criativos/musica/2026-10-22/bmw/03-rockot-experimental-cinematic-hip-hop-315904.mp3",
+  "musica_in": 12.35,
+  "pilulas": [
+   "Entrada de R$ 76.242",
+   "Parcela de R$ 7.440"
+  ],
+  "max_s": 19.0
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/clipes19/06-caminhao-volvo-fh460-2014.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-caminhoes-barbara-v2/editados-19s/06-caminhao-volvo-fh460-2014.mp4",
+  "modelo": "Volvo FH 460 2014",
+  "valor": 284570.0,
+  "musica": "C:/Users/Samuel/Documents/MOVECON-Claude/_arquivo-grok/movecon/criativos/musica/2026-10-22/trator/03-kontraa-whip-afro-dancehall-music-110235.mp3",
+  "musica_in": 17.3,
+  "pilulas": [
+   "Entrada de R$ 41.642",
+   "Parcela de R$ 3.696"
+  ],
+  "max_s": 19.0
+ }
+]
