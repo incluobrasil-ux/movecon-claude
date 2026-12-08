@@ -89,6 +89,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4056 (MOVECON 6) | R$ 152.343,68 | R$ 13.920 | R$ 1.120 | |
 | 4056 (MOVECON 6) | R$ 163.628,39 | R$ 14.951 | R$ 1.202 | |
 | 4056 (MOVECON 6) | R$ 174.913,11 | R$ 15.982 | R$ 1.285 | |
+| 4056 (MOVECON 6) | R$ 180.555,47 | R$ 16.497 | R$ 1.327 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 185.360,00 | R$ 16.936 | R$ 1.362 | |
 | 4052 (MOVECON 7) | R$ 141.058,96 | R$ 14.274 | R$ 1.219 | |
 | 4052 (MOVECON 7) | R$ 146.701,32 | R$ 14.845 | R$ 1.268 | |
