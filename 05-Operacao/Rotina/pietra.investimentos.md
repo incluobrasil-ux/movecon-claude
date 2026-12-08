@@ -21,6 +21,7 @@ Igual à v3 de 05/12, mais o telefone e sem a quantidade de parcelas (07/12):
 - **Topo:** frase atrativa na cor do vídeo, em caixa branca, e faixa colorida "Vitória da Conquista - BA".
 - **Meio-baixo:** "Entrada R$ X" e "Parcela R$ Y" em caixas brancas, com o valor na cor do vídeo. Logo abaixo, faixa colorida com o telefone e, embaixo dela, o @pietra.investimentos pequeno.
 - Cada vídeo do lote tem uma cor (verde, azul, laranja, vermelho, roxo ou verde-água) e uma frase. Nenhuma se repete no lote. Frases: lista `FRASES` de `editar_v3.py`.
+- **Edição mais trabalhada (Pietra, 08/12):** "comece a cortar os videos que pega de referencia.. edite, mexa, faça diferente do original [...] da um corte no meio, edita algo [...] todos os comandos". Daqui em diante, cada Reel junta **de 4 a 6 trechos curtos (3 a 6 s), em ordem diferente da do original** (ex.: abre num cômodo bonito e mostra a fachada no meio). Também usa zoom lento (de 100% para 108–112%), enquadramento diferente do original e um ajuste leve de cor. O tom e os valores seguem as regras acima. A conferência de mão, reflexo e texto vale para cada trecho. Isso é edição, não garantia de nada: o vídeo continua sendo de terceiros (ilustrativo, ver [[Compliance]]).
 - **Ferramenta (só neste PC):** `10-Trabalho/2026-12-07-pietra-rotina-5/editar_rotina.py`. Copie a pasta para `10-Trabalho/AAAA-MM-DD-pietra-rotina/` e troque a lista `CASAS`. A conferência é o `conferir.py` da mesma pasta.
 
 ## Valores: a escada da conta
