@@ -46,9 +46,9 @@ Conta definida pelo Samuel em 05/12 ("é pra usar a base de valores de caminhão
 | 215 a 221 mil | R$ 31.779 | R$ 2.821 | sim (05/12 e 07/12) |
 | 222 a 229 mil | R$ 32.875 | R$ 2.918 | sim (07/12, 4º lote) |
 | 230 a 237 mil | R$ 33.971 | R$ 3.015 | sim (07/12, 4º lote) |
-| 238 a 244 mil | R$ 35.067 | R$ 3.113 | |
-| 245 a 252 mil | R$ 36.162 | R$ 3.210 | |
-| 253 a 260 mil | R$ 37.258 | R$ 3.307 | |
+| 238 a 244 mil | R$ 35.067 | R$ 3.113 | sim (08/12) |
+| 245 a 252 mil | R$ 36.162 | R$ 3.210 | sim (08/12) |
+| 253 a 260 mil | R$ 37.258 | R$ 3.307 | sim (08/12) |
 | 261 a 267 mil | R$ 38.354 | R$ 3.404 | |
 | 268 a 275 mil | R$ 39.450 | R$ 3.502 | |
 | 276 a 283 mil | R$ 40.546 | R$ 3.599 | sim (05/12) |
@@ -91,3 +91,4 @@ Vídeo ilustrativo.
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3/editados` | 3 | sem a quantidade de parcelas; 1º lote com degraus novos (19.725, 24.108, 30.683). Pietra: "exatamente da maneira que eu gostaria": é o modelo a seguir |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3b/editados` | 3 | mesmo modelo ("mais 3 videos. nessa mesma pegada ai"); degraus 23.012, 26.300, 28.492. **Atenção:** o 02 (1148574117922840) é a mesma casa que a @joyceliraah_ recebeu em 03/12 (ver [[Pendencias]]) |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-5b/editados` | 5 | mesmo modelo ("faz mais 5"); degraus 17.533, 20.821, 27.396, 32.875, 33.971. Na faixa de 120 a 237 mil, todos os degraus já saíram: o próximo lote repete os mais antigos (05/12) ou sobe para 35.067 em diante |
+| 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-3c/editados` | 3 | **cores em tons** (Pietra: "varie mais as cores [...] poe lilas, por exemplo, um rosa bebe"): tom claro no fundo da frase, da cidade e do telefone e tom forte da mesma cor nas letras e valores; lilás, rosa bebê, azul bebê. Degraus 35.067, 36.162, 37.258. Fontes de uma busca nova na Meta (08/12). Próximos lotes: variar os tons (ex.: verde-menta, pêssego, amarelo-claro, coral, lavanda), sem repetir o mesmo tom no lote |
