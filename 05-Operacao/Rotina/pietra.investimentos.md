@@ -22,7 +22,7 @@ Igual à v3 de 05/12, mais o telefone e sem a quantidade de parcelas (07/12):
 - **Meio-baixo:** "Entrada R$ X" e "Parcela R$ Y" em caixas brancas, com o valor na cor do vídeo. Logo abaixo, faixa colorida com o telefone e, embaixo dela, o @pietra.investimentos pequeno.
 - Cada vídeo do lote tem uma cor (verde, azul, laranja, vermelho, roxo ou verde-água) e uma frase. Nenhuma se repete no lote. Frases: lista `FRASES` de `editar_v3.py`.
 - **Edição mais trabalhada (Pietra, 08/12):** "comece a cortar os videos que pega de referencia.. edite, mexa, faça diferente do original [...] da um corte no meio, edita algo [...] todos os comandos". Daqui em diante, cada Reel junta **de 4 a 6 trechos curtos (3 a 6 s), em ordem diferente da do original** (ex.: abre num cômodo bonito e mostra a fachada no meio). Também usa zoom lento (de 100% para 108–112%), enquadramento diferente do original e um ajuste leve de cor. O tom e os valores seguem as regras acima. A conferência de mão, reflexo e texto vale para cada trecho. Isso é edição, não garantia de nada: o vídeo continua sendo de terceiros (ilustrativo, ver [[Compliance]]).
-- **Ferramenta (só neste PC):** `10-Trabalho/2026-12-07-pietra-rotina-5/editar_rotina.py`. Copie a pasta para `10-Trabalho/AAAA-MM-DD-pietra-rotina/` e troque a lista `CASAS`. A conferência é o `conferir.py` da mesma pasta.
+- **Ferramenta (só neste PC):** `10-Trabalho/2026-12-08-pietra-rotina-3d/editar_rotina.py` (edição nova; a antiga era `10-Trabalho/2026-12-07-pietra-rotina-5/editar_rotina.py`). Copie a pasta para `10-Trabalho/AAAA-MM-DD-pietra-rotina/` e troque a lista `CASAS`. A conferência é o `conferir.py` da mesma pasta.
 
 ## Valores: a escada da conta
 Conta definida pelo Samuel em 05/12 ("é pra usar a base de valores de caminhão pra fzr esses"): Simulador do CRM, pesados, MOVECON 7 (tabela 4076), lance embutido de 30%, `contas_pesados.py`, sobre o **valor estimado da casa**, no olho e sempre por baixo. Na tela, "Entrada" é a 1ª parcela e "Parcela" é o valor da 2ª à 150ª. **A quantidade de parcelas não aparece**, nem na tela nem na legenda (Pietra, 07/12: "mantenha o designer assim mas RETIRE a quantidade de parcelas"). Ver [[Calculo de entrada e parcela]].
@@ -73,7 +73,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4068 (MOVECON 3) | R$ 157.986,04 | R$ 11.194 | R$ 1.179 | sim (08/12) |
 | 4068 (MOVECON 3) | R$ 163.628,39 | R$ 11.594 | R$ 1.221 | |
 | 4068 (MOVECON 3) | R$ 169.270,75 | R$ 11.994 | R$ 1.263 | |
-| 4068 (MOVECON 3) | R$ 174.913,11 | R$ 12.394 | R$ 1.306 | |
+| 4068 (MOVECON 3) | R$ 174.913,11 | R$ 12.394 | R$ 1.306 | sim (08/12) |
 | 4068 (MOVECON 3) | R$ 180.555,47 | R$ 12.794 | R$ 1.348 | |
 | 4068 (MOVECON 3) | R$ 186.197,83 | R$ 13.193 | R$ 1.390 | |
 | 4064 (MOVECON 4) | R$ 141.058,96 | R$ 10.677 | R$ 1.049 | |
@@ -85,7 +85,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4060 (MOVECON 5) | R$ 157.986,04 | R$ 13.625 | R$ 1.166 | |
 | 4060 (MOVECON 5) | R$ 169.270,75 | R$ 14.598 | R$ 1.249 | sim (08/12) |
 | 4060 (MOVECON 5) | R$ 180.555,47 | R$ 15.571 | R$ 1.332 | |
-| 4060 (MOVECON 5) | R$ 186.197,83 | R$ 16.058 | R$ 1.374 | |
+| 4060 (MOVECON 5) | R$ 186.197,83 | R$ 16.058 | R$ 1.374 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 141.058,96 | R$ 12.889 | R$ 1.037 | |
 | 4056 (MOVECON 6) | R$ 152.343,68 | R$ 13.920 | R$ 1.120 | |
 | 4056 (MOVECON 6) | R$ 163.628,39 | R$ 14.951 | R$ 1.202 | |
@@ -93,7 +93,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4056 (MOVECON 6) | R$ 180.555,47 | R$ 16.497 | R$ 1.327 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 185.360,00 | R$ 16.936 | R$ 1.362 | |
 | 4052 (MOVECON 7) | R$ 141.058,96 | R$ 14.274 | R$ 1.219 | |
-| 4052 (MOVECON 7) | R$ 146.701,32 | R$ 14.845 | R$ 1.268 | |
+| 4052 (MOVECON 7) | R$ 146.701,32 | R$ 14.845 | R$ 1.268 | sim (08/12) |
 | 4052 (MOVECON 7) | R$ 152.343,68 | R$ 15.416 | R$ 1.317 | |
 | 4052 (MOVECON 7) | R$ 157.986,04 | R$ 15.986 | R$ 1.365 | |
 
@@ -135,3 +135,4 @@ Vídeo ilustrativo.
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-5b/editados` | 5 | mesmo modelo ("faz mais 5"); degraus 17.533, 20.821, 27.396, 32.875, 33.971. Na faixa de 120 a 237 mil, todos os degraus já saíram: o próximo lote repete os mais antigos (05/12) ou sobe para 35.067 em diante |
 | 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-3c/editados` | 3 | **cores em tons** (Pietra: "varie mais as cores [...] poe lilas, por exemplo, um rosa bebe"): tom claro no fundo da frase, da cidade e do telefone e tom forte da mesma cor nas letras e valores; lilás, rosa bebê, azul bebê. Degraus 35.067, 36.162, 37.258. Fontes de uma busca nova na Meta (08/12). Próximos lotes: variar os tons (ex.: verde-menta, pêssego, amarelo-claro, coral, lavanda), sem repetir o mesmo tom no lote |
 | 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-4/editados` | 4 | 1º lote com **parcela até R$ 1.400** (tabelas de imóvel): 14.598/1.249, 11.194/1.179, 16.497/1.327, 13.240/1.301. Tons verde-menta, pêssego, lavanda, coral |
+| 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-3d/editados` | 3 | 1º lote com a **edição nova** (5 trechos curtos em ordem trocada, zoom, enquadramento deslocado, cor). 12.394/1.306, 16.058/1.374, 14.845/1.268. Tons amarelo-manteiga, turquesa-claro, rosa-chá |
