@@ -69,7 +69,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4068 (MOVECON 3) | R$ 141.058,96 | R$ 9.995 | R$ 1.053 | |
 | 4068 (MOVECON 3) | R$ 146.701,32 | R$ 10.395 | R$ 1.095 | |
 | 4068 (MOVECON 3) | R$ 152.343,68 | R$ 10.795 | R$ 1.137 | |
-| 4068 (MOVECON 3) | R$ 157.986,04 | R$ 11.194 | R$ 1.179 | |
+| 4068 (MOVECON 3) | R$ 157.986,04 | R$ 11.194 | R$ 1.179 | sim (08/12) |
 | 4068 (MOVECON 3) | R$ 163.628,39 | R$ 11.594 | R$ 1.221 | |
 | 4068 (MOVECON 3) | R$ 169.270,75 | R$ 11.994 | R$ 1.263 | |
 | 4068 (MOVECON 3) | R$ 174.913,11 | R$ 12.394 | R$ 1.306 | |
@@ -78,11 +78,11 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4064 (MOVECON 4) | R$ 141.058,96 | R$ 10.677 | R$ 1.049 | |
 | 4064 (MOVECON 4) | R$ 152.343,68 | R$ 11.532 | R$ 1.133 | |
 | 4064 (MOVECON 4) | R$ 163.628,39 | R$ 12.386 | R$ 1.217 | |
-| 4064 (MOVECON 4) | R$ 174.913,11 | R$ 13.240 | R$ 1.301 | |
+| 4064 (MOVECON 4) | R$ 174.913,11 | R$ 13.240 | R$ 1.301 | sim (08/12) |
 | 4064 (MOVECON 4) | R$ 185.360,00 | R$ 14.031 | R$ 1.378 | |
 | 4060 (MOVECON 5) | R$ 146.701,32 | R$ 12.652 | R$ 1.082 | |
 | 4060 (MOVECON 5) | R$ 157.986,04 | R$ 13.625 | R$ 1.166 | |
-| 4060 (MOVECON 5) | R$ 169.270,75 | R$ 14.598 | R$ 1.249 | |
+| 4060 (MOVECON 5) | R$ 169.270,75 | R$ 14.598 | R$ 1.249 | sim (08/12) |
 | 4060 (MOVECON 5) | R$ 180.555,47 | R$ 15.571 | R$ 1.332 | |
 | 4060 (MOVECON 5) | R$ 186.197,83 | R$ 16.058 | R$ 1.374 | |
 | 4056 (MOVECON 6) | R$ 141.058,96 | R$ 12.889 | R$ 1.037 | |
@@ -132,3 +132,4 @@ Vídeo ilustrativo.
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-3b/editados` | 3 | mesmo modelo ("mais 3 videos. nessa mesma pegada ai"); degraus 23.012, 26.300, 28.492. **Atenção:** o 02 (1148574117922840) é a mesma casa que a @joyceliraah_ recebeu em 03/12 (ver [[Pendencias]]) |
 | 07/12 | `10-Trabalho/2026-12-07-pietra-rotina-5b/editados` | 5 | mesmo modelo ("faz mais 5"); degraus 17.533, 20.821, 27.396, 32.875, 33.971. Na faixa de 120 a 237 mil, todos os degraus já saíram: o próximo lote repete os mais antigos (05/12) ou sobe para 35.067 em diante |
 | 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-3c/editados` | 3 | **cores em tons** (Pietra: "varie mais as cores [...] poe lilas, por exemplo, um rosa bebe"): tom claro no fundo da frase, da cidade e do telefone e tom forte da mesma cor nas letras e valores; lilás, rosa bebê, azul bebê. Degraus 35.067, 36.162, 37.258. Fontes de uma busca nova na Meta (08/12). Próximos lotes: variar os tons (ex.: verde-menta, pêssego, amarelo-claro, coral, lavanda), sem repetir o mesmo tom no lote |
+| 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-4/editados` | 4 | 1º lote com **parcela até R$ 1.400** (tabelas de imóvel): 14.598/1.249, 11.194/1.179, 16.497/1.327, 13.240/1.301. Tons verde-menta, pêssego, lavanda, coral |
