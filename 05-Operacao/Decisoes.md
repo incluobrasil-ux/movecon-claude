@@ -10,6 +10,8 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **08/12/2026 ~9h40 (Barbara, pelo CRM):** "quero que mude essa questão de 149X só quero o valor da parcela mesmo e a partir disso crie mais 3 vídeos nesse segmentos mas quero mais referências do tik tok porque quero que mostre mais o caminhão dentro do caminhão ! e já faça a legenda parte com as #". O que muda na @barbarainvest.oficial: a 2ª pílula vira "Parcela de R$ Y" (sai o "149x de"; substitui a decisão de 04/12 sobre mostrar o número de parcelas); os vídeos de caminhão passam a mostrar a cabine por dentro, com referência do TikTok; a entrega já leva a legenda com hashtags. Valores pela mesma conta (`contas_pesados.py`). Entrega: `10-Trabalho/2026-12-08-caminhoes-barbara-v2/`.
+
 - **07/12/2026, noite (Raisa, pelo CRM):** "Perfeito! É nesse estilo que quero! Para os próximos quero que você coloque as entras de 40 á 90 mil e parcelas de 3 á 5 mil." O que muda na @raisa_consorcio: o estilo do lote premium 3 (15 a 20 s, sem placa nem logo de loja) está aprovado; nos próximos lotes, entrada de R$ 40 a 90 mil e parcela de R$ 3 a 5 mil (mesma conta da tabela 4659, lance de cerca de 10% a 25% da carta; na prática, carros de ~R$ 210 mil a ~R$ 328 mil com 2 cartas). [[Reels premium Raisa]].
 
 - **07/12/2026, noite (Raisa, pelo CRM):** "Volte a trabalhar Dessa vez com vídeos de 15 á 20 segundos mostrando mais o carro e é muito importante que não apareça logo de concessionária, placas, muito cuidado com isso! Lembre disso nos próximos comandos". O que muda: Reels da @raisa_consorcio passam a ter 15 a 20 s; conferência de placa e logo de loja quadro a quadro. [[Reels premium Raisa]].
