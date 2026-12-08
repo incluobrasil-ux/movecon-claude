@@ -10,7 +10,11 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **08/12/2026 (Rayane, pelo CRM):** pediu "uma sequência de anúncios imobiliários com temática de Natal" (casa própria como presente de Natal), em azul e branco, com Natal "discreto e elegante", "Não coloque pessoas, marcas ou logotipos de terceiros", "Não utilize informações inventadas", com os valores em "Entrada: R$ [VALOR] / Parcelas: R$ [VALOR]". **O link de referência não chegou.** Arte estática, então foi feita pelo Codex (decisão de 07/12). Nos valores entraram os dela de 06/12 ("a partir de R$ 18.000" e "a partir de R$ 890"), que estão fora da tabela e **aguardam OK do Samuel**. Pasta: `10-Trabalho/2026-12-08-rayane-natal/`.
+
 - **08/12/2026, tarde (Barbara, pelo CRM):** mandou o modelo de legenda dela ("COMPRE SEU CAMINHÃO <MODELO> PELA CARTA DE CRÉDITO!" / "✔ Entrada de R$ X" / "✔ Parcelas de R$ Y" / "👉 Clique no link da bio e saiba mais." / "📲 Me chame agora e confira as condições!" / hashtags do modelo + #caminhão #cartadecredito #caminhao #vitoriadaconquista / "Vídeo ilustrativo.") e pediu: "Quero nesse modelo, só faça a adaptação de acordo com o modelo e valores dos caminhões". O que muda: as legendas da @barbarainvest.oficial seguem esse modelo. A hashtag #vitoriadaconquista indica a praça dela (confirmar no Perfil do operador). Exemplo: `10-Trabalho/2026-12-08-caminhoes-barbara-v2/LEGENDAS-modelo-barbara.md`.
+
+- **08/12/2026 (Raisa, pelo CRM):** "Faça mais 5 opções de modelos diferentes de carros e mude a chamada no final do vídeo para: “Chama no link da bio!!!” Em todos os próximos vídeos ( lembre disso )". O que muda na @raisa_consorcio: a chamada do rodapé passa a ser sempre **"Chama no link da bio!!!"** em todos os vídeos (substitui a regra de 07/12 de variar a chamada em cada vídeo). Carro, entrada e parcela continuam sem repetir. [[Reels premium Raisa]].
 
 - **08/12/2026 ~10h30 (Barbara, pelo CRM):** "claude ficou ótimo só que eu queria com 19 segundos os vídeos , por favor". O que muda na @barbarainvest.oficial: Reels de caminhão com **19 s** (antes 12 a 15 s), com mais tomadas da cabine por dentro. Na edição: `"max_s": 19` no lote do `editar_reel.py`. Entrega: `10-Trabalho/2026-12-08-caminhoes-barbara-v2/editados-19s/`.
 

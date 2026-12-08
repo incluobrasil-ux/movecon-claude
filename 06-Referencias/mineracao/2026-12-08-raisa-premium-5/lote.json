@@ -1,0 +1,82 @@
+[
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/clips/ram2z.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/editados/01-ram-2500-laramie.mp4",
+  "modelo": "RAM 2500 Laramie",
+  "valor": 299900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 51.418",
+   "Parcelas de R$ 4.237"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/clips/x5t.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/editados/02-bmw-x5-m-sport.mp4",
+  "modelo": "BMW X5 M Sport",
+  "valor": 299900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 69.780",
+   "Parcelas de R$ 3.945"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/clips/ett.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/editados/03-audi-e-tron-sportback.mp4",
+  "modelo": "Audi e-tron Sportback",
+  "valor": 249900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 42.236",
+   "Parcelas de R$ 3.480"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/clips/x1.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/editados/04-bmw-x1.mp4",
+  "modelo": "BMW X1",
+  "valor": 249890,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 57.319",
+   "Parcelas de R$ 3.240"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/clips/glct.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-08-raisa-premium-5/editados/05-mercedes-amg-glc-43.mp4",
+  "modelo": "Mercedes-AMG GLC 43",
+  "valor": 320000,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 61.649",
+   "Parcelas de R$ 4.435"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ }
+]
