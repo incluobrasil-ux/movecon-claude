@@ -55,6 +55,46 @@ Conta definida pelo Samuel em 05/12 ("é pra usar a base de valores de caminhão
 
 Valores tirados de `cp.simular(valor, 80000, 0.3)` em 07/12 (1 carta, crédito de R$ 174.873 a R$ 404.394). R$ 350 mil deu R$ 50.408 / R$ 4.474 (já saiu, 05/12). "Já saiu" foi conferido em `valores-v3.json` (05/12) e nos `valores.json` das rotinas de 07/12. Num lote, um degrau diferente por vídeo, do mais barato ao mais caro, dando preferência aos que ainda não saíram. Quando todos tiverem saído, repita o que saiu há mais tempo.
 
+## Parcela de no máximo R$ 1.400 (Pietra, 08/12/2026) — vale para os próximos lotes
+Pietra (CRM, 08/12): "proximos videos: abaixar valores de parcelas deixar sempre no maximo ali 1.400 reais as parcelas estao ficando muito altas, ok?". Antes ela tinha pedido parcela abaixo de R$ 1.000 mantendo entradas de ~R$ 35 mil; isso nenhuma tabela dá (ver [[Pendencias]]).
+
+Na tabela 4076 (pesados), a menor parcela é R$ 1.556. Com parcela até R$ 1.400, só as **tabelas de imóvel da Alpha** (180 meses, grupos S1005/S1007/A1008; o Samuel disse em 05/12 que todas as tabelas valem). Conta: **uma carta**, sem lance embutido, com crédito **igual ou maior que o valor estimado da casa** (casas de até ~R$ 186 mil). Entrada = 1ª parcela; Parcela = última coluna da tabela (as do meio diferem por centavos). Valores do `07-Ferramentas/tabelas/resumo-tabelas-alpha-2026-10-22.md`, arredondados ao real. Ficam de fora a MOVECON 1 e 2 (4074 e 4072: hiper, lance fixo).
+
+**A confirmar com o Samuel:** trocar a base de pesados (4076, decisão dele em 05/12) por imóvel. Até ele responder, os lotes seguem esta tabela, porque é a única forma real de cumprir o teto da Pietra.
+
+Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos do lote para as entradas não se repetirem.
+
+| tabela | crédito da carta | Entrada | Parcela | já saiu? |
+|---|---|---|---|---|
+| 4068 (MOVECON 3) | R$ 141.058,96 | R$ 9.995 | R$ 1.053 | |
+| 4068 (MOVECON 3) | R$ 146.701,32 | R$ 10.395 | R$ 1.095 | |
+| 4068 (MOVECON 3) | R$ 152.343,68 | R$ 10.795 | R$ 1.137 | |
+| 4068 (MOVECON 3) | R$ 157.986,04 | R$ 11.194 | R$ 1.179 | |
+| 4068 (MOVECON 3) | R$ 163.628,39 | R$ 11.594 | R$ 1.221 | |
+| 4068 (MOVECON 3) | R$ 169.270,75 | R$ 11.994 | R$ 1.263 | |
+| 4068 (MOVECON 3) | R$ 174.913,11 | R$ 12.394 | R$ 1.306 | |
+| 4068 (MOVECON 3) | R$ 180.555,47 | R$ 12.794 | R$ 1.348 | |
+| 4068 (MOVECON 3) | R$ 186.197,83 | R$ 13.193 | R$ 1.390 | |
+| 4064 (MOVECON 4) | R$ 141.058,96 | R$ 10.677 | R$ 1.049 | |
+| 4064 (MOVECON 4) | R$ 152.343,68 | R$ 11.532 | R$ 1.133 | |
+| 4064 (MOVECON 4) | R$ 163.628,39 | R$ 12.386 | R$ 1.217 | |
+| 4064 (MOVECON 4) | R$ 174.913,11 | R$ 13.240 | R$ 1.301 | |
+| 4064 (MOVECON 4) | R$ 185.360,00 | R$ 14.031 | R$ 1.378 | |
+| 4060 (MOVECON 5) | R$ 146.701,32 | R$ 12.652 | R$ 1.082 | |
+| 4060 (MOVECON 5) | R$ 157.986,04 | R$ 13.625 | R$ 1.166 | |
+| 4060 (MOVECON 5) | R$ 169.270,75 | R$ 14.598 | R$ 1.249 | |
+| 4060 (MOVECON 5) | R$ 180.555,47 | R$ 15.571 | R$ 1.332 | |
+| 4060 (MOVECON 5) | R$ 186.197,83 | R$ 16.058 | R$ 1.374 | |
+| 4056 (MOVECON 6) | R$ 141.058,96 | R$ 12.889 | R$ 1.037 | |
+| 4056 (MOVECON 6) | R$ 152.343,68 | R$ 13.920 | R$ 1.120 | |
+| 4056 (MOVECON 6) | R$ 163.628,39 | R$ 14.951 | R$ 1.202 | |
+| 4056 (MOVECON 6) | R$ 174.913,11 | R$ 15.982 | R$ 1.285 | |
+| 4056 (MOVECON 6) | R$ 185.360,00 | R$ 16.936 | R$ 1.362 | |
+| 4052 (MOVECON 7) | R$ 141.058,96 | R$ 14.274 | R$ 1.219 | |
+| 4052 (MOVECON 7) | R$ 146.701,32 | R$ 14.845 | R$ 1.268 | |
+| 4052 (MOVECON 7) | R$ 152.343,68 | R$ 15.416 | R$ 1.317 | |
+| 4052 (MOVECON 7) | R$ 157.986,04 | R$ 15.986 | R$ 1.365 | |
+
 ## Legenda: padrão da conta
 Modelo da própria Pietra (print mandado pelo CRM em 07/12, "use de exemplo os modelos anteriores"). Ele substitui o A5 nesta conta:
 ```
