@@ -10,6 +10,7 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **09/12/2026, noite (Ana Carolina, pelo CRM):** "5 videos". O que muda: mais 5 de casa simples vazia com Natal (38 a 42), mesmo padrão, entradas de 15 a 22 mil (escala da Ana, aguarda OK do Samuel). [[2026-12-09-ana-casas-simples/ENTREGA]]
 - **09/12/2026, tarde (Ana Carolina, pelo CRM):** "capite vídeos mais simples, casas sem mobília, parecidos com o vídeo 30". O que muda: lote 31 a 37 de casa vazia e simples no mesmo padrão de Natal (branco e preto, sem áudio), entradas de 15 a 28 mil (escala da Ana, aguarda OK do Samuel). [[2026-12-09-ana-casas-simples/ENTREGA]]
 
 - **09/12/2026 (Ana Carolina, pelo CRM):** "crie vídeos nos mesmos padrões e com detalhes imagem de natal" e depois "10 vídeos". O que muda: 10 Reels de casa de 60 s no padrão do lote de 07/12 (branco e preto, letras pequenas, sem áudio), com luzinhas, neve, azevinho e laço de Natal, nos números 21 a 30. Valores na escala da Ana (15 a 50 mil), aguardando o OK do Samuel. [[2026-12-09-ana-casas-natal/ENTREGA]]

@@ -25,6 +25,7 @@ V = T / "tiktok-videos"
 P1 = T / "p01" / "tiktok-videos"
 P2 = T / "p02" / "tiktok-videos"
 YD = T / "yt"
+R3 = T / "r3"
 YT = T.parent / "2026-12-05-rayane-tiktok-casas" / "originais-yt"
 # (nº, origem, início, fim, frase, entrada, parcela, benefício, filtro na origem) — preenchido depois da conferência
 LOTE = [
@@ -36,6 +37,12 @@ LOTE = [
     ("35", YD / "y-ESASPm6rRlg.mp4", 4.5, 64.5, "Presente de Natal: Chave Nova", 25000, 980, "Sem juros", ""),
     ("36", YT / "y20-ythSa7D-11XeQ-NAO-PUBLICAR.mp4", 44.0, 79.0, "Pronta pra Morar em 2027", 28000, 1100, "Casa nova ou usada", "crop=iw:ih*0.89:0:0,"),
     ("37", P1 / "7717039011587575060.mp4", 2.8, 23.3, "Seu Lar Começa Aqui", 18000, 800, "Parcela que cabe no bolso", "crop=720:928:0:176,"),
+    # 09/12 noite, Ana: "5 videos" (mais 5 de casa simples sem mobília)
+    ("38", R3 / "p01" / "tiktok-videos" / "7460965292965989638.mp4", 50.0, 102.0, "Natal de Casa Nova", 16000, 720, "Aprovação para autônomos", ""),
+    ("39", R3 / "p04" / "tiktok-videos" / "7713250217881111815.mp4", 4.5, 64.5, "2027 Começa no Seu Lar", 20000, 850, "Negativado também participa", ""),
+    ("40", R3 / "p02" / "tiktok-videos" / "7713590140718812423.mp4", 48.0, 102.0, "Sua Casa Própria em 2027", 22000, 900, "Score baixo não é problema", ""),
+    ("41", R3 / "p00" / "tiktok-videos" / "7665510529544260882.mp4", 8.5, 68.5, "Feliz Natal no Seu Cantinho", 18000, 750, "Sem juros", ""),
+    ("42", R3 / "p01" / "tiktok-videos" / "7328580292178873606.mp4", 5.5, 62.0, "Seu Presente: a Casa Própria", 15000, 700, "Parcela que cabe no bolso", ""),
 ]
 
 

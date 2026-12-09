@@ -30,3 +30,13 @@ Script: `editar_simples_natal.py`. Saída em `10-Trabalho/2026-12-09-ana-casas-s
 - No TikTok, 90% veio de lixo: receita, desenho, música, futebol. Casa simples quase sempre vem com legenda, preço, telefone ou com a dona aparecendo.
 - Meta, 5 termos, 197 vídeos: a URL da biblioteca só entrega 360p, o que não serve para 60 s.
 - YouTube Shorts, 5 termos: só 4 vídeos em pé, e 1 foi usado.
+
+## Lote 2 (09/12 noite): 38 a 42
+Pedido da Ana: "5 videos" (mais 5 de casa simples sem mobília, mesmo padrão de Natal).
+- 38: TikTok 7460965292965989638, 50-102 s, 16.000/720, Aprovação para autônomos
+- 39: TikTok 7713250217881111815, 4,5-64,5 s, 20.000/850, Negativado também participa
+- 40: TikTok 7713590140718812423, 48-102 s, 22.000/900, Score baixo não é problema (casa de conjunto)
+- 41: TikTok 7665510529544260882, 8,5-68,5 s, 18.000/750, Sem juros
+- 42: TikTok 7328580292178873606, 5,5-62 s, 15.000/700, Parcela que cabe no bolso (o preço escrito no começo ficou de fora)
+Valores na escala da Ana; aguardam o OK do Samuel. Legendas em `legendas.md`.
+Busca: rodada 3 do TikTok /discover (397 links somando os termos novos, a rodada 2 e os links de Natal). Rendeu 5 casas limpas em cerca de 260 vídeos baixados.
