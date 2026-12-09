@@ -6,3 +6,9 @@ Pedido (Rayane, CRM, 08/12): Reels educativo em vídeo, 9:16, inspirado na estru
 - Cenas: gancho (0-6 s), comparativo em 4 linhas (6-26,5 s), consórcio em 4 passos (26,5-38,5 s), salvar/enviar/seguir + @ (38,5-46 s).
 - Sem nome de pessoa na tela (regra de Compliance: só o @). Legenda em legenda.md.
 - Aprovação: falta o OK do Samuel.
+
+## Versão narrada (09/12/2026)
+Pedido (Rayane): "invés de ser uma música de fundo eu quero narrado esse vídeo. Uma voz feminina narrando todas essas etapas".
+- editado/reels-educativo-financiamento-x-consorcio-narrado.mp4, 71,3 s, só voz (sem música), -14,6 LUFS.
+- Voz: edge-tts pt-BR-ThalitaMultilingualNeural, +6% de velocidade (narracao.py; falas e tempos em voz/).
+- reels_narrado.py: mesma arte, com cada etapa entrando no momento da fala (linha do tempo calculada de voz/tempos.json; conferido com silencedetect).
