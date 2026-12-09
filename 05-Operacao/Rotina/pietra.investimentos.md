@@ -77,7 +77,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4068 (MOVECON 3) | R$ 146.701,32 | R$ 10.395 | R$ 1.095 | |
 | 4068 (MOVECON 3) | R$ 152.343,68 | R$ 10.795 | R$ 1.137 | |
 | 4068 (MOVECON 3) | R$ 157.986,04 | R$ 11.194 | R$ 1.179 | sim (08/12) |
-| 4068 (MOVECON 3) | R$ 163.628,39 | R$ 11.594 | R$ 1.221 | |
+| 4068 (MOVECON 3) | R$ 163.628,39 | R$ 11.594 | R$ 1.221 | sim (09/12) |
 | 4068 (MOVECON 3) | R$ 169.270,75 | R$ 11.994 | R$ 1.263 | |
 | 4068 (MOVECON 3) | R$ 174.913,11 | R$ 12.394 | R$ 1.306 | sim (08/12) |
 | 4068 (MOVECON 3) | R$ 180.555,47 | R$ 12.794 | R$ 1.348 | |
@@ -90,9 +90,9 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4060 (MOVECON 5) | R$ 146.701,32 | R$ 12.652 | R$ 1.082 | |
 | 4060 (MOVECON 5) | R$ 157.986,04 | R$ 13.625 | R$ 1.166 | sim (09/12) |
 | 4060 (MOVECON 5) | R$ 169.270,75 | R$ 14.598 | R$ 1.249 | sim (08/12) |
-| 4060 (MOVECON 5) | R$ 180.555,47 | R$ 15.571 | R$ 1.332 | |
+| 4060 (MOVECON 5) | R$ 180.555,47 | R$ 15.571 | R$ 1.332 | sim (09/12) |
 | 4060 (MOVECON 5) | R$ 186.197,83 | R$ 16.058 | R$ 1.374 | sim (08/12) |
-| 4056 (MOVECON 6) | R$ 141.058,96 | R$ 12.889 | R$ 1.037 | |
+| 4056 (MOVECON 6) | R$ 141.058,96 | R$ 12.889 | R$ 1.037 | sim (09/12) |
 | 4056 (MOVECON 6) | R$ 152.343,68 | R$ 13.920 | R$ 1.120 | |
 | 4056 (MOVECON 6) | R$ 163.628,39 | R$ 14.951 | R$ 1.202 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 174.913,11 | R$ 15.982 | R$ 1.285 | sim (09/12) |
@@ -144,3 +144,4 @@ Vídeo ilustrativo.
 | 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-3d/editados` | 3 | 1º lote com a **edição nova** (5 trechos curtos em ordem trocada, zoom, enquadramento deslocado, cor). 12.394/1.306, 16.058/1.374, 14.845/1.268. Tons amarelo-manteiga, turquesa-claro, rosa-chá |
 | 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-2e/editados` | 2 | 1º lote no modelo cartão (roxo, petróleo) com a edição em trechos; 4064 10.677/1.049 e 4056 14.951/1.202 |
 | 09/12 | `10-Trabalho/2026-12-09-pietra-rotina-5c/editados` | 5 | modelo cartão (verde, vinho, marinho, terracota, rosa) com a edição em trechos; 9.995/1.053, 12.386/1.217, 13.625/1.166, 15.416/1.317, 15.982/1.285 |
+| 09/12 | `10-Trabalho/2026-12-09-pietra-rotina-3e/editados` | 3 | modelo cartão (roxo, petróleo, grafite); 12.889/1.037, 11.594/1.221, 15.571/1.332 |
