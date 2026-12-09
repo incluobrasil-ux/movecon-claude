@@ -1,0 +1,32 @@
+# Casas simples sem mobília com Natal para a @ana.realiza (09/12/2026, tarde)
+
+**Pedido (Ana Carolina, pelo Meu Claude):** "capite vídeos mais simples, casas sem mobília, parecidos com o vídeo 30".
+
+O formato é o mesmo dos Reels de Natal 21 a 30 (`../2026-12-09-ana-casas-natal/`): tour em 1x, branco e preto, letras pequenas, sem áudio, luzinhas, neve, azevinho e laço. Saíram 7 vídeos (31 a 37) com 20 a 60 s, porque casa vazia limpa e longa é rara.
+
+Script: `editar_simples_natal.py`. Saída em `10-Trabalho/2026-12-09-ana-casas-simples/editados/` e originais em `originais/` (não publicar). Legendas: `legendas.md`.
+
+## Casas e trechos
+- 31: TikTok @cherlaniio 7685387329111854356, 5-47 s. Mostra a mão de quem filma rapidamente.
+- 32: TikTok @arainhadacorretagem 7374723526085070086, 0,3-40 s. Mostra a mão na porta rapidamente.
+- 33: TikTok @sousa_imoveis00 7707336179892407604, 8,5-52 s. O texto com o preço deles fica nos primeiros 8 s, fora do trecho.
+- 34: TikTok @luis.imoveis 7704409664800296193, 0-33 s. O original é 720x960, então foi cortado nas laterais.
+- 35: YouTube Shorts ESASPm6rRlg, 4,5-64,5 s. Os carros com placa ficam no início, fora do trecho.
+- 36: YouTube y20 (Pingo, banco de 05/12), 44-79 s. O logo sai cortando o rodapé; uma mulher aparece antes dos 44 s.
+- 37: TikTok @financeiramaria 7717039011587575060, 2,8-23,3 s. As faixas pretas e o título deles foram cortados.
+
+## Valores (escala da Ana; aguardam o OK do Samuel)
+- 31: 15.000/700
+- 32: 18.000/750
+- 33: 20.000/850
+- 34: 22.000/900
+- 35: 25.000/980
+- 36: 28.000/1.100
+- 37: 18.000/800
+
+## Busca (sem login)
+- TikTok /discover, rodada 1, 8 termos: "tour casa simples", "casa popular vazia", "tour casa minha casa minha vida", "casa simples a venda", "casa nova vazia", "tour casa popular", "casa pronta para morar tour", "tour casa nova simples". Foram 194 links.
+- TikTok /discover, rodada 2, 6 termos: "vistoria casa nova", "entrega das chaves", "tour casa terrea vazia", "casa recem construida tour", "minha casa nova vazia", "casa nova pronta vazia". Foram 143 links.
+- No TikTok, 90% veio de lixo: receita, desenho, música, futebol. Casa simples quase sempre vem com legenda, preço, telefone ou com a dona aparecendo.
+- Meta, 5 termos, 197 vídeos: a URL da biblioteca só entrega 360p, o que não serve para 60 s.
+- YouTube Shorts, 5 termos: só 4 vídeos em pé, e 1 foi usado.

@@ -10,6 +10,8 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **09/12/2026, tarde (Ana Carolina, pelo CRM):** "capite vídeos mais simples, casas sem mobília, parecidos com o vídeo 30". O que muda: lote 31 a 37 de casa vazia e simples no mesmo padrão de Natal (branco e preto, sem áudio), entradas de 15 a 28 mil (escala da Ana, aguarda OK do Samuel). [[2026-12-09-ana-casas-simples/ENTREGA]]
+
 - **09/12/2026 (Ana Carolina, pelo CRM):** "crie vídeos nos mesmos padrões e com detalhes imagem de natal" e depois "10 vídeos". O que muda: 10 Reels de casa de 60 s no padrão do lote de 07/12 (branco e preto, letras pequenas, sem áudio), com luzinhas, neve, azevinho e laço de Natal, nos números 21 a 30. Valores na escala da Ana (15 a 50 mil), aguardando o OK do Samuel. [[2026-12-09-ana-casas-natal/ENTREGA]]
 
 - **08/12/2026 (Rayane, pelo CRM):** pediu "uma sequência de anúncios imobiliários com temática de Natal" (casa própria como presente de Natal), em azul e branco, com Natal "discreto e elegante", "Não coloque pessoas, marcas ou logotipos de terceiros", "Não utilize informações inventadas", com os valores em "Entrada: R$ [VALOR] / Parcelas: R$ [VALOR]". **O link de referência não chegou.** Arte estática, então foi feita pelo Codex (decisão de 07/12). Nos valores entraram os dela de 06/12 ("a partir de R$ 18.000" e "a partir de R$ 890"), que estão fora da tabela e **aguardam OK do Samuel**. Pasta: `10-Trabalho/2026-12-08-rayane-natal/`.
