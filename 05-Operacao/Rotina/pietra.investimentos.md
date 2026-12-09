@@ -147,6 +147,26 @@ Pietra: "A partir de agora iremos separar assim 'quero x quantidade de videos de
   - **Sem placa, pessoa, mão ou logo/plaqueta de loja.**
   - **Duração (09/12, a partir do 2º lote):** "vídeos um pouco mais longos, cerca de 25,30,40 segundos". O 1º lote tinha de 7 a 12 s. Use fontes longas (30 s ou mais de carro limpo) ou junte 2 vídeos do mesmo carro.
   - **Entrega:** editados e originais em `[[anexo:]]`, mais a **legenda completa de cada vídeo** no chat ("Quero também que você me encaminha a legenda de cada um deles!").
+  - **Legenda de carro (Pietra, 09/12):** "não gostei das legendas! irei te encaminhar um exemplo para seguir nos proximos [...] voce pode aprimorar e deixar melhor e mais atrativo". O modelo dela:
+    ```
+    Toyota Hilux SRX Plus 2024 | 2.8 Turbodiesel 4x4 Automática 🛻
+
+    Entrada de R$ 70.239 + parcelas de R$ 3.757.
+
+    Funciona assim: pela carta de crédito, você dá a entrada e parcela o restante em valores que cabem no seu mês.
+
+    📍 Vitória da Conquista e região
+    📲 Quer saber como funciona? Me chama no WhatsApp pelo link da bio!
+
+    #seucarro #cartadecredito #carroproprio #veiculos #vitoriadaconquista
+    Vídeo ilustrativo.
+    ```
+    Siga essa ordem. Pode melhorar assim:
+    - abra com uma frase de gancho;
+    - inclua 2 ou 3 destaques do carro, só os que estão no anúncio de origem;
+    - nada de aviso jurídico longo, nada de "sem juros" e nada de promessa de contemplação;
+    - as hashtags são as dela, mais 1 ou 2 do modelo;
+    - termine com "Vídeo ilustrativo.".
 
 ## Lotes
 | data | pasta | quantos | obs |
