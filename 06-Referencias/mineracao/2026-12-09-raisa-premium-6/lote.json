@@ -1,0 +1,162 @@
+[
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/amarok2.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/01-amarok-v6-extreme.mp4",
+  "modelo": "VW Amarok V6 Extreme",
+  "valor": 279000,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 50.587",
+   "Parcelas de R$ 3.889"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/s10t.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/02-s10.mp4",
+  "modelo": "Chevrolet S10",
+  "valor": 290000,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 61.386",
+   "Parcelas de R$ 3.898"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/hiltd2.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/03-hilux-srv.mp4",
+  "modelo": "Toyota Hilux SRV",
+  "valor": 209900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 41.099",
+   "Parcelas de R$ 2.957"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/ramt.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/04-ram-1500.mp4",
+  "modelo": "RAM 1500",
+  "valor": 369900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 85.979",
+   "Parcelas de R$ 4.860"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/nivus.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/05-nivus-highline.mp4",
+  "modelo": "VW Nivus Highline",
+  "valor": 114900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 34.627",
+   "Parcelas de R$ 1.435"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/sw4t2.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/06-sw4-diamond.mp4",
+  "modelo": "Toyota SW4 Diamond",
+  "valor": 300000,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 63.659",
+   "Parcelas de R$ 4.042"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/torot.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/07-toro-volcano.mp4",
+  "modelo": "Fiat Toro Volcano",
+  "valor": 129900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 37.775",
+   "Parcelas de R$ 1.565"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/tiggo.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/08-tiggo-7-pro.mp4",
+  "modelo": "Caoa Chery Tiggo 7 Pro",
+  "valor": 130000,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 33.840",
+   "Parcelas de R$ 1.628"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/cct.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/09-corolla-cross-xrx.mp4",
+  "modelo": "Toyota Corolla Cross XRX",
+  "valor": 185000,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 44.224",
+   "Parcelas de R$ 2.365"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/clips/rrst.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-raisa-premium-6/editados/10-range-rover-sport.mp4",
+  "modelo": "Range Rover Sport",
+  "valor": 379980,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 85.782",
+   "Parcelas de R$ 5.134"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ]
+ }
+]
