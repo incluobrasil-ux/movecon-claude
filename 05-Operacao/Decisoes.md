@@ -182,3 +182,4 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 | 21/10 22h42 | SDR continua com a voz real do Samuel (não o clone) | [[Atendimento]] |
 | 21/10 | Vídeos ilustrativos de terceiros liberados, com "vídeo ilustrativo" na legenda | [[Regras de ouro]] |
 | 21/10 23h06 | Verba de tráfego R$ 40/dia; raio de 300 km de Vitória da Conquista | [[Perfil-do-operador]] |
+| 09/12 | Pietra (CRM): pedidos separados em "x vídeos de casa" (@pietra.investimentos) e "x vídeos de carro" (Haíra Veículos). Nos de carro, valores pela tabela da @raisa_consorcio ("tem que seguir a mesma tabela que segue o perfil de raisa_consorcio"), WhatsApp (77) 98125-5017 e vídeos de 25 a 40 s a partir do próximo lote | [[pietra.investimentos]] |

@@ -136,6 +136,18 @@ Vídeo ilustrativo.
 4. Entregue pelo chat: os originais e os editados, cada um com `[[anexo: ...]]`, mais as legendas no texto.
 5. Registre em [[Ja minerado]], `selecao.json` na pasta do dia e `banco_brutos.py atualizar`.
 
+## Dois tipos de pedido: casa e carro (Pietra, 09/12/2026)
+Pietra: "A partir de agora iremos separar assim 'quero x quantidade de videos de casa' e 'x quantidade de vídeos de carro'".
+- **"vídeos de casa"**: siga tudo o que está acima (modelo cartão menor, tabelas de imóvel, parcela de até R$ 1.400, @pietra.investimentos).
+- **"vídeos de carro"**: são anúncios de picape ou carro para a **Haíra Veículos**. O modelo é o lote `10-Trabalho/2026-12-09-haira-veiculos/`, com a ferramenta `editar_haira.py` e o `lote.json`.
+  - **Visual:** uma paleta por vídeo (rosa, azul, roxo, verde, lilás, laranja, goiaba, vermelho, verde-água...), sem repetir no lote. A chamada e o modelo entram em movimento, o cartão "CONDIÇÕES ESPECIAIS" sobe e há transições entre as cenas.
+  - **Rodapé fixo em todos os vídeos:** "Instagram: @haira.veiculos" e "WhatsApp: (77) 98125-5017". Ela escreveu "(77) 998125-5017"; o certo é com um 9 só ("vc fez o correto!").
+  - **Valores:** "tem que seguir a mesma tabela que segue o perfil de raisa_consorcio". É a tabela Alpha 4659 (HP1). Entrada = 1ª parcela + lance da carta; parcela = cheia × (1 − lance). Use `2026-12-07-raisa-premium/contas_lance.py <lance> <preço>`, sobre o preço do anúncio real, e veja [[Reels premium Raisa]].
+  - **Dados do carro:** ano, versão e motor só do anúncio de origem. Se faltar, deixe "a preencher".
+  - **Sem placa, pessoa, mão ou logo/plaqueta de loja.**
+  - **Duração (09/12, a partir do 2º lote):** "vídeos um pouco mais longos, cerca de 25,30,40 segundos". O 1º lote tinha de 7 a 12 s. Use fontes longas (30 s ou mais de carro limpo) ou junte 2 vídeos do mesmo carro.
+  - **Entrega:** editados e originais em `[[anexo:]]`, mais a **legenda completa de cada vídeo** no chat ("Quero também que você me encaminha a legenda de cada um deles!").
+
 ## Lotes
 | data | pasta | quantos | obs |
 |---|---|---|---|
