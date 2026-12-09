@@ -33,7 +33,7 @@ Igual à v3 de 05/12, mais o telefone e sem a quantidade de parcelas (07/12):
     - frase e faixa da cidade um pouco menores;
     - o centro da tela fica livre para a casa aparecer;
     - os trechos escolhidos mostram mais detalhes da casa (acabamento, cozinha, banheiro, área externa), não só paredes.
-    Antes de renderizar o lote, mande uma prévia ao lado do modelo atual. A ferramenta do lote de 09/12 (`10-Trabalho/2026-12-09-pietra-rotina-3e/editar_rotina.py`) ainda está com o cartão grande.
+    Pietra respondeu: "não precisa por na tela os detalhes que tem da casa! apenas esses ajustes que você falou ja esta bom" (nada de lista de cômodos na tela). **Feito a partir do lote 3f de 09/12.** A ferramenta com o cartão menor é `10-Trabalho/2026-12-09-pietra-rotina-3f/editar_rotina.py`: use essa daqui em diante.
 - **Ferramenta (só neste PC):** `10-Trabalho/2026-12-08-pietra-modelo-cartao/editar_rotina.py` (modelo cartão + edição nova; antes: `10-Trabalho/2026-12-08-pietra-rotina-3d/editar_rotina.py`) (edição nova; a antiga era `10-Trabalho/2026-12-07-pietra-rotina-5/editar_rotina.py`). Copie a pasta para `10-Trabalho/AAAA-MM-DD-pietra-rotina/` e troque a lista `CASAS`. A conferência é o `conferir.py` da mesma pasta.
 
 ## Valores: a escada da conta
@@ -80,7 +80,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | tabela | crédito da carta | Entrada | Parcela | já saiu? |
 |---|---|---|---|---|
 | 4068 (MOVECON 3) | R$ 141.058,96 | R$ 9.995 | R$ 1.053 | sim (09/12) |
-| 4068 (MOVECON 3) | R$ 146.701,32 | R$ 10.395 | R$ 1.095 | |
+| 4068 (MOVECON 3) | R$ 146.701,32 | R$ 10.395 | R$ 1.095 | sim (09/12) |
 | 4068 (MOVECON 3) | R$ 152.343,68 | R$ 10.795 | R$ 1.137 | |
 | 4068 (MOVECON 3) | R$ 157.986,04 | R$ 11.194 | R$ 1.179 | sim (08/12) |
 | 4068 (MOVECON 3) | R$ 163.628,39 | R$ 11.594 | R$ 1.221 | sim (09/12) |
@@ -89,7 +89,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4068 (MOVECON 3) | R$ 180.555,47 | R$ 12.794 | R$ 1.348 | |
 | 4068 (MOVECON 3) | R$ 186.197,83 | R$ 13.193 | R$ 1.390 | |
 | 4064 (MOVECON 4) | R$ 141.058,96 | R$ 10.677 | R$ 1.049 | sim (08/12) |
-| 4064 (MOVECON 4) | R$ 152.343,68 | R$ 11.532 | R$ 1.133 | |
+| 4064 (MOVECON 4) | R$ 152.343,68 | R$ 11.532 | R$ 1.133 | sim (09/12) |
 | 4064 (MOVECON 4) | R$ 163.628,39 | R$ 12.386 | R$ 1.217 | sim (09/12) |
 | 4064 (MOVECON 4) | R$ 174.913,11 | R$ 13.240 | R$ 1.301 | sim (08/12) |
 | 4064 (MOVECON 4) | R$ 185.360,00 | R$ 14.031 | R$ 1.378 | |
@@ -104,7 +104,7 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4056 (MOVECON 6) | R$ 174.913,11 | R$ 15.982 | R$ 1.285 | sim (09/12) |
 | 4056 (MOVECON 6) | R$ 180.555,47 | R$ 16.497 | R$ 1.327 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 185.360,00 | R$ 16.936 | R$ 1.362 | |
-| 4052 (MOVECON 7) | R$ 141.058,96 | R$ 14.274 | R$ 1.219 | |
+| 4052 (MOVECON 7) | R$ 141.058,96 | R$ 14.274 | R$ 1.219 | sim (09/12) |
 | 4052 (MOVECON 7) | R$ 146.701,32 | R$ 14.845 | R$ 1.268 | sim (08/12) |
 | 4052 (MOVECON 7) | R$ 152.343,68 | R$ 15.416 | R$ 1.317 | sim (09/12) |
 | 4052 (MOVECON 7) | R$ 157.986,04 | R$ 15.986 | R$ 1.365 | |
@@ -151,3 +151,4 @@ Vídeo ilustrativo.
 | 08/12 | `10-Trabalho/2026-12-08-pietra-rotina-2e/editados` | 2 | 1º lote no modelo cartão (roxo, petróleo) com a edição em trechos; 4064 10.677/1.049 e 4056 14.951/1.202 |
 | 09/12 | `10-Trabalho/2026-12-09-pietra-rotina-5c/editados` | 5 | modelo cartão (verde, vinho, marinho, terracota, rosa) com a edição em trechos; 9.995/1.053, 12.386/1.217, 13.625/1.166, 15.416/1.317, 15.982/1.285 |
 | 09/12 | `10-Trabalho/2026-12-09-pietra-rotina-3e/editados` | 3 | modelo cartão (roxo, petróleo, grafite); 12.889/1.037, 11.594/1.221, 15.571/1.332 |
+| 09/12 | `10-Trabalho/2026-12-09-pietra-rotina-3f/editados` | 3 | 1º lote com o cartão menor (verde, vinho, marinho); 10.395/1.095, 11.532/1.133, 14.274/1.219 |
