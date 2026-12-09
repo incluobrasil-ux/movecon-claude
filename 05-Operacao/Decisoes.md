@@ -10,6 +10,7 @@ Fonte das decisões até 19/11/2026: `_arquivo-grok/movecon/ceo/tarefas.md`, `_a
 
 ## Dezembro de 2026
 
+- **09/12/2026, noite (Ana Carolina, pelo CRM):** "Não gostei do vídeo 31, pegue outro vídeo de uma casa nova germinada". O que muda: o 31 foi refeito com casa geminada nova e vazia (YouTube kBxZuObqYmY), com os mesmos valores. [[2026-12-09-ana-casas-simples/ENTREGA]]
 - **09/12/2026, noite (Ana Carolina, pelo CRM):** "5 videos". O que muda: mais 5 de casa simples vazia com Natal (38 a 42), mesmo padrão, entradas de 15 a 22 mil (escala da Ana, aguarda OK do Samuel). [[2026-12-09-ana-casas-simples/ENTREGA]]
 - **09/12/2026, tarde (Ana Carolina, pelo CRM):** "capite vídeos mais simples, casas sem mobília, parecidos com o vídeo 30". O que muda: lote 31 a 37 de casa vazia e simples no mesmo padrão de Natal (branco e preto, sem áudio), entradas de 15 a 28 mil (escala da Ana, aguarda OK do Samuel). [[2026-12-09-ana-casas-simples/ENTREGA]]
 

@@ -2,7 +2,7 @@
 
 ## 31
 🎄 Casa nova pra começar 2027!
-Casa simples e vazia, pronta para receber os seus móveis: sala, cozinha, quartos e banheiro.
+Casa geminada nova e vazia, pronta para receber os seus móveis: sala, quartos, banheiro, churrasqueira e quintal com grama.
 ✅ Entrada de R$ 15.000
 ✅ Parcelas de R$ 700
 ✅ Negativado também participa

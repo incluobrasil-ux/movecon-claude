@@ -30,7 +30,8 @@ YT = T.parent / "2026-12-05-rayane-tiktok-casas" / "originais-yt"
 # (nº, origem, início, fim, frase, entrada, parcela, benefício, filtro na origem) — preenchido depois da conferência
 LOTE = [
     # 09/12 tarde, Ana: "capite vídeos mais simples, casas sem mobília, parecidos com o vídeo 30"
-    ("31", P1 / "7685387329111854356.mp4", 5.0, 47.0, "Casa Nova pra Começar 2027", 15000, 700, "Negativado também participa", ""),
+    # 31 antigo (Ana não gostou, 09/12): P1/7685387329111854356 5-47 s. Trocado por casa geminada nova:
+    ("31", T / "r4" / "yt" / "y-kBxZuObqYmY.mp4", 0.0, 60.0, "Casa Nova pra Começar 2027", 15000, 700, "Negativado também participa", ""),
     ("32", P1 / "7374723526085070086.mp4", 0.3, 40.0, "Seu Natal no que é Seu", 18000, 750, "Aprovação para autônomos", ""),
     ("33", P2 / "7707336179892407604.mp4", 8.5, 52.0, "Saia do Aluguel Neste Natal", 20000, 850, "Score baixo não é problema", ""),
     ("34", P1 / "7704409664800296193.mp4", 0.0, 33.0, "Casa Simples, Sonho Grande", 22000, 900, "Negocie a sua parcela", ""),

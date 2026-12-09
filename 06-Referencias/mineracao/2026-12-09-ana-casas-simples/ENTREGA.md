@@ -40,3 +40,9 @@ Pedido da Ana: "5 videos" (mais 5 de casa simples sem mobília, mesmo padrão de
 - 42: TikTok 7328580292178873606, 5,5-62 s, 15.000/700, Parcela que cabe no bolso (o preço escrito no começo ficou de fora)
 Valores na escala da Ana; aguardam o OK do Samuel. Legendas em `legendas.md`.
 Busca: rodada 3 do TikTok /discover (397 links somando os termos novos, a rodada 2 e os links de Natal). Rendeu 5 casas limpas em cerca de 260 vídeos baixados.
+
+## Troca do 31 (09/12 noite)
+Ana: "Não gostei do vídeo 31, pegue outro vídeo de uma casa nova germinada".
+- O 31 novo usa uma casa geminada nova e vazia do YouTube (kBxZuObqYmY, "Casa geminada de 80 m²"), trecho 0-60 s. O vídeo original é deitado; o corte vertical no centro tira a marca LUIZIMÓVEIS, que fica no canto, e o cartão final dela ficou de fora do trecho.
+- Os valores não mudaram: 15.000/700, Negativado também participa. O 31 antigo foi para `substituidos/`.
+- Busca: TikTok /discover com 11 termos de "casa geminada" (260 links). Veio quase só vídeo aleatório: o /discover não acha "geminada". O YouTube (yt-dlp ytsearch, 4 termos) deu 18 vídeos; todos deitados, 1 limpo.
