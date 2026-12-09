@@ -28,6 +28,12 @@ Igual à v3 de 05/12, mais o telefone e sem a quantidade de parcelas (07/12):
   - cartão "CONDIÇÕES DE PAGAMENTO": faixa escura no alto, "ENTRADA DE" na metade branca e "PARCELAS DE" na metade colorida, com letra branca;
   - faixa do telefone na cor escura e o @ pequeno embaixo.
   Cada vídeo do lote usa uma cor diferente (verde, vinho, marinho, roxo, petróleo, terracota, rosa, grafite; `CORES_CARTAO`). Prévias e ferramenta em `10-Trabalho/2026-12-08-pietra-modelo-cartao/`.
+  - **Cartão menor (Pietra, 09/12, para o próximo comando):** "quero que mostre mais detalhes da casa a condição acaba ficando muito grande quero que ela seja um destaque mas que não fique tão grande". No próximo lote:
+    - o cartão "CONDIÇÕES DE PAGAMENTO" fica cerca de 30% menor (altura e letras), mais embaixo, perto do telefone, e continua em destaque, com cor e valor em negrito;
+    - frase e faixa da cidade um pouco menores;
+    - o centro da tela fica livre para a casa aparecer;
+    - os trechos escolhidos mostram mais detalhes da casa (acabamento, cozinha, banheiro, área externa), não só paredes.
+    Antes de renderizar o lote, mande uma prévia ao lado do modelo atual. A ferramenta do lote de 09/12 (`10-Trabalho/2026-12-09-pietra-rotina-3e/editar_rotina.py`) ainda está com o cartão grande.
 - **Ferramenta (só neste PC):** `10-Trabalho/2026-12-08-pietra-modelo-cartao/editar_rotina.py` (modelo cartão + edição nova; antes: `10-Trabalho/2026-12-08-pietra-rotina-3d/editar_rotina.py`) (edição nova; a antiga era `10-Trabalho/2026-12-07-pietra-rotina-5/editar_rotina.py`). Copie a pasta para `10-Trabalho/AAAA-MM-DD-pietra-rotina/` e troque a lista `CASAS`. A conferência é o `conferir.py` da mesma pasta.
 
 ## Valores: a escada da conta
