@@ -140,7 +140,15 @@ Vídeo ilustrativo.
 Pietra: "A partir de agora iremos separar assim 'quero x quantidade de videos de casa' e 'x quantidade de vídeos de carro'".
 - **"vídeos de casa"**: siga tudo o que está acima (modelo cartão menor, tabelas de imóvel, parcela de até R$ 1.400, @pietra.investimentos).
 - **"vídeos de carro"**: são anúncios de picape ou carro para a **Haíra Veículos**. O modelo é o lote `10-Trabalho/2026-12-09-haira-veiculos/`, com a ferramenta `editar_haira.py` e o `lote.json`.
-  - **Visual:** uma paleta por vídeo (rosa, azul, roxo, verde, lilás, laranja, goiaba, vermelho, verde-água...), sem repetir no lote. A chamada e o modelo entram em movimento, o cartão "CONDIÇÕES ESPECIAIS" sobe e há transições entre as cenas.
+  - **Visual (até 10/12, lotes 01-17):** uma paleta por vídeo (rosa, azul, roxo, verde, lilás, laranja, goiaba, vermelho, verde-água...), sem repetir no lote. A chamada e o modelo entram em movimento, o cartão "CONDIÇÕES ESPECIAIS" sobe e há transições entre as cenas.
+  - **Modelo simples (Pietra, 10/12, vale daqui em diante):** "nesse print tem um modelo no qual estou percebendo que tem viralizado mais, no designer mais simples, tambem podemos variar em colocar os valores na parte inferior em alguns e alterar as cores, mas manter algo mais limpo no designer". O print era um Reel da @raisa_consorcio (Civic Touring 2019). Ficou assim:
+    - duas caixas brancas, "Entrada de R$ X" e "Parcelas de R$ Y", em letra preta grossa, com um colchete fino na cor do vídeo;
+    - etiqueta preta com o carro (ex.: "Honda Civic Touring 2019") e etiqueta preta com @haira.veiculos;
+    - chamada branca grossa "FALE DIRETO NO WHATSAPP" e "(77) 98125-5017";
+    - em uns vídeos o bloco fica no alto (como no print), em outros embaixo; a cor do colchete muda a cada vídeo, e o valor pode vir na cor (estilos claro, cor e escuro);
+    - sem cartão, faixa, chamada colorida nem animação; trechos com fundido curto.
+    - Ferramenta: `10-Trabalho/2026-12-10-haira-simples/editar_simples.py lote.json`.
+  - **Carros que ela quer ver (10/12):** Civic, Nivus, Range Rover, BYD, Fiat Toro, SW4 e Corolla (além das picapes).
   - **Rodapé fixo em todos os vídeos:** "Instagram: @haira.veiculos" e "WhatsApp: (77) 98125-5017". Ela escreveu "(77) 998125-5017"; o certo é com um 9 só ("vc fez o correto!").
   - **Valores:** "tem que seguir a mesma tabela que segue o perfil de raisa_consorcio". É a tabela Alpha 4659 (HP1). Entrada = 1ª parcela + lance da carta; parcela = cheia × (1 − lance). Use `2026-12-07-raisa-premium/contas_lance.py <lance> <preço>`, sobre o preço do anúncio real, e veja [[Reels premium Raisa]].
   - **Dados do carro:** ano, versão e motor só do anúncio de origem. Se faltar, deixe "a preencher".
