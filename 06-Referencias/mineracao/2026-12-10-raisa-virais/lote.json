@@ -1,0 +1,87 @@
+[
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/clips/civt.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/editados/01-civic-touring.mp4",
+  "modelo": "Honda Civic Touring 2017",
+  "valor": 132900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 23.900",
+   "Parcelas de R$ 1.196"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ],
+  "fonte_preco": "New Boss, Meta 4608253252786141"
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/clips/cort.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/editados/02-corolla-xei.mp4",
+  "modelo": "Toyota Corolla XEi 2023",
+  "valor": 126900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 22.800",
+   "Parcelas de R$ 1.142"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ],
+  "fonte_preco": "Heltin Veículos 2, Meta 1182625758042297"
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/clips/dolt2.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/editados/03-byd-dolphin-mini.mp4",
+  "modelo": "BYD Dolphin Mini GS 2027",
+  "valor": 119990,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 21.600",
+   "Parcelas de R$ 1.080"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ],
+  "fonte_preco": "704 Veículos, Meta 2099950323973163"
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/clips/song.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/editados/04-byd-song-pro.mp4",
+  "modelo": "BYD Song Pro 2025",
+  "valor": 149900,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 27.000",
+   "Parcelas de R$ 1.349"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ],
+  "fonte_preco": "Kleiton Veículos, Meta 2710887192693343"
+ },
+ {
+  "arquivo": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/clips/c3t7.mp4",
+  "saida": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-raisa-virais/editados/05-citroen-c3.mp4",
+  "modelo": "Citroën C3 You! Turbo 2026",
+  "valor": 103898,
+  "musica": "app",
+  "max_s": 20,
+  "parcela_vermelha": false,
+  "pilulas": [
+   "Entrada de R$ 20.550",
+   "Parcelas de R$ 1.478"
+  ],
+  "cta": [
+   "Chama no link da bio!!!"
+  ],
+  "fonte_preco": "@cesardias_peugeotcitroen (TikTok 7556663515075857672), R$ 103.897,99"
+ }
+]
