@@ -1,0 +1,1032 @@
+[
+ {
+  "n": "01",
+  "slug": "amarok-highline-v6-2023",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-haira-veiculos/novos/2254330788831519.mp4",
+  "modelo": "VW Amarok Highline V6",
+  "ano": "2023 • 3.0 V6 Turbo Diesel",
+  "linha2": "2023 • 3.0 V6 Turbo Diesel • Automática",
+  "preco": 179900,
+  "entrada": 53514,
+  "parcela": 2218,
+  "lance": 0.25,
+  "paleta": "rosa_roxo",
+  "padrao": "circulos",
+  "chamada": "Olha essa oportunidade!",
+  "yc": 0.6,
+  "capa": [
+   16.0,
+   18.0
+  ],
+  "trechos": [
+   [
+    16,
+    20,
+    0.8
+   ],
+   [
+    20.5,
+    24,
+    0.8,
+    1.0,
+    0.66
+   ],
+   [
+    30.5,
+    36.5,
+    0.8
+   ],
+   [
+    37,
+    44.5,
+    0.8
+   ],
+   [
+    55.5,
+    62,
+    0.8
+   ],
+   [
+    63,
+    68,
+    0.8
+   ],
+   [
+    68,
+    70,
+    0.8
+   ]
+  ],
+  "ficha": [
+   76.0,
+   79.5
+  ],
+  "destaques": [
+   "Motor 3.0 V6 Turbo Diesel",
+   "Câmbio automático",
+   "Apenas 77 mil km rodados",
+   "Documentação e revisões em dia"
+  ],
+  "ficha_itens": [
+   "Ano 2023",
+   "Highline V6 3.0 Turbo Diesel",
+   "Câmbio automático",
+   "77.000 km rodados",
+   "Documentação e revisões em dia"
+  ],
+  "origem": "Meta 2254330788831519 (MM Veículos Divinópolis), R$ 179.900"
+ },
+ {
+  "n": "02",
+  "slug": "hilux-srx-plus-2025",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-haira-veiculos/novos/1633516438307618.mp4",
+  "modelo": "Toyota Hilux SRX Plus",
+  "ano": "2025 • 2.8 Diesel 4x4",
+  "linha2": "2025 • 2.8 Diesel 4x4 • Cinza",
+  "preco": 289900,
+  "entrada": 84994,
+  "parcela": 3522,
+  "lance": 0.25,
+  "paleta": "azul_verdeagua",
+  "padrao": "listras",
+  "chamada": "Que tal tirar sua caminhonete dos sonhos do papel?",
+  "yc": 0.42,
+  "capa": [
+   20.0,
+   22.0
+  ],
+  "trechos": [
+   [
+    13,
+    15.5,
+    0.75
+   ],
+   [
+    16,
+    18,
+    0.75
+   ],
+   [
+    20,
+    24.5,
+    0.75
+   ],
+   [
+    25,
+    28.5,
+    0.75
+   ],
+   [
+    35,
+    37,
+    0.75
+   ],
+   [
+    38,
+    39.5,
+    0.75
+   ],
+   [
+    42,
+    47,
+    0.75
+   ],
+   [
+    47,
+    55,
+    0.75
+   ],
+   [
+    55,
+    57,
+    0.75
+   ]
+  ],
+  "ficha": [
+   22.5,
+   24.0
+  ],
+  "destaques": [
+   "Motor 2.8 Diesel",
+   "Tração 4x4",
+   "Apenas 31 mil km rodados",
+   "Versão mais completa da Hilux"
+  ],
+  "ficha_itens": [
+   "Ano 2025",
+   "SRX Plus 2.8 Diesel 4x4",
+   "Cor cinza",
+   "31 mil km rodados"
+  ],
+  "origem": "Meta 1633516438307618 (Febeal Motors), R$ 289.900"
+ },
+ {
+  "n": "03",
+  "slug": "strada-ranch-2026",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-haira-veiculos/novos/2253796355438524.mp4",
+  "modelo": "Fiat Strada Ranch",
+  "ano": "2026 • 1.0 Turbo 200 Flex",
+  "linha2": "2026 • 1.0 Turbo 200 • Automática CVT",
+  "preco": 133900,
+  "entrada": 36617,
+  "parcela": 1674,
+  "lance": 0.23,
+  "paleta": "laranja_goiaba",
+  "padrao": "bolinhas",
+  "chamada": "Seu próximo carro pode estar aqui!",
+  "yc": 0.5,
+  "capa": [
+   26.0,
+   28.0
+  ],
+  "trechos": [
+   [
+    2.5,
+    5.5,
+    0.75,
+    1.7,
+    0.55,
+    0.29
+   ],
+   [
+    25.6,
+    28,
+    0.75,
+    1.0,
+    0.42
+   ],
+   [
+    31,
+    32.6,
+    0.75
+   ],
+   [
+    34,
+    36.6,
+    0.75
+   ],
+   [
+    47.2,
+    49.6,
+    0.75
+   ],
+   [
+    68.5,
+    75,
+    0.75
+   ],
+   [
+    75,
+    77.5,
+    0.75
+   ],
+   [
+    81.5,
+    83.2,
+    0.75
+   ],
+   [
+    86.8,
+    89.5,
+    0.75
+   ],
+   [
+    94,
+    98.5,
+    0.75
+   ]
+  ],
+  "ficha": [
+   69.0,
+   72.0
+  ],
+  "destaques": [
+   "Único dono",
+   "Apenas 14 mil km rodados",
+   "Garantia de fábrica ativa",
+   "Multimídia com Android Auto e CarPlay",
+   "Carregador de celular por indução"
+  ],
+  "ficha_itens": [
+   "Ano 2026, cabine dupla",
+   "Motor 1.0 Turbo 200 Flex, até 130 cv",
+   "Câmbio automático CVT",
+   "Painel digital e ar digital",
+   "Câmera de ré"
+  ],
+  "origem": "Meta 2253796355438524 (Bona Motors), R$ 133.900"
+ },
+ {
+  "n": "04",
+  "slug": "s10-ltz-flex-2020",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-haira-veiculos/novos/3750401411765757.mp4",
+  "modelo": "Chevrolet S10 LTZ",
+  "ano": "2020 • 2.5 Flex 4x4",
+  "linha2": "2020 • 2.5 Flex 4x4 • Automática",
+  "preco": 145900,
+  "entrada": 42497,
+  "parcela": 1761,
+  "lance": 0.25,
+  "paleta": "verde_lilas",
+  "padrao": "listras",
+  "chamada": "Uma oportunidade dessas merece sua atenção!",
+  "yc": 0.5,
+  "capa": [
+   20.0,
+   22.0
+  ],
+  "trechos": [
+   [
+    19,
+    24,
+    0.6
+   ],
+   [
+    24,
+    25.3,
+    0.6
+   ],
+   [
+    26,
+    34,
+    0.6
+   ],
+   [
+    34,
+    36,
+    0.6
+   ],
+   [
+    37,
+    38.5,
+    0.6
+   ],
+   [
+    46,
+    50,
+    0.6
+   ]
+  ],
+  "ficha": [
+   27.0,
+   30.0
+  ],
+  "destaques": [
+   "Motor 2.5 Flex",
+   "Tração 4x4",
+   "Câmbio automático",
+   "4 pneus novos",
+   "Rodas da LTZ 2025"
+  ],
+  "ficha_itens": [
+   "Ano 2020",
+   "LTZ 2.5 Flex 4x4",
+   "Câmbio automático",
+   "4 pneus novos",
+   "Caminhonete sem detalhes"
+  ],
+  "origem": "Meta 3750401411765757 (RBR Veículos), R$ 145.900"
+ },
+ {
+  "n": "05",
+  "slug": "saveiro-extreme-2024",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-haira-veiculos/novos/2026492334722539.mp4",
+  "modelo": "VW Saveiro Extreme",
+  "ano": "2024 • 1.6 Cabine Dupla",
+  "linha2": "2024 • 1.6 Flex • Cabine Dupla",
+  "preco": 105900,
+  "entrada": 31479,
+  "parcela": 1304,
+  "lance": 0.25,
+  "paleta": "verdeagua_rosa",
+  "padrao": "circulos",
+  "chamada": "Olha essa Saveiro!",
+  "yc": 0.55,
+  "capa": [
+   14.0,
+   16.0
+  ],
+  "trechos": [
+   [
+    9,
+    10.5,
+    0.6
+   ],
+   [
+    12,
+    20,
+    0.6
+   ],
+   [
+    20.5,
+    25,
+    0.6
+   ],
+   [
+    26,
+    27.8,
+    0.6
+   ],
+   [
+    28,
+    29.6,
+    0.6
+   ],
+   [
+    31,
+    32.8,
+    0.6
+   ],
+   [
+    33,
+    36,
+    0.6
+   ]
+  ],
+  "ficha": [
+   33.0,
+   35.0
+  ],
+  "destaques": [
+   "Versão topo de linha da Saveiro",
+   "Apenas 49.500 km rodados",
+   "Direção elétrica",
+   "Cabine dupla"
+  ],
+  "ficha_itens": [
+   "Ano 2024, cor branca",
+   "Extreme 1.6 Flex",
+   "Câmbio manual",
+   "Cabine dupla, veículo completo",
+   "49.500 km rodados"
+  ],
+  "origem": "Meta 2026492334722539 (Déio Automóveis), R$ 105.900"
+ },
+ {
+  "n": "06",
+  "slug": "amarok-v6-extreme-2021",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-09-haira-veiculos/novos/1618937979769579.mp4",
+  "modelo": "VW Amarok V6 Extreme",
+  "ano": "2021 • 3.0 V6 Turbo Diesel",
+  "linha2": "2021 • 3.0 V6 Diesel 4x4 • Automática",
+  "preco": 173800,
+  "entrada": 50367,
+  "parcela": 2087,
+  "lance": 0.25,
+  "paleta": "roxo_laranja",
+  "padrao": "bolinhas",
+  "chamada": "Seu próximo carro pode estar aqui!",
+  "yc": 0.55,
+  "capa": [
+   10.0,
+   12.0
+  ],
+  "trechos": [
+   [
+    6.5,
+    9.5,
+    0.6
+   ],
+   [
+    10,
+    14,
+    0.6
+   ],
+   [
+    14,
+    15.8,
+    0.6
+   ],
+   [
+    18,
+    24,
+    0.6
+   ],
+   [
+    24.5,
+    30,
+    0.6
+   ],
+   [
+    31.5,
+    34.5,
+    0.6
+   ]
+  ],
+  "ficha": [
+   26.0,
+   28.0
+  ],
+  "destaques": [
+   "Motor 3.0 V6 Turbo Diesel",
+   "Tração 4x4",
+   "Bancos em couro com ajustes elétricos",
+   "Pneus Xbri Brutus T/A de letra branca",
+   "Estribos laterais"
+  ],
+  "ficha_itens": [
+   "Ano/modelo 2021/2021",
+   "Highline CD 3.0 V6, versão Extreme",
+   "Câmbio automático, 4x4",
+   "128 mil km rodados",
+   "Central multimídia"
+  ],
+  "origem": "Meta 1618937979769579 (Taubaté Automóveis), R$ 173.800"
+ },
+ {
+  "n": "07",
+  "slug": "ram-1500-limited-2024",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-ana-autos/novos/1071251109314311.mp4",
+  "modelo": "RAM 1500 Limited",
+  "ano": "2024 • 5.7 V8 HEMI",
+  "linha2": "2024 • 5.7 V8 HEMI • Night Edition",
+  "preco": 409800,
+  "entrada": 118047,
+  "parcela": 4892,
+  "lance": 0.25,
+  "paleta": "vermelho_amarelo",
+  "padrao": "listras",
+  "chamada": "Olha essa RAM!",
+  "yc": 0.55,
+  "capa": [
+   90.0,
+   92.0
+  ],
+  "trechos": [
+   [
+    9.5,
+    11,
+    0.75
+   ],
+   [
+    14.5,
+    17.5,
+    0.75
+   ],
+   [
+    23,
+    28,
+    0.75
+   ],
+   [
+    35.5,
+    38.5,
+    0.75
+   ],
+   [
+    56,
+    59,
+    0.75
+   ],
+   [
+    60.5,
+    64.5,
+    0.75
+   ],
+   [
+    66.5,
+    69.5,
+    0.75
+   ],
+   [
+    70,
+    73,
+    0.75
+   ],
+   [
+    111,
+    116,
+    0.75
+   ],
+   [
+    86,
+    88,
+    0.75
+   ]
+  ],
+  "ficha": [
+   60.0,
+   62.0
+  ],
+  "destaques": [
+   "Motor 5.7 V8 HEMI",
+   "Pack Black Night Edition",
+   "Suspensão pneumática",
+   "Apenas 55.000 km",
+   "Interior de alto padrão"
+  ],
+  "ficha_itens": [
+   "Ano 2024",
+   "Motor 5.7 V8 HEMI",
+   "Pack Black Night Edition",
+   "Suspensão pneumática",
+   "55.000 km rodados"
+  ],
+  "origem": "Meta 1071251109314311 (Danilo Vendas Seven Motors), R$ 409.800"
+ },
+ {
+  "n": "08",
+  "slug": "l200-triton-sport-hpes-2024",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-ana-autos/novos/1198724419684680.mp4",
+  "modelo": "L200 Triton Sport HPE-S",
+  "ano": "2024 • 2.4 Turbo Diesel 4x4",
+  "linha2": "2024 • 2.4 Turbo Diesel 4x4 • Automática",
+  "preco": 199900,
+  "entrada": 59810,
+  "parcela": 2479,
+  "lance": 0.25,
+  "paleta": "goiaba_azul",
+  "padrao": "circulos",
+  "chamada": "Que tal tirar sua caminhonete dos sonhos do papel?",
+  "yc": 0.45,
+  "capa": [
+   14.0,
+   16.0
+  ],
+  "trechos": [
+   [
+    11,
+    13.5,
+    0.75
+   ],
+   [
+    15,
+    17,
+    0.75
+   ],
+   [
+    17.5,
+    20.5,
+    0.75
+   ],
+   [
+    20.5,
+    23.5,
+    0.75
+   ],
+   [
+    28.5,
+    31.5,
+    0.75
+   ],
+   [
+    33.5,
+    40,
+    0.75
+   ],
+   [
+    40,
+    42,
+    0.75
+   ],
+   [
+    42.5,
+    44,
+    0.75
+   ],
+   [
+    45.5,
+    48,
+    0.75
+   ],
+   [
+    48,
+    50,
+    0.75
+   ],
+   [
+    52,
+    53.5,
+    0.75
+   ]
+  ],
+  "ficha": [
+   34.0,
+   36.0
+  ],
+  "destaques": [
+   "Apenas 33.000 km",
+   "7 airbags",
+   "Ar digital dual-zone",
+   "Câmera de ré e sensores",
+   "Frenagem automática de emergência"
+  ],
+  "ficha_itens": [
+   "Ano 2024",
+   "2.4 16V Turbo Diesel",
+   "Câmbio automático, 4x4",
+   "Bancos em couro",
+   "33.000 km rodados"
+  ],
+  "origem": "Meta 1198724419684680 (Wcar Select), R$ 199.900"
+ },
+ {
+  "n": "09",
+  "slug": "frontier-pro4x-2024",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-ana-autos/novos/1425868292494169.mp4",
+  "modelo": "Nissan Frontier PRO-4X",
+  "ano": "2024 • 2.3 Bi-Turbo Diesel",
+  "linha2": "2024 • 2.3 Bi-Turbo Diesel 4x4 • Automática",
+  "preco": 214900,
+  "entrada": 62958,
+  "parcela": 2609,
+  "lance": 0.25,
+  "paleta": "lilas_verde",
+  "padrao": "bolinhas",
+  "chamada": "Seu próximo carro pode estar aqui!",
+  "yc": 0.5,
+  "capa": [
+   8.0,
+   10.0
+  ],
+  "trechos": [
+   [
+    11,
+    15.5,
+    0.75
+   ],
+   [
+    20,
+    25,
+    0.75
+   ],
+   [
+    25.5,
+    29,
+    0.75
+   ],
+   [
+    29.5,
+    34,
+    0.75
+   ],
+   [
+    34,
+    37.5,
+    0.75
+   ],
+   [
+    39.5,
+    41.5,
+    0.75
+   ],
+   [
+    42,
+    45.5,
+    0.75
+   ],
+   [
+    45.5,
+    47.5,
+    0.75
+   ],
+   [
+    48,
+    51,
+    0.75
+   ]
+  ],
+  "ficha": [
+   48.0,
+   50.0
+  ],
+  "destaques": [
+   "Motor 2.3 Bi-Turbo Diesel 190 cv",
+   "Teto solar",
+   "Câmera com visão 360°",
+   "Tração 4x4 com reduzida",
+   "Garantia de 90 dias da loja"
+  ],
+  "ficha_itens": [
+   "Ano 2024, cor preta",
+   "2.3 Bi-Turbo Diesel, 190 cv",
+   "Automático de 7 marchas",
+   "4x4 com reduzida",
+   "66.900 km rodados"
+  ],
+  "origem": "Meta 1425868292494169 (Quintino Camionetas), R$ 214.900"
+ },
+ {
+  "n": "10",
+  "slug": "titano-volcano-2025",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-ana-autos/novos/1647849809650264.mp4",
+  "modelo": "Fiat Titano Volcano",
+  "ano": "2025 • 2.2 Turbodiesel",
+  "linha2": "2025 • 2.2 Turbodiesel • Automática",
+  "preco": 179900,
+  "entrada": 49798,
+  "parcela": 2277,
+  "lance": 0.23,
+  "paleta": "rosa_roxo",
+  "padrao": "listras",
+  "chamada": "Olha essa oportunidade!",
+  "yc": 0.5,
+  "capa": [
+   10.0,
+   12.0
+  ],
+  "trechos": [
+   [
+    4,
+    8,
+    0.75
+   ],
+   [
+    9,
+    12,
+    0.75
+   ],
+   [
+    12,
+    16,
+    0.75
+   ],
+   [
+    16,
+    18,
+    0.75
+   ],
+   [
+    18.5,
+    22,
+    0.75
+   ],
+   [
+    22,
+    24,
+    0.75
+   ],
+   [
+    24,
+    28,
+    0.75
+   ],
+   [
+    30,
+    31.5,
+    0.75
+   ],
+   [
+    34,
+    36,
+    0.75
+   ],
+   [
+    36,
+    39.5,
+    0.75
+   ],
+   [
+    40,
+    41.5,
+    0.75
+   ]
+  ],
+  "ficha": [
+   26.0,
+   28.0
+  ],
+  "destaques": [
+   "Apenas 27 mil km",
+   "Garantia de fábrica",
+   "Turbodiesel automática",
+   "Central multimídia",
+   "Bancos em couro"
+  ],
+  "ficha_itens": [
+   "Ano 2025, cor branca",
+   "Volcano 2.2 Turbodiesel",
+   "Câmbio automático",
+   "27 mil km rodados",
+   "Garantia de fábrica"
+  ],
+  "origem": "Meta 1647849809650264 (Conquista Car Jaraguá do Sul), R$ 179.900"
+ },
+ {
+  "n": "11",
+  "slug": "f150-lariat-2024",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-ana-autos/novos/1569147921931421.mp4",
+  "modelo": "Ford F-150 Lariat",
+  "ano": "2024 • Cinza Grafite",
+  "linha2": "2024 • Lariat • 34 mil km",
+  "preco": 379900,
+  "entrada": 113325,
+  "parcela": 4696,
+  "lance": 0.25,
+  "paleta": "laranja_goiaba",
+  "padrao": "circulos",
+  "chamada": "Uma oportunidade dessas merece sua atenção!",
+  "yc": 0.5,
+  "capa": [
+   18.0,
+   20.0
+  ],
+  "trechos": [
+   [
+    18,
+    23,
+    0.75
+   ],
+   [
+    28,
+    30,
+    0.75
+   ],
+   [
+    30,
+    33,
+    0.75
+   ],
+   [
+    33.5,
+    37.5,
+    0.75
+   ],
+   [
+    38,
+    39.5,
+    0.75
+   ],
+   [
+    42,
+    45,
+    0.75
+   ],
+   [
+    46,
+    48,
+    0.75
+   ],
+   [
+    48,
+    51,
+    0.75
+   ],
+   [
+    52,
+    56,
+    0.75
+   ],
+   [
+    56,
+    59,
+    0.75
+   ],
+   [
+    64,
+    67.5,
+    0.75
+   ]
+  ],
+  "ficha": [
+   64.0,
+   66.0
+  ],
+  "destaques": [
+   "Apenas 34 mil km",
+   "Bancos em couro",
+   "Central multimídia completa",
+   "Rodas cromadas",
+   "Presença inconfundível"
+  ],
+  "ficha_itens": [
+   "Ano 2024",
+   "Versão Lariat",
+   "Cor cinza grafite",
+   "34 mil km rodados",
+   "Bancos em couro e multimídia"
+  ],
+  "origem": "Meta 1569147921931421 (Rio Pisom Multimarcas), R$ 379.900"
+ },
+ {
+  "n": "12",
+  "slug": "ranger-xls-2019",
+  "fonte": "C:/Users/Samuel/Documents/MOVECON-Claude/10-Trabalho/2026-12-10-ana-autos/novos/1059841763793453.mp4",
+  "modelo": "Ford Ranger XLS",
+  "ano": "2019 • 2.2 Turbo Diesel 4x4",
+  "linha2": "2019 • 2.2 Turbo Diesel 4x4 • Manual 6 marchas",
+  "preco": 135900,
+  "entrada": 37983,
+  "parcela": 1652,
+  "lance": 0.24,
+  "paleta": "verde_lilas",
+  "padrao": "bolinhas",
+  "chamada": "Olha essa Ranger!",
+  "yc": 0.5,
+  "capa": [
+   22.0,
+   24.0
+  ],
+  "trechos": [
+   [
+    17.5,
+    21,
+    0.8
+   ],
+   [
+    22,
+    25.5,
+    0.8
+   ],
+   [
+    26,
+    30,
+    0.8
+   ],
+   [
+    32,
+    34,
+    0.8
+   ],
+   [
+    34,
+    36,
+    0.8
+   ],
+   [
+    36,
+    40,
+    0.8
+   ],
+   [
+    40,
+    43,
+    0.8
+   ],
+   [
+    43.5,
+    46,
+    0.8
+   ],
+   [
+    50,
+    56,
+    0.8
+   ],
+   [
+    56,
+    59.5,
+    0.8
+   ]
+  ],
+  "ficha": [
+   26.0,
+   28.0
+  ],
+  "destaques": [
+   "Sem retoques de pintura",
+   "Laudo cautelar aprovado",
+   "Lift 2\" e pneus R/T zerados",
+   "Multimídia com CarPlay e câmera de ré",
+   "4x4 com reduzida e bloqueio"
+  ],
+  "ficha_itens": [
+   "Ano 2019",
+   "XLS 2.2 Turbo Diesel 4x4",
+   "Câmbio manual de 6 marchas",
+   "106 mil km rodados",
+   "Mais de 20 mil em acessórios"
+  ],
+  "origem": "Meta 1059841763793453 (Carmax Seminovos), R$ 135.900"
+ }
+]
