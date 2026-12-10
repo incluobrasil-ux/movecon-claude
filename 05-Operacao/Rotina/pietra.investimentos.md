@@ -1,7 +1,7 @@
 ---
 tipo: rotina
 conta: "@pietra.investimentos"
-atualizado: 2026-12-07
+atualizado: 2026-12-10
 ---
 # Rotina da @pietra.investimentos
 
@@ -81,10 +81,10 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 |---|---|---|---|---|
 | 4068 (MOVECON 3) | R$ 141.058,96 | R$ 9.995 | R$ 1.053 | sim (09/12) |
 | 4068 (MOVECON 3) | R$ 146.701,32 | R$ 10.395 | R$ 1.095 | sim (09/12) |
-| 4068 (MOVECON 3) | R$ 152.343,68 | R$ 10.795 | R$ 1.137 | |
+| 4068 (MOVECON 3) | R$ 152.343,68 | R$ 10.795 | R$ 1.137 | sim (10/12) |
 | 4068 (MOVECON 3) | R$ 157.986,04 | R$ 11.194 | R$ 1.179 | sim (08/12) |
 | 4068 (MOVECON 3) | R$ 163.628,39 | R$ 11.594 | R$ 1.221 | sim (09/12) |
-| 4068 (MOVECON 3) | R$ 169.270,75 | R$ 11.994 | R$ 1.263 | |
+| 4068 (MOVECON 3) | R$ 169.270,75 | R$ 11.994 | R$ 1.263 | sim (10/12) |
 | 4068 (MOVECON 3) | R$ 174.913,11 | R$ 12.394 | R$ 1.306 | sim (08/12) |
 | 4068 (MOVECON 3) | R$ 180.555,47 | R$ 12.794 | R$ 1.348 | |
 | 4068 (MOVECON 3) | R$ 186.197,83 | R$ 13.193 | R$ 1.390 | |
@@ -92,14 +92,14 @@ Cada vídeo usa uma linha que ainda não saiu; varie a tabela entre os vídeos d
 | 4064 (MOVECON 4) | R$ 152.343,68 | R$ 11.532 | R$ 1.133 | sim (09/12) |
 | 4064 (MOVECON 4) | R$ 163.628,39 | R$ 12.386 | R$ 1.217 | sim (09/12) |
 | 4064 (MOVECON 4) | R$ 174.913,11 | R$ 13.240 | R$ 1.301 | sim (08/12) |
-| 4064 (MOVECON 4) | R$ 185.360,00 | R$ 14.031 | R$ 1.378 | |
-| 4060 (MOVECON 5) | R$ 146.701,32 | R$ 12.652 | R$ 1.082 | |
+| 4064 (MOVECON 4) | R$ 185.360,00 | R$ 14.031 | R$ 1.378 | sim (10/12) |
+| 4060 (MOVECON 5) | R$ 146.701,32 | R$ 12.652 | R$ 1.082 | sim (10/12) |
 | 4060 (MOVECON 5) | R$ 157.986,04 | R$ 13.625 | R$ 1.166 | sim (09/12) |
 | 4060 (MOVECON 5) | R$ 169.270,75 | R$ 14.598 | R$ 1.249 | sim (08/12) |
 | 4060 (MOVECON 5) | R$ 180.555,47 | R$ 15.571 | R$ 1.332 | sim (09/12) |
 | 4060 (MOVECON 5) | R$ 186.197,83 | R$ 16.058 | R$ 1.374 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 141.058,96 | R$ 12.889 | R$ 1.037 | sim (09/12) |
-| 4056 (MOVECON 6) | R$ 152.343,68 | R$ 13.920 | R$ 1.120 | |
+| 4056 (MOVECON 6) | R$ 152.343,68 | R$ 13.920 | R$ 1.120 | sim (10/12) |
 | 4056 (MOVECON 6) | R$ 163.628,39 | R$ 14.951 | R$ 1.202 | sim (08/12) |
 | 4056 (MOVECON 6) | R$ 174.913,11 | R$ 15.982 | R$ 1.285 | sim (09/12) |
 | 4056 (MOVECON 6) | R$ 180.555,47 | R$ 16.497 | R$ 1.327 | sim (08/12) |
@@ -184,3 +184,4 @@ Pietra: "A partir de agora iremos separar assim 'quero x quantidade de videos de
 | 09/12 | `10-Trabalho/2026-12-09-pietra-rotina-5c/editados` | 5 | modelo cartão (verde, vinho, marinho, terracota, rosa) com a edição em trechos; 9.995/1.053, 12.386/1.217, 13.625/1.166, 15.416/1.317, 15.982/1.285 |
 | 09/12 | `10-Trabalho/2026-12-09-pietra-rotina-3e/editados` | 3 | modelo cartão (roxo, petróleo, grafite); 12.889/1.037, 11.594/1.221, 15.571/1.332 |
 | 09/12 | `10-Trabalho/2026-12-09-pietra-rotina-3f/editados` | 3 | 1º lote com o cartão menor (verde, vinho, marinho); 10.395/1.095, 11.532/1.133, 14.274/1.219 |
+| 10/12 | `10-Trabalho/2026-12-10-pietra-rotina-5d/editados` | 5 | cartão menor (roxo, petróleo, terracota, rosa, grafite), 20 a 22 s; 12.652/1.082, 10.795/1.137, 13.920/1.120, 11.994/1.263, 14.031/1.378. Busca nova na Meta (casa nova com suíte, térrea decorada, residencial novo). Linhas livres que sobram: 4068 de 180.555,47 e 186.197,83; 4056 de 185.360,00; 4052 de 157.986,04. Depois delas, repetir as que saíram há mais tempo (08/12) |
