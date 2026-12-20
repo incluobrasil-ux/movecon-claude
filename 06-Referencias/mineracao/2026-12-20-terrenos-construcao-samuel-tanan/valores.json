@@ -1,0 +1,822 @@
+[
+ {
+  "n": "01",
+  "k": 505,
+  "id": "1377870354321346",
+  "anunciante": "Vista da Mantiqueira - Condomínio Rural",
+  "bruto": "cand/505.mp4",
+  "tipo": "terreno",
+  "imovel": "Lotes com vista para a serra",
+  "preco": 1500000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 1.500.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 18,
+   "credito": 1550331,
+   "parcela_antes": 17211,
+   "medio": {
+    "cotas_lance": 13,
+    "lance": 515054,
+    "depois": 12833
+   },
+   "curto": {
+    "lance": 713152,
+    "depois": 11297
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 17.211"
+   ],
+   [
+    "Lance de ",
+    "R$ 515.054"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 12.833"
+   ]
+  ]
+ },
+ {
+  "n": "02",
+  "k": 177,
+  "id": "1802972594260527",
+  "anunciante": "Ane Vedan Prime Construtora & Empreendimentos",
+  "bruto": "cand/177.mp4",
+  "tipo": "construcao",
+  "imovel": "Do terreno à casa pronta",
+  "preco": 1200000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 1.200.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 14,
+   "credito": 1205813,
+   "parcela_antes": 13387,
+   "medio": {
+    "cotas_lance": 10,
+    "lance": 396196,
+    "depois": 10015
+   },
+   "curto": {
+    "lance": 554674,
+    "depois": 8787
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 13.387"
+   ],
+   [
+    "Lance de ",
+    "R$ 554.674"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 8.787"
+   ]
+  ]
+ },
+ {
+  "n": "03",
+  "k": 54,
+  "id": "1494672872592020",
+  "anunciante": "The Property15",
+  "bruto": "cand/54.mp4",
+  "tipo": "construcao",
+  "imovel": "Mansão contemporânea vista do drone",
+  "preco": 5000000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 5.000.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 59,
+   "credito": 5081641,
+   "parcela_antes": 56415,
+   "medio": {
+    "cotas_lance": 44,
+    "lance": 1743261,
+    "depois": 41636
+   },
+   "curto": {
+    "lance": 2337555,
+    "depois": 37029
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 56.415"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.743.261"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 41.636"
+   ]
+  ]
+ },
+ {
+  "n": "04",
+  "k": 5,
+  "id": "1419271036288953",
+  "anunciante": "Pamela Corretora ",
+  "bruto": "cand/5.mp4",
+  "tipo": "construcao",
+  "imovel": "Sobrado de 220 m² em terreno de 302 m²",
+  "preco": 2990000,
+  "origem_valor": "preco_anuncio",
+  "rotulo": "Crédito de R$ 2.990.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 35,
+   "credito": 3014533,
+   "parcela_antes": 33467,
+   "medio": {
+    "cotas_lance": 26,
+    "lance": 1030109,
+    "depois": 24731
+   },
+   "curto": {
+    "lance": 1386685,
+    "depois": 21966
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 33.467"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.386.685"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 21.966"
+   ]
+  ]
+ },
+ {
+  "n": "05",
+  "k": 62,
+  "id": "1134158376098004",
+  "anunciante": "Vskaren",
+  "bruto": "cand/62.mp4",
+  "tipo": "construcao",
+  "imovel": "Mansão de 645 m² em terreno de 2.167 m²",
+  "preco": 4500000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 4.500.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 53,
+   "credito": 4564864,
+   "parcela_antes": 50678,
+   "medio": {
+    "cotas_lance": 40,
+    "lance": 1584783,
+    "depois": 37256
+   },
+   "curto": {
+    "lance": 2099837,
+    "depois": 33263
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 50.678"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.584.783"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 37.256"
+   ]
+  ]
+ },
+ {
+  "n": "06",
+  "k": 495,
+  "id": "1080470670986529",
+  "anunciante": "freitasconstrutor_",
+  "bruto": "cand/495.mp4",
+  "tipo": "terreno",
+  "imovel": "Condomínio com clube e área verde",
+  "preco": 1000000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 1.000.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 12,
+   "credito": 1033554,
+   "parcela_antes": 11474,
+   "medio": {
+    "cotas_lance": 9,
+    "lance": 356576,
+    "depois": 8453
+   },
+   "curto": {
+    "lance": 475435,
+    "depois": 7531
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 11.474"
+   ],
+   [
+    "Lance de ",
+    "R$ 475.435"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 7.531"
+   ]
+  ]
+ },
+ {
+  "n": "07",
+  "k": 302,
+  "id": "1501318122103900",
+  "anunciante": "Cabanas Esmeraldas",
+  "bruto": "cand/302.mp4",
+  "tipo": "construcao",
+  "imovel": "Casa modular instalada no terreno",
+  "preco": 1200000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 1.200.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 14,
+   "credito": 1205813,
+   "parcela_antes": 13387,
+   "medio": {
+    "cotas_lance": 10,
+    "lance": 396196,
+    "depois": 10015
+   },
+   "curto": {
+    "lance": 554674,
+    "depois": 8787
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 13.387"
+   ],
+   [
+    "Lance de ",
+    "R$ 396.196"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 10.015"
+   ]
+  ]
+ },
+ {
+  "n": "08",
+  "k": 99,
+  "id": "1367266712171036",
+  "anunciante": "Construtora Locks",
+  "bruto": "cand/99.mp4",
+  "tipo": "terreno",
+  "imovel": "Loteamento em obra: ruas e terraplanagem",
+  "preco": 1500000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 1.500.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 18,
+   "credito": 1550331,
+   "parcela_antes": 17211,
+   "medio": {
+    "cotas_lance": 13,
+    "lance": 515054,
+    "depois": 12833
+   },
+   "curto": {
+    "lance": 713152,
+    "depois": 11297
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 17.211"
+   ],
+   [
+    "Lance de ",
+    "R$ 713.152"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 11.297"
+   ]
+  ]
+ },
+ {
+  "n": "09",
+  "k": 185,
+  "id": "1620980536146811",
+  "anunciante": "Hudson Pantosso Corretor de Imóveis",
+  "bruto": "cand/185.mp4",
+  "tipo": "construcao",
+  "imovel": "Sobrado de 272 m² em terreno de 310 m²",
+  "preco": 2000000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 2.000.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 24,
+   "credito": 2067108,
+   "parcela_antes": 22949,
+   "medio": {
+    "cotas_lance": 18,
+    "lance": 713152,
+    "depois": 16905
+   },
+   "curto": {
+    "lance": 950870,
+    "depois": 15063
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 22.949"
+   ],
+   [
+    "Lance de ",
+    "R$ 713.152"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 16.905"
+   ]
+  ]
+ },
+ {
+  "n": "10",
+  "k": 238,
+  "id": "1826923208008112",
+  "anunciante": "Schneider Soluções Steel Frame",
+  "bruto": "cand/238.mp4",
+  "tipo": "construcao",
+  "imovel": "Obra em steel frame feita do zero",
+  "preco": 2500000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 2.500.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 30,
+   "credito": 2583885,
+   "parcela_antes": 28686,
+   "medio": {
+    "cotas_lance": 22,
+    "lance": 871631,
+    "depois": 21285
+   },
+   "curto": {
+    "lance": 1188587,
+    "depois": 18828
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 28.686"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.188.587"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 18.828"
+   ]
+  ]
+ },
+ {
+  "n": "11",
+  "k": 418,
+  "id": "2384532069025319",
+  "anunciante": "Lucas Faleiros - Casa Terras Altas",
+  "bruto": "cand/418.mp4",
+  "tipo": "construcao",
+  "imovel": "Casa térrea de 303 m² em terreno de esquina",
+  "preco": 3000000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 3.000.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 35,
+   "credito": 3014533,
+   "parcela_antes": 33467,
+   "medio": {
+    "cotas_lance": 26,
+    "lance": 1030109,
+    "depois": 24731
+   },
+   "curto": {
+    "lance": 1386685,
+    "depois": 21966
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 33.467"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.030.109"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 24.731"
+   ]
+  ]
+ },
+ {
+  "n": "12",
+  "k": 415,
+  "id": "1617539323477188",
+  "anunciante": "Arte Casas",
+  "bruto": "cand/415.mp4",
+  "tipo": "construcao",
+  "imovel": "Casa de madeira de 156 m² entregue pronta",
+  "preco": 1000000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 1.000.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 12,
+   "credito": 1033554,
+   "parcela_antes": 11474,
+   "medio": {
+    "cotas_lance": 9,
+    "lance": 356576,
+    "depois": 8453
+   },
+   "curto": {
+    "lance": 475435,
+    "depois": 7531
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 11.474"
+   ],
+   [
+    "Lance de ",
+    "R$ 475.435"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 7.531"
+   ]
+  ]
+ },
+ {
+  "n": "13",
+  "k": 263,
+  "id": "2611021846063316",
+  "anunciante": "Elizangela Santos I Corretora de Imóveis",
+  "bruto": "cand/263.mp4",
+  "tipo": "construcao",
+  "imovel": "Casa de 270 m² em terreno de 480 m²",
+  "preco": 4190000,
+  "origem_valor": "preco_anuncio",
+  "rotulo": "Crédito de R$ 4.190.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 49,
+   "credito": 4220346,
+   "parcela_antes": 46853,
+   "medio": {
+    "cotas_lance": 37,
+    "lance": 1465924,
+    "depois": 34438
+   },
+   "curto": {
+    "lance": 1941359,
+    "depois": 30753
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 46.853"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.465.924"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 34.438"
+   ]
+  ]
+ },
+ {
+  "n": "14",
+  "k": 14,
+  "id": "995899749515484",
+  "anunciante": "Machado Laz",
+  "bruto": "cand/14.mp4",
+  "tipo": "construcao",
+  "imovel": "Casa triplex de 320 m² com 5 suítes",
+  "preco": 3000000,
+  "origem_valor": "preco_anuncio",
+  "rotulo": "Crédito de R$ 3.000.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 35,
+   "credito": 3014533,
+   "parcela_antes": 33467,
+   "medio": {
+    "cotas_lance": 26,
+    "lance": 1030109,
+    "depois": 24731
+   },
+   "curto": {
+    "lance": 1386685,
+    "depois": 21966
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 33.467"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.386.685"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 21.966"
+   ]
+  ]
+ },
+ {
+  "n": "15",
+  "k": 23,
+  "id": "1464440959174813",
+  "anunciante": "Consultor Luciano Fin",
+  "bruto": "cand/23.mp4",
+  "tipo": "construcao",
+  "imovel": "Casa de 408 m² em terreno de 670 m² com vista mar",
+  "preco": 3800000,
+  "origem_valor": "preco_anuncio",
+  "rotulo": "Crédito de R$ 3.800.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 45,
+   "credito": 3875828,
+   "parcela_antes": 43029,
+   "medio": {
+    "cotas_lance": 34,
+    "lance": 1347065,
+    "depois": 31621
+   },
+   "curto": {
+    "lance": 1782881,
+    "depois": 28242
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 43.029"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.347.065"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 31.621"
+   ]
+  ]
+ },
+ {
+  "n": "16",
+  "k": 300,
+  "id": "1860385616048451",
+  "anunciante": "Nayara Sales Gerin",
+  "bruto": "cand/300.mp4",
+  "tipo": "construcao",
+  "imovel": "Sobrado de 283 m² em terreno de 372 m²",
+  "preco": 3295000,
+  "origem_valor": "preco_anuncio",
+  "rotulo": "Crédito de R$ 3.295.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 39,
+   "credito": 3359051,
+   "parcela_antes": 37291,
+   "medio": {
+    "cotas_lance": 29,
+    "lance": 1148968,
+    "depois": 27548
+   },
+   "curto": {
+    "lance": 1545163,
+    "depois": 24477
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 37.291"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.545.163"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 24.477"
+   ]
+  ]
+ },
+ {
+  "n": "17",
+  "k": 214,
+  "id": "1614897760383933",
+  "anunciante": "Victor Sessa",
+  "bruto": "cand/214.mp4",
+  "tipo": "construcao",
+  "imovel": "Sobrado moderno com piscina de borda infinita",
+  "preco": 2230000,
+  "origem_valor": "preco_anuncio",
+  "rotulo": "Crédito de R$ 2.230.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 26,
+   "credito": 2239367,
+   "parcela_antes": 24861,
+   "medio": {
+    "cotas_lance": 19,
+    "lance": 752772,
+    "depois": 18468
+   },
+   "curto": {
+    "lance": 1030109,
+    "depois": 16318
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 24.861"
+   ],
+   [
+    "Lance de ",
+    "R$ 752.772"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 18.468"
+   ]
+  ]
+ },
+ {
+  "n": "18",
+  "k": 34,
+  "id": "2604533130067456",
+  "anunciante": "Carolina Padovan Ghelardi Monteiro",
+  "bruto": "cand/34.mp4",
+  "tipo": "construcao",
+  "imovel": "Casa de 268 m² em terreno de 356 m²",
+  "preco": 3300000,
+  "origem_valor": "preco_anuncio",
+  "rotulo": "Crédito de R$ 3.300.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 39,
+   "credito": 3359051,
+   "parcela_antes": 37291,
+   "medio": {
+    "cotas_lance": 29,
+    "lance": 1148968,
+    "depois": 27548
+   },
+   "curto": {
+    "lance": 1545163,
+    "depois": 24477
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 37.291"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.545.163"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 24.477"
+   ]
+  ]
+ },
+ {
+  "n": "19",
+  "k": 295,
+  "id": "1073755958551487",
+  "anunciante": "Fernando Nogueira",
+  "bruto": "cand/295.mp4",
+  "tipo": "construcao",
+  "imovel": "Casa de 348 m² em terreno de 486 m²",
+  "preco": 4250000,
+  "origem_valor": "preco_anuncio",
+  "rotulo": "Crédito de R$ 4.250.000",
+  "prazo": "medio",
+  "plano": {
+   "cotas": 50,
+   "credito": 4306476,
+   "parcela_antes": 47810,
+   "medio": {
+    "cotas_lance": 37,
+    "lance": 1465924,
+    "depois": 35373
+   },
+   "curto": {
+    "lance": 1980979,
+    "depois": 31381
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 47.810"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.465.924"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 35.373"
+   ]
+  ]
+ },
+ {
+  "n": "20",
+  "k": 383,
+  "id": "2417612498681664",
+  "anunciante": "IGUi São José do Rio Preto",
+  "bruto": "cand/383.mp4",
+  "tipo": "construcao",
+  "imovel": "Piscina pronta chegando de guindaste",
+  "preco": 1200000,
+  "origem_valor": "credito",
+  "rotulo": "Crédito de R$ 1.200.000",
+  "prazo": "curto",
+  "plano": {
+   "cotas": 14,
+   "credito": 1205813,
+   "parcela_antes": 13387,
+   "medio": {
+    "cotas_lance": 10,
+    "lance": 396196,
+    "depois": 10015
+   },
+   "curto": {
+    "lance": 554674,
+    "depois": 8787
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 13.387"
+   ],
+   [
+    "Lance de ",
+    "R$ 554.674"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 8.787"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,762 @@
+[
+ {
+  "n": "01",
+  "k": 36,
+  "id": "2316886205795813",
+  "anunciante": "Terra Brasil - Inteligência em Imóveis",
+  "bruto": "cand/36.mp4",
+  "imovel": "Casa térrea de alto padrão, 750 m² em terreno de 1.200 m²",
+  "preco": 4850000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 57,
+   "credito": 4909382,
+   "parcela_antes": 54503,
+   "medio": {
+    "cotas_lance": 43,
+    "lance": 1703642,
+    "depois": 40074
+   },
+   "curto": {
+    "lance": 2258315,
+    "depois": 35774
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 54.503"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.703.642"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 40.074"
+   ]
+  ]
+ },
+ {
+  "n": "02",
+  "k": 97,
+  "id": "1453566956963184",
+  "anunciante": "Leisgold Imóveis",
+  "bruto": "cand/97.mp4",
+  "imovel": "Cobertura duplex de 225 m² com vista",
+  "preco": 3900000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 46,
+   "credito": 3961957,
+   "parcela_antes": 43985,
+   "medio": {
+    "cotas_lance": 34,
+    "lance": 1347065,
+    "depois": 32556
+   },
+   "curto": {
+    "lance": 1822500,
+    "depois": 28870
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 43.985"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.822.500"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 28.870"
+   ]
+  ]
+ },
+ {
+  "n": "03",
+  "k": 26,
+  "id": "862970983420059",
+  "anunciante": "Carol Gianazi - Negócios Imobiliários",
+  "bruto": "cand/26.mp4",
+  "imovel": "Casa com 3 dormitórios, área gourmet e hidromassagem",
+  "preco": 1400000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 17,
+   "credito": 1464202,
+   "parcela_antes": 16255,
+   "medio": {
+    "cotas_lance": 13,
+    "lance": 515054,
+    "depois": 11898
+   },
+   "curto": {
+    "lance": 673533,
+    "depois": 10669
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 16.255"
+   ],
+   [
+    "Lance de ",
+    "R$ 515.054"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 11.898"
+   ]
+  ]
+ },
+ {
+  "n": "04",
+  "k": 44,
+  "id": "1056319763513421",
+  "anunciante": "Portela & Paiva Imóveis",
+  "bruto": "cand/44.mp4",
+  "imovel": "Casa pé na areia com piscina e rooftop",
+  "preco": 1500000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 18,
+   "credito": 1550331,
+   "parcela_antes": 17211,
+   "medio": {
+    "cotas_lance": 13,
+    "lance": 515054,
+    "depois": 12833
+   },
+   "curto": {
+    "lance": 713152,
+    "depois": 11297
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 17.211"
+   ],
+   [
+    "Lance de ",
+    "R$ 713.152"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 11.297"
+   ]
+  ]
+ },
+ {
+  "n": "05",
+  "k": 11,
+  "id": "1124971710271107",
+  "anunciante": "A2 Gestão Imobiliária",
+  "bruto": "cand/11.mp4",
+  "imovel": "Casa térrea de 397 m² em terreno de 1.100 m²",
+  "preco": 4600000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 54,
+   "credito": 4650994,
+   "parcela_antes": 51634,
+   "medio": {
+    "cotas_lance": 40,
+    "lance": 1584783,
+    "depois": 38191
+   },
+   "curto": {
+    "lance": 2139457,
+    "depois": 33891
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 51.634"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.584.783"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 38.191"
+   ]
+  ]
+ },
+ {
+  "n": "06",
+  "k": 110,
+  "id": "1814799082912638",
+  "anunciante": "Carlos Fernando Corretor de Imóveis",
+  "bruto": "cand/110.mp4",
+  "imovel": "Apartamento de 188 m² com lazer de resort",
+  "preco": 2590000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 31,
+   "credito": 2670015,
+   "parcela_antes": 29642,
+   "medio": {
+    "cotas_lance": 23,
+    "lance": 911250,
+    "depois": 21913
+   },
+   "curto": {
+    "lance": 1228207,
+    "depois": 19456
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 29.642"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.228.207"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 19.456"
+   ]
+  ]
+ },
+ {
+  "n": "07",
+  "k": 129,
+  "id": "2375361919933199",
+  "anunciante": "Kaysa",
+  "bruto": "cand/129.mp4",
+  "imovel": "Casa nova de 228 m² com 4 quartos e piscina",
+  "preco": 1890000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 22,
+   "credito": 1894849,
+   "parcela_antes": 21036,
+   "medio": {
+    "cotas_lance": 16,
+    "lance": 633913,
+    "depois": 15650
+   },
+   "curto": {
+    "lance": 871631,
+    "depois": 13807
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 21.036"
+   ],
+   [
+    "Lance de ",
+    "R$ 633.913"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 15.650"
+   ]
+  ]
+ },
+ {
+  "n": "08",
+  "k": 80,
+  "id": "1134824496175330",
+  "anunciante": "Michele Feller Corretora",
+  "bruto": "cand/80.mp4",
+  "imovel": "Casa térrea com 4 suítes em terreno de 2.484 m²",
+  "preco": 2170000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 26,
+   "credito": 2239367,
+   "parcela_antes": 24861,
+   "medio": {
+    "cotas_lance": 19,
+    "lance": 752772,
+    "depois": 18468
+   },
+   "curto": {
+    "lance": 1030109,
+    "depois": 16318
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 24.861"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.030.109"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 16.318"
+   ]
+  ]
+ },
+ {
+  "n": "09",
+  "k": 55,
+  "id": "4257307311159103",
+  "anunciante": "valdeciqueiroz1",
+  "bruto": "cand/55.mp4",
+  "imovel": "Casa moderna com 2 suítes e espaço gourmet",
+  "preco": 1300000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 16,
+   "credito": 1378072,
+   "parcela_antes": 15299,
+   "medio": {
+    "cotas_lance": 12,
+    "lance": 475435,
+    "depois": 11270
+   },
+   "curto": {
+    "lance": 633913,
+    "depois": 10042
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 15.299"
+   ],
+   [
+    "Lance de ",
+    "R$ 475.435"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 11.270"
+   ]
+  ]
+ },
+ {
+  "n": "10",
+  "k": 0,
+  "id": "1448796374096203",
+  "anunciante": "Raphael  Vieira - Corretor de Imoveis",
+  "bruto": "cand/0.mp4",
+  "imovel": "Sobrado com 4 suítes e lazer completo",
+  "preco": 4390000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 51,
+   "credito": 4392605,
+   "parcela_antes": 48766,
+   "medio": {
+    "cotas_lance": 38,
+    "lance": 1505544,
+    "depois": 36001
+   },
+   "curto": {
+    "lance": 2020598,
+    "depois": 32008
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 48.766"
+   ],
+   [
+    "Lance de ",
+    "R$ 2.020.598"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 32.008"
+   ]
+  ]
+ },
+ {
+  "n": "11",
+  "k": 94,
+  "id": "1094602693593739",
+  "anunciante": "Imobiliária Sillos",
+  "bruto": "cand/94.mp4",
+  "imovel": "Cobertura duplex de 222 m²",
+  "preco": 2080000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 25,
+   "credito": 2153238,
+   "parcela_antes": 23905,
+   "medio": {
+    "cotas_lance": 19,
+    "lance": 752772,
+    "depois": 17533
+   },
+   "curto": {
+    "lance": 990489,
+    "depois": 15690
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 23.905"
+   ],
+   [
+    "Lance de ",
+    "R$ 752.772"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 17.533"
+   ]
+  ]
+ },
+ {
+  "n": "12",
+  "k": 135,
+  "id": "1394891789063386",
+  "anunciante": "Riviera Imóveis",
+  "bruto": "cand/135.mp4",
+  "imovel": "Casa com 4 suítes perto da praia",
+  "preco": 2400000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 28,
+   "credito": 2411626,
+   "parcela_antes": 26773,
+   "medio": {
+    "cotas_lance": 21,
+    "lance": 832011,
+    "depois": 19723
+   },
+   "curto": {
+    "lance": 1109348,
+    "depois": 17573
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 26.773"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.109.348"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 17.573"
+   ]
+  ]
+ },
+ {
+  "n": "13",
+  "k": 27,
+  "id": "1465457945688920",
+  "anunciante": "Fabiana Gayet Corretora de imóveis ",
+  "bruto": "cand/27.mp4",
+  "imovel": "Casa térrea de 200 m² com piscina aquecida",
+  "preco": 1690000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 20,
+   "credito": 1722590,
+   "parcela_antes": 19124,
+   "medio": {
+    "cotas_lance": 15,
+    "lance": 594294,
+    "depois": 14088
+   },
+   "curto": {
+    "lance": 792391,
+    "depois": 12552
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 19.124"
+   ],
+   [
+    "Lance de ",
+    "R$ 594.294"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 14.088"
+   ]
+  ]
+ },
+ {
+  "n": "14",
+  "k": 62,
+  "id": "1116187740897651",
+  "anunciante": "Avaliacoes e imoveis ",
+  "bruto": "cand/62.mp4",
+  "imovel": "Casa moderna de 645 m² com 6 quartos",
+  "preco": 3199000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 38,
+   "credito": 3272921,
+   "parcela_antes": 36335,
+   "medio": {
+    "cotas_lance": 28,
+    "lance": 1109348,
+    "depois": 26920
+   },
+   "curto": {
+    "lance": 1505544,
+    "depois": 23849
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 36.335"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.505.544"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 23.849"
+   ]
+  ]
+ },
+ {
+  "n": "15",
+  "k": 141,
+  "id": "1788619495664812",
+  "anunciante": "Vivancy Imobiliária ",
+  "bruto": "cand/141.mp4",
+  "imovel": "Casa com 3 suítes em condomínio",
+  "preco": 1500000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 18,
+   "credito": 1550331,
+   "parcela_antes": 17211,
+   "medio": {
+    "cotas_lance": 13,
+    "lance": 515054,
+    "depois": 12833
+   },
+   "curto": {
+    "lance": 713152,
+    "depois": 11297
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 17.211"
+   ],
+   [
+    "Lance de ",
+    "R$ 515.054"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 12.833"
+   ]
+  ]
+ },
+ {
+  "n": "16",
+  "k": 132,
+  "id": "4067719960191638",
+  "anunciante": "Elite Imóveis PG",
+  "bruto": "cand/132.mp4",
+  "imovel": "Casa térrea reformada com 4 suítes",
+  "preco": 2500000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 30,
+   "credito": 2583885,
+   "parcela_antes": 28686,
+   "medio": {
+    "cotas_lance": 22,
+    "lance": 871631,
+    "depois": 21285
+   },
+   "curto": {
+    "lance": 1188587,
+    "depois": 18828
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 28.686"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.188.587"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 18.828"
+   ]
+  ]
+ },
+ {
+  "n": "17",
+  "k": 155,
+  "id": "1453054326682200",
+  "anunciante": "TZ7 IMOB - Especialista em Condomínios Horizontais",
+  "bruto": "cand/155.mp4",
+  "imovel": "Sobrado com 4 suítes e piscina aquecida",
+  "preco": 2000000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 24,
+   "credito": 2067108,
+   "parcela_antes": 22949,
+   "medio": {
+    "cotas_lance": 18,
+    "lance": 713152,
+    "depois": 16905
+   },
+   "curto": {
+    "lance": 950870,
+    "depois": 15063
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 22.949"
+   ],
+   [
+    "Lance de ",
+    "R$ 713.152"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 16.905"
+   ]
+  ]
+ },
+ {
+  "n": "18",
+  "k": 99,
+  "id": "3242124329330070",
+  "anunciante": "Marcelo Toledo",
+  "bruto": "cand/99.mp4",
+  "imovel": "Cobertura duplex de 244 m²",
+  "preco": 1200000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 14,
+   "credito": 1205813,
+   "parcela_antes": 13387,
+   "medio": {
+    "cotas_lance": 10,
+    "lance": 396196,
+    "depois": 10015
+   },
+   "curto": {
+    "lance": 554674,
+    "depois": 8787
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 13.387"
+   ],
+   [
+    "Lance de ",
+    "R$ 554.674"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 8.787"
+   ]
+  ]
+ },
+ {
+  "n": "19",
+  "k": 23,
+  "id": "1189235783478113",
+  "anunciante": "Gustavo Gerboni Agente Imobiliário CRECI -194097",
+  "bruto": "cand/23.mp4",
+  "imovel": "Casa térrea com 3 suítes",
+  "preco": 1495000,
+  "prazo": "medio",
+  "plano": {
+   "cotas": 18,
+   "credito": 1550331,
+   "parcela_antes": 17211,
+   "medio": {
+    "cotas_lance": 13,
+    "lance": 515054,
+    "depois": 12833
+   },
+   "curto": {
+    "lance": 713152,
+    "depois": 11297
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 17.211"
+   ],
+   [
+    "Lance de ",
+    "R$ 515.054"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 12.833"
+   ]
+  ]
+ },
+ {
+  "n": "20",
+  "k": 150,
+  "id": "3237662073288460",
+  "anunciante": "Marcos Leandro Gestor de Imóveis",
+  "bruto": "cand/150.mp4",
+  "imovel": "Casa com piscina aquecida em lote de 400 m²",
+  "preco": 1200000,
+  "prazo": "curto",
+  "plano": {
+   "cotas": 14,
+   "credito": 1205813,
+   "parcela_antes": 13387,
+   "medio": {
+    "cotas_lance": 10,
+    "lance": 396196,
+    "depois": 10015
+   },
+   "curto": {
+    "lance": 554674,
+    "depois": 8787
+   }
+  },
+  "linhas": [
+   [
+    "Parcelas de ",
+    "R$ 13.387"
+   ],
+   [
+    "Lance de ",
+    "R$ 554.674"
+   ],
+   [
+    "Depois de contemplar ",
+    "R$ 8.787"
+   ]
+  ]
+ }
+]

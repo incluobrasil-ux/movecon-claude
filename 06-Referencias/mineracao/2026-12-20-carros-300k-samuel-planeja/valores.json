@@ -1,0 +1,825 @@
+[
+ {
+  "n": "01",
+  "slug": "ferrari-488-spider-2018-medio",
+  "bruto": "cand/h9.mp4",
+  "etiqueta": "Ferrari 488 Spider 2018",
+  "valor": 3000040,
+  "fonte_preco": "FIPE dez/26 488 Spider 3.9 V8 670cv 2018",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 10,
+   "entrada": "174.885",
+   "parcela": "28.475",
+   "lance_nao_mostrar": "1.311.549"
+  },
+  "curto": {
+   "cartas": 27,
+   "primeira": "168.285",
+   "lance_bolso": "1.327.943",
+   "depois": "31.488"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 174.885"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 28.475"
+   ]
+  ]
+ },
+ {
+  "n": "02",
+  "slug": "ferrari-296-gtb-2023-curto",
+  "bruto": "cand/h10.mp4",
+  "etiqueta": "Ferrari 296 GTB 2023",
+  "valor": 2966100,
+  "fonte_preco": "FIPE dez/26 296 GTB (Hibrido) 2023 (anúncio 2022/2023)",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 10,
+   "entrada": "170.513",
+   "parcela": "27.763",
+   "lance_nao_mostrar": "1.278.760"
+  },
+  "curto": {
+   "cartas": 26,
+   "primeira": "162.052",
+   "lance_bolso": "1.278.760",
+   "depois": "30.322"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 162.052"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.278.760"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 30.322"
+   ]
+  ]
+ },
+ {
+  "n": "03",
+  "slug": "porsche-911-speedster-2019-medio",
+  "bruto": "cand/h11.mp4",
+  "etiqueta": "Porsche 911 Speedster 2019",
+  "valor": 1898012,
+  "fonte_preco": "FIPE dez/26 911 SPEEDSTER 4.0 510CV 2019",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 7,
+   "entrada": "110.177",
+   "parcela": "17.939",
+   "lance_nao_mostrar": "826.275"
+  },
+  "curto": {
+   "cartas": 17,
+   "primeira": "105.957",
+   "lance_bolso": "836.112",
+   "depois": "19.826"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 110.177"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 17.939"
+   ]
+  ]
+ },
+ {
+  "n": "04",
+  "slug": "porsche-911-gt3-rs-2024-curto",
+  "bruto": "cand/h12.mp4",
+  "etiqueta": "Porsche 911 GT3 RS 2024",
+  "valor": 3091129,
+  "fonte_preco": "FIPE dez/26 911 GT3 RS 2024 (anúncio 2023/2024)",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 11,
+   "entrada": "177.945",
+   "parcela": "28.973",
+   "lance_nao_mostrar": "1.334.501"
+  },
+  "curto": {
+   "cartas": 27,
+   "primeira": "168.285",
+   "lance_bolso": "1.327.943",
+   "depois": "31.488"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 168.285"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.327.943"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 31.488"
+   ]
+  ]
+ },
+ {
+  "n": "05",
+  "slug": "mercedes-amg-s-63-e-performance-2024-medio",
+  "bruto": "cand/h18.mp4",
+  "etiqueta": "Mercedes-AMG S 63 E Performance 2024",
+  "valor": 1455000,
+  "fonte_preco": "FIPE dez/26 S-63 AMG S E Performance (Híbrido) 2024",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 5,
+   "entrada": "85.256",
+   "parcela": "13.881",
+   "lance_nao_mostrar": "639.380"
+  },
+  "curto": {
+   "cartas": 13,
+   "primeira": "81.026",
+   "lance_bolso": "639.380",
+   "depois": "15.161"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 85.256"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 13.881"
+   ]
+  ]
+ },
+ {
+  "n": "06",
+  "slug": "porsche-panamera-4-e-hybrid-2026-curto",
+  "bruto": "cand/h21.mp4",
+  "etiqueta": "Porsche Panamera 4 E-Hybrid 2026",
+  "valor": 921907,
+  "fonte_preco": "FIPE dez/26 Panamera 4 2.9 (Híbrido) 2026 (anúncio 2025/2026)",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 4,
+   "entrada": "54.214",
+   "parcela": "8.827",
+   "lance_nao_mostrar": "406.580"
+  },
+  "curto": {
+   "cartas": 9,
+   "primeira": "50.485",
+   "lance_bolso": "398.383",
+   "depois": "9.446"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 50.485"
+   ],
+   [
+    "Lance de ",
+    "R$ 398.383"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 9.446"
+   ]
+  ]
+ },
+ {
+  "n": "07",
+  "slug": "porsche-panamera-4-e-hybrid-2025-medio",
+  "bruto": "cand/h35.mp4",
+  "etiqueta": "Porsche Panamera 4 E-Hybrid 2025",
+  "valor": 861271,
+  "fonte_preco": "FIPE dez/26 Panamera 4 2.9 (Híbrido) 2025 (anúncio 2024/2025)",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 3,
+   "entrada": "49.842",
+   "parcela": "8.115",
+   "lance_nao_mostrar": "373.791"
+  },
+  "curto": {
+   "cartas": 8,
+   "primeira": "49.862",
+   "lance_bolso": "393.464",
+   "depois": "9.329"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 49.842"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 8.115"
+   ]
+  ]
+ },
+ {
+  "n": "08",
+  "slug": "ram-2500-laramie-2021-curto",
+  "bruto": "cand/h14.mp4",
+  "etiqueta": "RAM 2500 Laramie 2021",
+  "valor": 312198,
+  "fonte_preco": "FIPE dez/26 2500 LARAMIE 6.7 TDI CD 4x4 2021",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 2,
+   "entrada": "18.362",
+   "parcela": "2.989",
+   "lance_nao_mostrar": "137.712"
+  },
+  "curto": {
+   "cartas": 3,
+   "primeira": "17.451",
+   "lance_bolso": "137.712",
+   "depois": "3.265"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 17.451"
+   ],
+   [
+    "Lance de ",
+    "R$ 137.712"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 3.265"
+   ]
+  ]
+ },
+ {
+  "n": "09",
+  "slug": "porsche-911-carrera-s-2025-medio",
+  "bruto": "cand/313.mp4",
+  "etiqueta": "Porsche 911 Carrera S 2025",
+  "valor": 1026098,
+  "fonte_preco": "FIPE dez/26 911 Carrera S Coupe 3.0 (991/992) 2025",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 4,
+   "entrada": "59.461",
+   "parcela": "9.681",
+   "lance_nao_mostrar": "445.926"
+  },
+  "curto": {
+   "cartas": 9,
+   "primeira": "56.095",
+   "lance_bolso": "442.647",
+   "depois": "10.496"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 59.461"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 9.681"
+   ]
+  ]
+ },
+ {
+  "n": "10",
+  "slug": "porsche-911-carrera-2021-curto",
+  "bruto": "cand/312.mp4",
+  "etiqueta": "Porsche 911 Carrera 2021",
+  "valor": 682598,
+  "fonte_preco": "FIPE dez/26 911 Carrera Coupe 3.0 (991/992) 2021 (anúncio 2020/2021)",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 3,
+   "entrada": "39.349",
+   "parcela": "6.406",
+   "lance_nao_mostrar": "295.098"
+  },
+  "curto": {
+   "cartas": 6,
+   "primeira": "37.396",
+   "lance_bolso": "295.098",
+   "depois": "6.997"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 37.396"
+   ],
+   [
+    "Lance de ",
+    "R$ 295.098"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 6.997"
+   ]
+  ]
+ },
+ {
+  "n": "11",
+  "slug": "porsche-cayenne-e-hybrid-2022-medio",
+  "bruto": "cand/g165.mp4",
+  "etiqueta": "Porsche Cayenne E-Hybrid 2022",
+  "valor": 474155,
+  "fonte_preco": "FIPE dez/26 Cayenne 3.0 V6 (Híbrido) 2022",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 2,
+   "entrada": "27.107",
+   "parcela": "4.413",
+   "lance_nao_mostrar": "203.290"
+  },
+  "curto": {
+   "cartas": 5,
+   "primeira": "25.969",
+   "lance_bolso": "204.929",
+   "depois": "4.859"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 27.107"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 4.413"
+   ]
+  ]
+ },
+ {
+  "n": "12",
+  "slug": "ferrari-purosangue-2026-curto",
+  "bruto": "cand/h154.mp4",
+  "etiqueta": "Ferrari Purosangue 2026",
+  "valor": 6802277,
+  "fonte_preco": "FIPE dez/26 PUROSANGUE 6.5 V12 725cv 2026",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 23,
+   "entrada": "392.180",
+   "parcela": "63.855",
+   "lance_nao_mostrar": "2.941.148"
+  },
+  "curto": {
+   "cartas": 60,
+   "primeira": "373.966",
+   "lance_bolso": "2.950.985",
+   "depois": "69.974"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 373.966"
+   ],
+   [
+    "Lance de ",
+    "R$ 2.950.985"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 69.974"
+   ]
+  ]
+ },
+ {
+  "n": "13",
+  "slug": "lamborghini-huracan-sterrato-2024-medio",
+  "bruto": "cand/i5.mp4",
+  "etiqueta": "Lamborghini Huracán Sterrato 2024",
+  "valor": 3957432,
+  "fonte_preco": "FIPE dez/26 HURACÁN Sterrato 5.2 V10 LP 610-4 2024",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 13,
+   "entrada": "227.351",
+   "parcela": "37.017",
+   "lance_nao_mostrar": "1.705.013"
+  },
+  "curto": {
+   "cartas": 35,
+   "primeira": "218.147",
+   "lance_bolso": "1.721.408",
+   "depois": "40.818"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 227.351"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 37.017"
+   ]
+  ]
+ },
+ {
+  "n": "14",
+  "slug": "lamborghini-huracan-evo-spyder-2023-curto",
+  "bruto": "cand/i17.mp4",
+  "etiqueta": "Lamborghini Huracán EVO Spyder 2023",
+  "valor": 3933322,
+  "fonte_preco": "FIPE dez/26 HURACAN EVO Spyder LP 640-4 2023",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 13,
+   "entrada": "227.351",
+   "parcela": "37.017",
+   "lance_nao_mostrar": "1.705.013"
+  },
+  "curto": {
+   "cartas": 35,
+   "primeira": "218.147",
+   "lance_bolso": "1.721.408",
+   "depois": "40.818"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 218.147"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.721.408"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 40.818"
+   ]
+  ]
+ },
+ {
+  "n": "15",
+  "slug": "porsche-911-gt3-rs-manthey-2024-medio",
+  "bruto": "cand/i20.mp4",
+  "etiqueta": "Porsche 911 GT3 RS Manthey 2024",
+  "valor": 3091129,
+  "fonte_preco": "FIPE dez/26 911 GT3 RS 2024 (anúncio 2023/2024; kit Manthey não entra)",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 11,
+   "entrada": "177.945",
+   "parcela": "28.973",
+   "lance_nao_mostrar": "1.334.501"
+  },
+  "curto": {
+   "cartas": 27,
+   "primeira": "168.285",
+   "lance_bolso": "1.327.943",
+   "depois": "31.488"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 177.945"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 28.973"
+   ]
+  ]
+ },
+ {
+  "n": "16",
+  "slug": "porsche-911-carrera-gts-cabriolet-2026-curto",
+  "bruto": "cand/i24.mp4",
+  "etiqueta": "Porsche 911 Carrera GTS Cabriolet 2026",
+  "valor": 1388802,
+  "fonte_preco": "FIPE dez/26 911 Carrera GTS Cabriolet 3.6 (992) 2026 (anúncio 2025/2026)",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 5,
+   "entrada": "80.884",
+   "parcela": "13.169",
+   "lance_nao_mostrar": "606.591"
+  },
+  "curto": {
+   "cartas": 13,
+   "primeira": "75.624",
+   "lance_bolso": "596.754",
+   "depois": "14.150"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 75.624"
+   ],
+   [
+    "Lance de ",
+    "R$ 596.754"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 14.150"
+   ]
+  ]
+ },
+ {
+  "n": "17",
+  "slug": "mercedes-amg-gt-63-s-e-performance-2025-medio",
+  "bruto": "cand/i30.mp4",
+  "etiqueta": "Mercedes-AMG GT 63 S E Performance 2025",
+  "valor": 1508101,
+  "fonte_preco": "FIPE dez/26 GT 63 S AMG E Performance 2p 2025",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 5,
+   "entrada": "87.442",
+   "parcela": "14.237",
+   "lance_nao_mostrar": "655.774"
+  },
+  "curto": {
+   "cartas": 14,
+   "primeira": "87.258",
+   "lance_bolso": "688.563",
+   "depois": "16.327"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 87.442"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 14.237"
+   ]
+  ]
+ },
+ {
+  "n": "18",
+  "slug": "porsche-911-gt3-2025-curto",
+  "bruto": "cand/i32.mp4",
+  "etiqueta": "Porsche 911 GT3 2025",
+  "valor": 2090865,
+  "fonte_preco": "FIPE dez/26 911 GT3 4.0 500cv/510cv 2025 (anúncio 2025/2026; FIPE só tem 2025)",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 7,
+   "entrada": "122.419",
+   "parcela": "19.932",
+   "lance_nao_mostrar": "918.084"
+  },
+  "curto": {
+   "cartas": 19,
+   "primeira": "118.422",
+   "lance_bolso": "934.478",
+   "depois": "22.158"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 118.422"
+   ],
+   [
+    "Lance de ",
+    "R$ 934.478"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 22.158"
+   ]
+  ]
+ },
+ {
+  "n": "19",
+  "slug": "bmw-m4-competition-2026-medio",
+  "bruto": "cand/i49.mp4",
+  "etiqueta": "BMW M4 Competition 2026",
+  "valor": 798036,
+  "fonte_preco": "FIPE dez/26 M4 Competition M 3.0 510cv 2026",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 3,
+   "entrada": "45.907",
+   "parcela": "7.474",
+   "lance_nao_mostrar": "344.281"
+  },
+  "curto": {
+   "cartas": 7,
+   "primeira": "43.629",
+   "lance_bolso": "344.281",
+   "depois": "8.163"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 45.907"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 7.474"
+   ]
+  ]
+ },
+ {
+  "n": "20",
+  "slug": "land-rover-defender-90-hse-2024-curto",
+  "bruto": "cand/i54.mp4",
+  "etiqueta": "Land Rover Defender 90 HSE 2024",
+  "valor": 567707,
+  "fonte_preco": "FIPE dez/26 Defender 90 D300 HSE Diesel (Híbr.) 2024 (anúncio 2023/2024)",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 2,
+   "entrada": "33.228",
+   "parcela": "5.410",
+   "lance_nao_mostrar": "249.194"
+  },
+  "curto": {
+   "cartas": 5,
+   "primeira": "31.163",
+   "lance_bolso": "245.915",
+   "depois": "5.831"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 31.163"
+   ],
+   [
+    "Lance de ",
+    "R$ 245.915"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 5.831"
+   ]
+  ]
+ },
+ {
+  "n": "21",
+  "slug": "bmw-m3-competition-2023-medio",
+  "bruto": "cand/i14.mp4",
+  "etiqueta": "BMW M3 Competition 2023",
+  "valor": 586282,
+  "fonte_preco": "FIPE dez/26 M3 Competition M 3.0 510cv 2023 (anúncio 2022/2023)",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 2,
+   "entrada": "34.102",
+   "parcela": "5.552",
+   "lance_nao_mostrar": "255.752"
+  },
+  "curto": {
+   "cartas": 6,
+   "primeira": "32.410",
+   "lance_bolso": "255.752",
+   "depois": "6.064"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 34.102"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 5.552"
+   ]
+  ]
+ },
+ {
+  "n": "22",
+  "slug": "ferrari-f8-spider-2022-curto",
+  "bruto": "cand/h13.mp4",
+  "etiqueta": "Ferrari F8 Spider 2022",
+  "valor": 4107950,
+  "fonte_preco": "FIPE dez/26 F8 Spider 3.9 V8 720cv 2022 (anúncio 2022/2023; FIPE não tem 2023)",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 14,
+   "entrada": "238.718",
+   "parcela": "38.868",
+   "lance_nao_mostrar": "1.790.264"
+  },
+  "curto": {
+   "cartas": 36,
+   "primeira": "224.380",
+   "lance_bolso": "1.770.591",
+   "depois": "41.984"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 224.380"
+   ],
+   [
+    "Lance de ",
+    "R$ 1.770.591"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 41.984"
+   ]
+  ]
+ },
+ {
+  "n": "23",
+  "slug": "bmw-x6-xdrive40i-m-sport-2025-medio",
+  "bruto": "cand/276.mp4",
+  "etiqueta": "BMW X6 xDrive40i M Sport 2025",
+  "valor": 686993,
+  "fonte_preco": "FIPE dez/26 X6 XDRIVE 40i M Sport 3.0 (Hib.) 2025",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 3,
+   "entrada": "39.349",
+   "parcela": "6.406",
+   "lance_nao_mostrar": "295.098"
+  },
+  "curto": {
+   "cartas": 6,
+   "primeira": "37.396",
+   "lance_bolso": "295.098",
+   "depois": "6.997"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 39.349"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 6.406"
+   ]
+  ]
+ },
+ {
+  "n": "24",
+  "slug": "bmw-x3-m40i-2023-curto",
+  "bruto": "cand/h23.mp4",
+  "etiqueta": "BMW X3 M40i 2023",
+  "valor": 358714,
+  "fonte_preco": "FIPE dez/26 X3 M40i 3.0 Turbo 2023 (anúncio 2022/2023)",
+  "prazo": "curto",
+  "medio": {
+   "cartas": 2,
+   "entrada": "20.986",
+   "parcela": "3.417",
+   "lance_nao_mostrar": "157.385"
+  },
+  "curto": {
+   "cartas": 4,
+   "primeira": "19.944",
+   "lance_bolso": "157.385",
+   "depois": "3.731"
+  },
+  "linhas": [
+   [
+    "1ª parcela de ",
+    "R$ 19.944"
+   ],
+   [
+    "Lance de ",
+    "R$ 157.385"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 3.731"
+   ]
+  ]
+ },
+ {
+  "n": "25",
+  "slug": "range-rover-sport-p550e-2025-medio",
+  "bruto": "cand/i36.mp4",
+  "etiqueta": "Range Rover Sport P550e 2025",
+  "valor": 934393,
+  "fonte_preco": "FIPE dez/26 Range Rover Sport Dynamic HSE P550e 2025 (anúncio é Autobiography P550e; a FIPE só tem a Dynamic HSE com esse motor)",
+  "prazo": "medio",
+  "medio": {
+   "cartas": 4,
+   "entrada": "54.214",
+   "parcela": "8.827",
+   "lance_nao_mostrar": "406.580"
+  },
+  "curto": {
+   "cartas": 9,
+   "primeira": "52.355",
+   "lance_bolso": "413.137",
+   "depois": "9.796"
+  },
+  "linhas": [
+   [
+    "Entrada de ",
+    "R$ 54.214"
+   ],
+   [
+    "Parcelas de ",
+    "R$ 8.827"
+   ]
+  ]
+ }
+]
