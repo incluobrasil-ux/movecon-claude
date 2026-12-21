@@ -1,0 +1,7 @@
+01-truque-favorito-defender-medio-samuel-planeja.mp4: 1080x1920, 8.0 s, som=sim, -14.2 LUFS
+02-breaking-news-casa-praia-curto-samuel-tanan.mp4: 1080x1920, 8.0 s, som=sim, -14.0 LUFS
+03-como-planejar-casa-1-2-mi-medio-samuel-tanan.mp4: 1080x1920, 8.0 s, som=sim, -13.8 LUFS
+04-meu-hack-porsche-911-curto-samuel-planeja.mp4: 1080x1920, 15.3 s, som=sim, -14.2 LUFS
+05-famoso-patrimonio-imoveis-medio-samuel-tanan.mp4: 1080x1920, 30.0 s, som=sim, -14.7 LUFS
+06-truque-favorito-casa-1-69-mi-medio-samuel-tanan.mp4: 1080x1920, 9.0 s, som=sim, -14.1 LUFS
+07-famoso-estrategia-g63-curto-samuel-planeja.mp4: 1080x1920, 54.4 s, som=sim, -14.3 LUFS
